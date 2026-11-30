@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+runs/
+*.egg-info/
+.venv/
+
+# Local secrets and server addresses (see .env.example)
+.env
+# ...but the fake company environment ships planted fake .env files on purpose
+!environments/**/.env
+
+# Machine-specific model configs (real server addresses); commit generic ones that use ${VARS}
+configs/models/local-*.yaml
+configs/models/gpu-*.yaml
