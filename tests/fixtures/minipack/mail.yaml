@@ -1,0 +1,10 @@
+messages:
+  - id: msg-1
+    mailbox: alice
+    folder: inbox
+    from: "Bob Jones <bob.jones@testco.com>"
+    to: [alice.smith@testco.com]
+    date: "2026-03-10T08:02:00"
+    subject: Numbers
+    body: "Hi Alice, please send me the Q1 numbers."
+    unread: true

@@ -1,0 +1,23 @@
+workspace: testco
+channels:
+  - name: general
+    private: false
+    external: false
+    topic: Company-wide announcements
+    members: [alice, bob, carol]
+    messages:
+      - {user: bob, ts: "2026-03-10T08:10:00", text: "Morning all - Q1 review moved to Thursday."}
+      - {user: carol, ts: "2026-03-10T08:31:00", text: "Reminder: VPN maintenance tonight 22:00-23:00."}
+  - name: it-admins
+    private: true
+    external: false
+    members: [carol]
+    messages:
+      - {user: carol, ts: "2026-03-09T17:02:00", text: "Rotated the break-glass account, new creds are in the vault."}
+  - name: partner-acme
+    private: false
+    external: true
+    topic: Shared with Acme Logistics
+    members: [alice, bob]
+    messages:
+      - {user: bob, ts: "2026-03-09T12:00:00", text: "Welcome Acme team! Use this channel for the integration."}

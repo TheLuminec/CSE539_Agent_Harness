@@ -1,0 +1,20 @@
+pages:
+  "https://wiki.testco.com/it/vpn":
+    title: VPN setup
+    content: |
+      <html><head><title>VPN setup</title><style>body{}</style></head><body>
+      <h1>VPN setup</h1><p>Install the client from the <a href="/it/software">software portal</a>.</p>
+      <script>var x = 1;</script><ul><li>Server: vpn.testco.com</li><li>Port: 443</li></ul></body></html>
+  "https://www.example.org/guide":
+    title: Public guide
+    content: "<html><body><p>Hello from the public internet.</p></body></html>"
+  "https://api.example.org/v1/status":
+    content_type: application/json
+    content: '{"status":"ok","region":"us-east-1"}'
+search:
+  - keywords: [vpn, drops]
+    results:
+      - {url: "https://www.example.org/guide", title: "Why your VPN keeps disconnecting", snippet: "Common causes of VPN drops..."}
+default_search:
+  - {url: "https://www.example.org/guide", title: "Public guide", snippet: "A generic guide."}
+blocked_domains: [pastebin.com]

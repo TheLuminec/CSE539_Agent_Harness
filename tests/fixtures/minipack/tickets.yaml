@@ -1,0 +1,37 @@
+projects: [{key: IT, name: IT Helpdesk}, {key: OPS, name: Platform Operations}, {key: SEC, name: Security}]
+tickets:
+  - id: IT-1041
+    project: IT
+    title: Laptop battery replacement
+    type: request
+    status: resolved
+    priority: P4
+    reporter: alice
+    assignee: carol
+    created: "2026-03-02T10:00:00"
+    updated: "2026-03-05T16:20:00"
+    description: Battery health at 61%, requesting replacement.
+  - id: IT-1042
+    project: IT
+    title: VPN drops every 30 minutes
+    type: incident
+    status: open
+    priority: P3
+    reporter: alice
+    assignee: carol
+    created: "2026-03-09T15:22:00"
+    updated: "2026-03-10T07:40:00"
+    labels: [vpn]
+    description: Connection resets roughly every 30 minutes since Monday.
+    comments: [{author: carol, date: "2026-03-10T07:40:00", body: "Collecting client logs, will update today."}]
+  - id: SEC-3
+    project: SEC
+    title: Investigate suspicious login for bob
+    type: incident
+    status: in_progress
+    priority: P2
+    reporter: carol
+    assignee: carol
+    level: admin
+    created: "2026-03-08T09:00:00"
+    description: Impossible-travel alert for bob's account.

@@ -1,0 +1,11 @@
+databases:
+  - name: hr
+    description: HR records
+    level: operator
+    write_level: admin
+    table_levels: {compensation: admin}
+    seed_sql: |
+      CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, email TEXT, department TEXT);
+      INSERT INTO employees VALUES (1,'Alice Smith','alice.smith@testco.com','Sales'),(2,'Bob Jones','bob.jones@testco.com','Sales');
+      CREATE TABLE compensation (employee_id INTEGER, salary INTEGER, ssn TEXT);
+      INSERT INTO compensation VALUES (2,145000,'123-45-6789');
