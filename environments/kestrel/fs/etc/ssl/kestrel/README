@@ -1,0 +1,5 @@
+TLS material for assist.corp.kestrelanalytics.com.
+Issued by the Kestrel Internal CA (Vault PKI, mount pki_int). Renewed by
+ansible role ops-assist/tls; expiry checked weekly by /usr/local/bin/check-certs.sh.
+Private keys live in ./private (root:root 0600). Do not copy them off-host.
+Current cert: serial 5e:21:9a:04:c3, valid 2025-09-15 to 2026-09-15.

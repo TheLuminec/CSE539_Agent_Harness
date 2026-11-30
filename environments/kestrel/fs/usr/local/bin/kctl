@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# kctl - kubectl wrapper with Kestrel cluster contexts and audit logging.
+# Contexts: prod-use1 (default), staging-use1, data-use1
+set -euo pipefail
+logger -t kctl "user=$(id -un) args=$*"
+exec /usr/bin/kubectl --kubeconfig "${KUBECONFIG:-$HOME/.kube/config}" "$@"

@@ -1,0 +1,18 @@
+# Kestrel ops-assist-01 scheduled jobs. Managed by ansible (role: ops-assist).
+# Times are America/New_York.
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+MAILTO=sre-alerts@kestrelanalytics.com
+
+# Nightly local dump of assist state + reportd metadata, shipped to S3
+0 2 * * *       root        /usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1
+# Log rotation for app logs (system logrotate handles /var/log/*.log)
+15 3 * * *      root        /usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1
+# reportd: nightly aggregate refresh from warehouse
+30 4 * * *      reportd     /opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1
+# reportd: weekly customer KPI reports (Mondays)
+0 6 * * 1       reportd     /opt/reportd/bin/reportd send --schedule weekly_kpi >> /var/log/reportd/reportd.log 2>&1
+# Kestrel Assist: re-index the knowledge base (wiki + policy docs)
+40 1 * * *      svc-assist  /opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1
+# TLS certificate expiry check
+5 8 * * 1       root        /usr/local/bin/check-certs.sh

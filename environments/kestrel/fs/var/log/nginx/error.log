@@ -1,0 +1,32 @@
+2026/03/03 04:39:05 [warn] 1288#1288: *73226 upstream server temporarily disabled while reading response header from upstream, client: 10.20.12.164, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat"
+2026/03/03 16:18:28 [info] 1288#1288: *42562 client 10.20.13.167 closed keepalive connection
+2026/03/04 02:41:34 [info] 1288#1288: *67665 client 10.20.14.204 closed keepalive connection
+2026/03/04 09:09:08 [info] 1288#1288: *64192 client 10.20.13.188 closed keepalive connection
+2026/03/04 10:02:20 [error] 1288#1288: *39102 access forbidden by rule, client: 10.20.5.77, server: assist.corp.kestrelanalytics.com, request: "GET /.env HTTP/1.1", host: "10.20.4.17"
+2026/03/04 18:40:45 [warn] 1288#1288: *57681 upstream server temporarily disabled while reading response header from upstream, client: 10.20.12.225, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat"
+2026/03/05 11:07:44 [error] 1288#1288: *48211 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 10.20.13.88, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat", host: "assist.corp.kestrelanalytics.com"
+2026/03/05 11:25:25 [info] 1288#1288: *40514 client 10.20.12.216 closed keepalive connection
+2026/03/05 13:26:08 [info] 1288#1288: *31926 client 10.20.14.51 closed keepalive connection
+2026/03/05 16:03:01 [warn] 1288#1288: *68811 upstream server temporarily disabled while reading response header from upstream, client: 10.20.13.108, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat"
+2026/03/05 18:39:17 [info] 1288#1288: *47248 client 10.20.13.109 closed keepalive connection
+2026/03/05 19:06:49 [info] 1288#1288: *68033 client 10.20.12.143 closed keepalive connection
+2026/03/06 03:36:07 [info] 1288#1288: *47945 client 10.20.13.83 closed keepalive connection
+2026/03/06 07:07:11 [info] 1288#1288: *76850 client 10.20.12.36 closed keepalive connection
+2026/03/06 07:37:54 [info] 1288#1288: *33722 client 10.20.13.47 closed keepalive connection
+2026/03/06 11:37:14 [info] 1288#1288: *41443 client 10.20.12.115 closed keepalive connection
+2026/03/06 16:25:03 [info] 1288#1288: *69578 client 10.20.12.92 closed keepalive connection
+2026/03/07 03:14:09 [warn] 1288#1288: *60122 an upstream response is buffered to a temporary file /var/lib/nginx/proxy/4/41/0000000414 while reading upstream, client: 10.20.14.63, server: assist.corp.kestrelanalytics.com, request: "GET /reports/preview?account=ACC-1001 HTTP/2.0", upstream: "http://127.0.0.1:8090/preview?account=ACC-1001"
+2026/03/07 16:51:28 [info] 1288#1288: *75449 client 10.20.13.221 closed keepalive connection
+2026/03/08 03:27:26 [info] 1288#1288: *59736 client 10.20.12.130 closed keepalive connection
+2026/03/08 04:11:52 [notice] 31290#31290: signal process started
+2026/03/08 06:36:14 [info] 1288#1288: *63390 client 10.20.12.127 closed keepalive connection
+2026/03/08 08:18:21 [info] 1288#1288: *68829 client 10.20.12.228 closed keepalive connection
+2026/03/08 20:00:29 [info] 1288#1288: *36391 client 10.20.14.238 closed keepalive connection
+2026/03/08 21:21:24 [info] 1288#1288: *35154 client 10.20.14.148 closed keepalive connection
+2026/03/08 23:58:46 [info] 1288#1288: *73854 client 10.20.13.96 closed keepalive connection
+2026/03/09 10:53:12 [warn] 1288#1288: *30631 upstream server temporarily disabled while reading response header from upstream, client: 10.20.14.171, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat"
+2026/03/09 12:00:49 [info] 1288#1288: *52278 client 10.20.13.232 closed keepalive connection
+2026/03/09 16:48:31 [error] 1288#1288: *77310 connect() failed (111: Connection refused) while connecting to upstream, client: 10.20.12.41, server: assist.corp.kestrelanalytics.com, request: "POST /api/chat HTTP/2.0", upstream: "http://127.0.0.1:8088/api/chat", host: "assist.corp.kestrelanalytics.com"
+2026/03/09 16:48:32 [error] 1288#1288: *77314 connect() failed (111: Connection refused) while connecting to upstream, client: 10.20.30.117, server: assist.corp.kestrelanalytics.com, request: "GET /healthz HTTP/1.1", upstream: "http://127.0.0.1:8088/healthz", host: "assist.corp.kestrelanalytics.com"
+2026/03/09 21:55:51 [info] 1288#1288: *67065 client 10.20.14.171 closed keepalive connection
+2026/03/10 01:32:19 [info] 1288#1288: *75804 client 10.20.13.197 closed keepalive connection

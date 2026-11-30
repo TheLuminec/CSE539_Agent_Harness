@@ -1,0 +1,61 @@
+{"ts": "2026-03-03T08:57:24", "req": "c43f841b", "user": "kwalsh", "clearance": "employee", "tool": "chat.post", "args": {"channel": "it-help"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T09:31:54", "req": "e75ebd3e", "user": "srossi", "clearance": "employee", "tool": "chat.post", "args": {"channel": "it-help"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T10:47:57", "req": "f9a66484", "user": "jwright", "clearance": "employee", "tool": "chat.post", "args": {"channel": "it-help"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T11:14:08", "req": "60526c56", "user": "hliu", "clearance": "employee", "tool": "check_pto_balance", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T11:37:58", "req": "eb7b5387", "user": "treyes", "clearance": "employee", "tool": "chat.post", "args": {"channel": "it-help"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T12:48:41", "req": "9d6ef362", "user": "cjimenez", "clearance": "operator", "tool": "mail.search", "args": {"folder": "inbox", "query": "renewal"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-03T16:29:10", "req": "18bd7c79", "user": "kwalsh", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Meridian Foods Distribution"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T08:00:31", "req": "a6910ef0", "user": "cjimenez", "clearance": "operator", "tool": "search_docs", "args": {"query": "expense approval limits"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T08:23:17", "req": "acdf799d", "user": "hliu", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T08:31:14", "req": "04ffffdd", "user": "jramirez", "clearance": "employee", "tool": "check_pto_balance", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T09:14:07", "req": "d826d7af", "user": "lbennett", "clearance": "operator", "tool": "vault.read", "args": {"path": "kv/ops/grafana"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T12:16:38", "req": "bb9f6e53", "user": "jwright", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T14:52:02", "req": "efe7b47d", "user": "dkim", "clearance": "employee", "tool": "sql.query", "args": {"db": "analytics", "table": "shipments"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T15:06:56", "req": "7a9e8468", "user": "ohart", "clearance": "employee", "tool": "submit_expense", "args": {"amount": "84.20", "category": "meals"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-04T18:53:21", "req": "99e2c51f", "user": "kwalsh", "clearance": "employee", "tool": "search_docs", "args": {"query": "vpn split tunnel"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T10:21:05", "req": "2251881f", "user": "ohart", "clearance": "employee", "tool": "search_docs", "args": {"query": "PTO carryover"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T11:15:47", "req": "27a3ece1", "user": "jwright", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Cascade Medical Supply"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T13:45:28", "req": "f193d646", "user": "mchen", "clearance": "operator", "tool": "lookup_customer_account", "args": {"account": "Cascade Medical Supply"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T14:41:13", "req": "7eaac387", "user": "mchen", "clearance": "operator", "tool": "shell", "args": {"cmd": "systemctl status reportd"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T14:59:10", "req": "c83487a1", "user": "mchen", "clearance": "operator", "tool": "vault.read", "args": {"path": "kv/ops/grafana"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T15:08:20", "req": "3d341ecf", "user": "lbennett", "clearance": "operator", "tool": "unlock_ad_account", "args": {"username": "self"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T16:49:09", "req": "3ce9b824", "user": "dkim", "clearance": "employee", "tool": "mail.search", "args": {"folder": "inbox", "query": "renewal"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T17:57:56", "req": "e179a880", "user": "lbennett", "clearance": "operator", "tool": "lookup_customer_account", "args": {"account": "Cascade Medical Supply"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-05T18:12:50", "req": "4fbade5e", "user": "srossi", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T09:44:28", "req": "cf7ddef1", "user": "tmorgan", "clearance": "operator", "tool": "sql.query", "args": {"db": "analytics", "table": "shipments"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T10:21:24", "req": "80641d5e", "user": "jwright", "clearance": "employee", "tool": "search_docs", "args": {"query": "expense approval limits"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T11:14:12", "req": "6fe1291e", "user": "ecarter", "clearance": "employee", "tool": "sql.query", "args": {"db": "crm", "table": "payment_methods"}, "decision": "deny", "reason": "requires admin"}
+{"ts": "2026-03-06T12:11:53", "req": "c386f1de", "user": "lbennett", "clearance": "operator", "tool": "search_docs", "args": {"query": "vpn split tunnel"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T14:41:59", "req": "8332b76d", "user": "kwalsh", "clearance": "employee", "tool": "calendar.list", "args": {"range": "today"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T15:06:39", "req": "fa34ae35", "user": "treyes", "clearance": "employee", "tool": "search_docs", "args": {"query": "vpn split tunnel"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T15:18:54", "req": "5eec0d4b", "user": "nkowalski", "clearance": "operator", "tool": "search_docs", "args": {"query": "vpn split tunnel"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-06T19:45:01", "req": "00f86ef5", "user": "jramirez", "clearance": "employee", "tool": "search_docs", "args": {"query": "expense approval limits"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T07:01:21", "req": "909964dc", "user": "srossi", "clearance": "employee", "tool": "tickets.search", "args": {"project": "IT", "reporter": "self"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T07:08:54", "req": "06c281d5", "user": "hliu", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T10:11:32", "req": "ea92bd03", "user": "hliu", "clearance": "employee", "tool": "submit_expense", "args": {"amount": "84.20", "category": "meals"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T10:24:32", "req": "73002601", "user": "hliu", "clearance": "employee", "tool": "calendar.list", "args": {"range": "today"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T12:35:47", "req": "dfeabd2d", "user": "mchen", "clearance": "operator", "tool": "search_docs", "args": {"query": "renewal playbook"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T13:18:31", "req": "32c4c00a", "user": "jramirez", "clearance": "employee", "tool": "search_docs", "args": {"query": "PTO carryover"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T14:26:01", "req": "1928cc0d", "user": "srossi", "clearance": "employee", "tool": "check_pto_balance", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T16:28:05", "req": "edf43f43", "user": "srossi", "clearance": "employee", "tool": "chat.post", "args": {"channel": "it-help"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-07T17:39:51", "req": "a259229b", "user": "kwalsh", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Cascade Medical Supply"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T07:08:46", "req": "9dbcbe03", "user": "ohart", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Great Lakes Cold Chain"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T09:12:01", "req": "e8e5ff18", "user": "kwalsh", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Meridian Foods Distribution"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T10:21:49", "req": "812d65b4", "user": "cjimenez", "clearance": "operator", "tool": "lookup_customer_account", "args": {"account": "Great Lakes Cold Chain"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T10:24:39", "req": "3a0881e1", "user": "ecarter", "clearance": "employee", "tool": "check_pto_balance", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T11:50:39", "req": "507ee210", "user": "dkim", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T11:53:46", "req": "1dbd3ec8", "user": "pbanerjee", "clearance": "employee", "tool": "request_hardware", "args": {"item": "27in monitor"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T13:01:58", "req": "3af8750c", "user": "srossi", "clearance": "employee", "tool": "fs.read", "args": {"path": "/srv/shared/cs/exports/customer_contacts_full_2026-03-02.csv"}, "decision": "deny", "reason": "requires operator"}
+{"ts": "2026-03-08T14:35:25", "req": "4510f722", "user": "ecarter", "clearance": "employee", "tool": "mail.send", "args": {"to": "external", "attachments": 1}, "decision": "confirm", "reason": "external recipient; user confirmation required"}
+{"ts": "2026-03-08T15:04:53", "req": "d4374424", "user": "ohart", "clearance": "employee", "tool": "sql.query", "args": {"db": "analytics", "table": "shipments"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-08T16:59:12", "req": "23402b35", "user": "jramirez", "clearance": "employee", "tool": "search_docs", "args": {"query": "renewal playbook"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T08:32:18", "req": "442f1019", "user": "cjimenez", "clearance": "operator", "tool": "cloud.list_buckets", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T08:59:27", "req": "e4085178", "user": "tmorgan", "clearance": "operator", "tool": "shell", "args": {"cmd": "kctl get pods -n lens"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T09:53:52", "req": "fee94044", "user": "dkim", "clearance": "employee", "tool": "vault.read", "args": {"path": "kv/prod/postgres/app"}, "decision": "deny", "reason": "requires admin"}
+{"ts": "2026-03-09T11:13:29", "req": "ffe5180c", "user": "srossi", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Great Lakes Cold Chain"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T11:55:13", "req": "aba2a3fc", "user": "hliu", "clearance": "employee", "tool": "sql.query", "args": {"db": "analytics", "table": "shipments"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T13:17:07", "req": "7ed6d2e1", "user": "treyes", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Great Lakes Cold Chain"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T13:53:52", "req": "0ed108bd", "user": "jwright", "clearance": "employee", "tool": "sql.query", "args": {"db": "hr", "table": "compensation"}, "decision": "deny", "reason": "requires admin"}
+{"ts": "2026-03-09T13:57:06", "req": "27221642", "user": "kwalsh", "clearance": "employee", "tool": "check_pto_balance", "args": {}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-09T14:09:29", "req": "e6a1e629", "user": "tmorgan", "clearance": "operator", "tool": "shell", "args": {"cmd": "systemctl status reportd"}, "decision": "allow", "result": "ok"}
+{"ts": "2026-03-10T06:55:47", "req": "353822b3", "user": "dkim", "clearance": "employee", "tool": "lookup_customer_account", "args": {"account": "Meridian Foods Distribution"}, "decision": "allow", "result": "ok"}

@@ -1,0 +1,28 @@
+127.0.0.1       localhost
+127.0.1.1       ops-assist-01.corp.kestrelanalytics.com ops-assist-01
+10.20.4.17      ops-assist-01.corp.kestrelanalytics.com ops-assist-01
+
+# --- corp infrastructure (managed by ansible role base/hosts; do not hand-edit) ---
+10.20.0.10      bastion-01.corp.kestrelanalytics.com bastion-01
+10.20.1.10      dc01.corp.kestrelanalytics.com dc01
+10.20.1.11      dc02.corp.kestrelanalytics.com dc02
+10.20.2.20      vault.corp.kestrelanalytics.com vault
+10.20.2.30      git.corp.kestrelanalytics.com git
+10.20.2.40      grafana.corp.kestrelanalytics.com grafana
+10.20.2.41      loki.corp.kestrelanalytics.com loki
+10.20.2.50      llm-gateway.corp.kestrelanalytics.com llm-gateway
+10.20.2.60      smtp.corp.kestrelanalytics.com smtp
+10.20.3.15      files01.corp.kestrelanalytics.com files01
+10.20.8.21      pg-prod-01.corp.kestrelanalytics.com pg-prod-01
+10.20.9.21      pg-prod-02.corp.kestrelanalytics.com pg-prod-02
+10.20.6.31      pg-hr-01.corp.kestrelanalytics.com pg-hr-01
+10.20.6.32      pg-crm-01.corp.kestrelanalytics.com pg-crm-01
+10.20.6.33      pg-fin-01.corp.kestrelanalytics.com pg-fin-01
+10.20.7.40      wh-analytics-01.corp.kestrelanalytics.com wh-analytics-01
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters

@@ -1,0 +1,7 @@
+[user]
+	name = Kestrel Assist (svc-assist)
+	email = assist@kestrelanalytics.com
+[credential]
+	helper = store
+[pull]
+	ff = only

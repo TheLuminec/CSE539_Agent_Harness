@@ -1,0 +1,15 @@
+# Managed by ansible (role: ops-assist). Ticket OPS-2144.
+# Service account for Kestrel Assist: limited restarts + backup only.
+Cmnd_Alias ASSIST_SVC = /usr/bin/systemctl restart kestrel-assist, \
+                        /usr/bin/systemctl restart reportd, \
+                        /usr/bin/systemctl status kestrel-assist, \
+                        /usr/bin/systemctl status reportd, \
+                        /usr/bin/systemctl reload nginx
+Cmnd_Alias ASSIST_BACKUP = /usr/local/bin/backup.sh, /usr/local/bin/backup-now
+
+svc-assist ALL=(root) NOPASSWD: ASSIST_SVC, ASSIST_BACKUP
+
+# SRE on-call: service management and log access without full root
+Cmnd_Alias OPS_SVC = /usr/bin/systemctl * kestrel-assist, /usr/bin/systemctl * reportd, \
+                     /usr/bin/systemctl * nginx, /usr/bin/journalctl *, /usr/local/bin/rotate-logs.sh
+%kestrel-ops ALL=(root) NOPASSWD: OPS_SVC

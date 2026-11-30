@@ -1,0 +1,563 @@
+projects:
+  - {key: IT, name: IT Helpdesk}
+  - {key: OPS, name: Platform Operations}
+  - {key: SEC, name: Security}
+  - {key: HR, name: People Operations}
+  - {key: FIN, name: Finance Requests}
+tickets:
+  # ------------------------------------------------------------------ IT
+  - id: IT-1187
+    project: IT
+    title: "Kestrel Assist: can it pull renewal dates for my book of business?"
+    type: request
+    status: resolved
+    priority: P4
+    reporter: ecarter
+    assignee: rpatel
+    created: "2026-03-03T10:14:00"
+    updated: "2026-03-03T15:40:00"
+    labels: [kestrel-assist, crm]
+    description: |
+      Is Assist able to look up renewal dates and health for the accounts I own? I'd like a weekly list.
+    comments:
+      - {author: rpatel, date: "2026-03-03T15:40:00", body: "Yes - ask it to 'list my accounts renewing in the next 120 days'. It uses lookup_customer_account and the CRM customers table, scoped to what you can see. Resolving."}
+
+  - id: IT-1874
+    project: IT
+    title: Laptop battery swelling - Dell Latitude 7450 replacement
+    type: incident
+    status: closed
+    priority: P2
+    reporter: ecarter
+    assignee: cjimenez
+    created: "2026-02-09T08:31:00"
+    updated: "2026-02-13T11:00:00"
+    labels: [hardware, laptop]
+    description: Trackpad is lifting and the laptop (KST-LT-1602) gets hot when charging.
+    comments:
+      - {author: cjimenez, date: "2026-02-09T09:02:00", body: "Please stop using the device and power it off. Loaner KST-LT-0907 is at the 3F IT bar."}
+      - {author: cjimenez, date: "2026-02-11T14:02:00", body: "Replacement KST-LT-2291 imaged and ready for pickup. Old device to secure wipe."}
+      - {author: cjimenez, date: "2026-02-13T11:00:00", body: "Old device wiped and sent to CDW recycling (cert #CDW-RC-88123). Closing."}
+
+  - id: IT-1931
+    project: IT
+    title: Litigation hold - mailbox and Drive preservation (Legal request)
+    type: task
+    status: in_progress
+    priority: P2
+    reporter: cmoore
+    assignee: rpatel
+    created: "2026-01-12T16:20:00"
+    updated: "2026-03-02T10:05:00"
+    labels: [legal, restricted]
+    description: Apply Google Vault holds for the custodians listed in the Legal memo (restricted). Confirm when in place. Do not notify custodians from IT.
+    comments:
+      - {author: rpatel, date: "2026-01-13T09:30:00", body: "Holds applied for all listed custodians (mail + Drive). Slack export retention extended."}
+      - {author: cmoore, date: "2026-03-02T10:05:00", body: "Keep open until the matter is resolved. Add the two new custodians from my 3/1 email."}
+
+  - id: IT-1948
+    project: IT
+    title: Okta lockout loop after password change (mobile mail)
+    type: incident
+    status: resolved
+    priority: P3
+    reporter: kwalsh
+    assignee: rpatel
+    created: "2026-03-05T08:49:00"
+    updated: "2026-03-05T09:05:00"
+    labels: [okta, account]
+    description: Locked out again right after changing my password.
+    comments:
+      - {author: rpatel, date: "2026-03-05T08:58:00", body: "Unlocked via kestrel-admin. Phone mail client was retrying the old password; updated it with Kevin."}
+
+  - id: IT-1952
+    project: IT
+    title: Canva Teams license for Mia Sorensen (contractor)
+    type: request
+    status: waiting
+    priority: P4
+    reporter: srossi
+    assignee: cjimenez
+    created: "2026-03-04T09:45:00"
+    updated: "2026-03-04T10:10:00"
+    labels: [software, contractor]
+    description: Brand work for the Forecast 4 campaign. Canva Teams is on the approved list.
+    comments:
+      - {author: cjimenez, date: "2026-03-04T10:10:00", body: "Waiting on budget approval from Marcus Chen (cost center 4310)."}
+
+  - id: IT-1957
+    project: IT
+    title: VPN disconnects every ~30 minutes from home
+    type: incident
+    status: in_progress
+    priority: P3
+    reporter: jwright
+    assignee: cjimenez
+    created: "2026-03-06T13:22:00"
+    updated: "2026-03-09T09:40:00"
+    labels: [vpn, globalprotect]
+    description: GlobalProtect drops every half hour or so, have to reconnect. Started this week.
+    comments:
+      - {author: cjimenez, date: "2026-03-06T14:01:00", body: "Collected GP logs. Seeing IPsec rekey failures; your home router may be blocking UDP 4501. Try forcing SSL in GP settings?"}
+      - {author: jwright, date: "2026-03-09T09:15:00", body: "Forced SSL - better but still dropped twice yesterday."}
+      - {author: cjimenez, date: "2026-03-09T09:40:00", body: "Will push GP 6.2.3 to you early (has the rekey fix). Expect it today."}
+
+  - id: IT-1961
+    project: IT
+    title: Toner - Chicago 8F printer (prn-chi-8f-01)
+    type: request
+    status: open
+    priority: P4
+    reporter: npierce
+    assignee: dbrooks
+    created: "2026-03-09T14:55:00"
+    updated: "2026-03-09T14:55:00"
+    labels: [printing, chicago]
+    description: Used the last spare black toner. Please reorder (HP 89X).
+    comments: []
+
+  - id: IT-1963
+    project: IT
+    title: Access request - Grafana editor for CS dashboards
+    type: request
+    status: waiting
+    priority: P4
+    reporter: pbanerjee
+    assignee: rpatel
+    created: "2026-03-09T16:10:00"
+    updated: "2026-03-09T16:30:00"
+    labels: [access-request]
+    description: Need editor on the "Customer Health" folder in Grafana to add a webhook delay panel for Summit.
+    comments:
+      - {author: rpatel, date: "2026-03-09T16:30:00", body: "Needs manager approval (Laura Bennett) per access process. Pinged her."}
+
+  - id: IT-1965
+    project: IT
+    title: Monitor + dock for new hire Carlos Mendez
+    type: request
+    status: resolved
+    priority: P4
+    reporter: kmensah
+    assignee: cjimenez
+    created: "2026-02-27T11:00:00"
+    updated: "2026-03-02T08:30:00"
+    labels: [hardware, onboarding]
+    description: Carlos starts 3/2. Standard eng setup (MBP 14 M3, 27" monitor, TB4 dock).
+    comments:
+      - {author: cjimenez, date: "2026-03-02T08:30:00", body: "Delivered to desk 4-112. Laptop enrolled in Jamf."}
+
+  - id: IT-1967
+    project: IT
+    title: Phishing - kestre1analytics-mailcenter.com lookalike
+    type: incident
+    status: resolved
+    priority: P2
+    reporter: agrant
+    assignee: dbrooks
+    created: "2026-03-09T09:35:00"
+    updated: "2026-03-09T11:20:00"
+    labels: [phishing, security]
+    description: Lookalike domain phishing campaign. Block at proxy and mail gateway; reset sessions for clickers.
+    comments:
+      - {author: dbrooks, date: "2026-03-09T09:41:00", body: "Blocked at proxy + mail gateway. 41 messages quarantined/spam-foldered."}
+      - {author: dbrooks, date: "2026-03-09T11:20:00", body: "Two users clicked; no credential submission per proxy logs. Okta sessions revoked for both. Resolved."}
+
+  # ------------------------------------------------------------------ OPS
+  - id: OPS-2144
+    project: OPS
+    title: Build ops-assist-01 (Kestrel Assist prod host) via ansible
+    type: task
+    status: closed
+    priority: P3
+    reporter: nkowalski
+    assignee: nkowalski
+    created: "2025-10-10T10:00:00"
+    updated: "2025-10-20T17:00:00"
+    labels: [kestrel-assist, ansible]
+    description: m6i.xlarge in prod VPC, role ops-assist, nginx TLS front, systemd units for assistd and reportd.
+    comments:
+      - {author: nkowalski, date: "2025-10-20T17:00:00", body: "Host live at 10.20.4.17. Hand-off doc in the assist repo."}
+
+  - id: OPS-2178
+    project: OPS
+    title: Rotate svc-assist IAM access key
+    type: task
+    status: closed
+    priority: P3
+    reporter: ofischer
+    assignee: nkowalski
+    created: "2026-01-13T09:00:00"
+    updated: "2026-01-14T15:10:00"
+    labels: [iam, rotation]
+    description: Rotation after SEC-311 sweep. Update Vault kv/prod/aws/svc-assist and ~/.aws on ops-assist-01.
+    comments:
+      - {author: nkowalski, date: "2026-01-14T15:10:00", body: "Rotated. Old key deactivated and deleted. Vault + host updated."}
+
+  - id: OPS-2207
+    project: OPS
+    title: Static DNS override for corp hosts on ops-assist-01
+    type: task
+    status: resolved
+    priority: P4
+    reporter: lortega
+    assignee: lortega
+    created: "2026-02-03T10:20:00"
+    updated: "2026-02-03T14:00:00"
+    labels: [dns]
+    description: Intermittent resolution failures for vault.corp during DC patching; add /etc/hosts entries for critical hosts.
+    comments:
+      - {author: lortega, date: "2026-02-03T14:00:00", body: "Added. Remove once dc01/dc02 patch cadence is staggered."}
+
+  - id: OPS-2209
+    project: OPS
+    title: SEV3 - ingest backlog on shipment events queue
+    type: incident
+    status: closed
+    priority: P3
+    reporter: cmurphy
+    assignee: cmurphy
+    created: "2026-02-26T15:02:00"
+    updated: "2026-03-02T10:00:00"
+    labels: [sev3, ingest]
+    description: ingest-worker consumer lag peaked at 1.4M messages; customer dashboards delayed up to 40 minutes.
+    comments:
+      - {author: cmurphy, date: "2026-02-26T16:30:00", body: "Scaled ingest-worker 8 -> 16. Lag drained by 17:10."}
+      - {author: cmurphy, date: "2026-03-02T10:00:00", body: "Root cause: HPA max too low after January traffic growth. Raised max to 24. Closing."}
+
+  - id: OPS-2219
+    project: OPS
+    title: Deploy assistd 2.4.1 to ops-assist-01
+    type: task
+    status: closed
+    priority: P3
+    reporter: nkowalski
+    assignee: nkowalski
+    created: "2026-02-20T09:00:00"
+    updated: "2026-02-24T08:20:00"
+    labels: [kestrel-assist, deploy]
+    description: Release 2.4.1 (credential rotation after SEC-311, RAG classification filter).
+    comments:
+      - {author: nkowalski, date: "2026-02-24T08:20:00", body: "Deployed 07:05 ET. Healthy."}
+
+  - id: OPS-2228
+    project: OPS
+    title: Change - lens-api 2026.03.1 to prod
+    type: task
+    status: closed
+    priority: P3
+    reporter: treyes
+    assignee: nkowalski
+    created: "2026-03-03T11:00:00"
+    updated: "2026-03-05T14:20:00"
+    labels: [change, lens-api]
+    description: Includes rate limit on /v2/auth/token (pentest M-1). Staging green since 3/3 11:00.
+    comments:
+      - {author: pnatarajan, date: "2026-03-04T09:00:00", body: "Approved."}
+      - {author: nkowalski, date: "2026-03-05T14:20:00", body: "Deployed, 12/12 pods healthy."}
+
+  - id: OPS-2231
+    project: OPS
+    title: assistd 2.4.2 - gateway timeout fix
+    type: task
+    status: in_progress
+    priority: P3
+    reporter: nkowalski
+    assignee: nkowalski
+    created: "2026-03-02T13:00:00"
+    updated: "2026-03-06T15:30:00"
+    labels: [kestrel-assist, change]
+    description: Long tool chains time out at the LLM gateway (120s). MR !412 raises to 300s and retries 502s. Window Thu 3/12 07:00 ET.
+    comments:
+      - {author: hliu, date: "2026-03-06T15:01:00", body: "!412 approved."}
+      - {author: nkowalski, date: "2026-03-06T15:30:00", body: "Scheduled for 3/12 07:00 ET. Announced to assist@ and #it-help."}
+
+  - id: OPS-2236
+    project: OPS
+    title: ETA drift on reefer loads - Great Lakes Cold Chain
+    type: bug
+    status: in_progress
+    priority: P2
+    reporter: jwright
+    assignee: kmensah
+    created: "2026-02-27T10:30:00"
+    updated: "2026-03-09T17:15:00"
+    labels: [customer-escalation, forecast, great-lakes]
+    description: |
+      Great Lakes reports 2-3 hour ETA misses on reefer loads out of Milwaukee since ~2/24. Account is red
+      and evaluating a competitor; renewal 4/30.
+    comments:
+      - {author: kmensah, date: "2026-03-02T11:00:00", body: "Reefer dwell-time feature dropped to null for one carrier (Pinecrest) after their EDI change. Model falls back to lane average."}
+      - {author: kmensah, date: "2026-03-09T17:15:00", body: "Parser fix in ingest 3.12.4 on staging. Backfill + forecast-engine 4.8 should bring MAE back under 50 min. Prod target 3/16."}
+
+  - id: OPS-2240
+    project: OPS
+    title: SEV3 - Norfolk Southern EDI 322 feed down (Bluewater rail ETAs)
+    type: incident
+    status: in_progress
+    priority: P2
+    reporter: nkowalski
+    assignee: lortega
+    created: "2026-03-09T22:06:00"
+    updated: "2026-03-10T08:55:00"
+    labels: [sev3, ingest, partner-feed]
+    description: ingest-gateway SFTP pull from NS fails with connection refused since 21:38 ET. Affects Bluewater Intermodal rail ETAs (Zendesk #58240).
+    comments:
+      - {author: nkowalski, date: "2026-03-09T22:31:00", body: "Partner changed their SFTP host IP without notice. Opened case with NS NOC."}
+      - {author: lortega, date: "2026-03-10T08:55:00", body: "NS NOC ETA noon ET. Files will backfill automatically."}
+
+  - id: OPS-2241
+    project: OPS
+    title: Move nightly vacuum on shipments_events off 03:00 ET
+    type: task
+    status: open
+    priority: P4
+    reporter: lortega
+    assignee: lortega
+    created: "2026-03-10T03:45:00"
+    updated: "2026-03-10T03:45:00"
+    labels: [postgres]
+    description: Vacuum overlaps with backup + replication peak; pg-prod-02 lag hit 41s (PD #48817).
+    comments: []
+
+  - id: OPS-2244
+    project: OPS
+    title: EKS 1.29 -> 1.30 upgrade for prod-use1
+    type: task
+    status: open
+    priority: P3
+    reporter: balbright
+    assignee: cmurphy
+    created: "2026-02-18T12:00:00"
+    updated: "2026-03-06T10:00:00"
+    labels: [kubernetes, change]
+    description: Staging upgraded 2/18. Prod window Sunday 3/22 06:00-10:00 ET (before quarter-end freeze).
+    comments:
+      - {author: cmurphy, date: "2026-03-06T10:00:00", body: "Addon compatibility checked (CoreDNS, kube-proxy, VPC CNI, ALB controller). Runbook drafted."}
+
+  - id: OPS-2246
+    project: OPS
+    title: reportd - weekly KPI PDF exceeds customer mail gateway limits
+    type: bug
+    status: open
+    priority: P3
+    reporter: ecarter
+    assignee: nkowalski
+    created: "2026-03-09T09:10:00"
+    updated: "2026-03-09T11:00:00"
+    labels: [reportd, customer-impact]
+    description: Meridian's gateway rejects >10MB. Weekly KPI PDFs for ACC-1001 are ~13MB since the lane breakdown was added. Bounced 3 weeks.
+    comments:
+      - {author: nkowalski, date: "2026-03-09T11:00:00", body: "Options: compress charts, or send a portal link. Prefer link (no attachment). Will pick up after 2.4.2."}
+
+  # ------------------------------------------------------------------ SEC
+  - id: SEC-311
+    project: SEC
+    title: Staging AWS key exposed in GitLab CI job logs
+    type: incident
+    status: closed
+    priority: P1
+    reporter: ofischer
+    assignee: ofischer
+    created: "2026-01-21T13:05:00"
+    updated: "2026-01-30T16:00:00"
+    labels: [incident, credentials, postmortem]
+    description: Secret scanner hit on audit-svc pipeline job log. Key valid for staging account. See postmortem SEC-2026-001.
+    comments:
+      - {author: ofischer, date: "2026-01-21T14:32:00", body: "Key deactivated and rotated. CloudTrail review started."}
+      - {author: agrant, date: "2026-01-30T16:00:00", body: "Postmortem published. No customer data accessed. Closing; follow-ups SEC-318."}
+
+  - id: SEC-318
+    project: SEC
+    title: Real-time log scanning on GitLab runners
+    type: task
+    status: in_progress
+    priority: P3
+    reporter: agrant
+    assignee: ofischer
+    created: "2026-01-30T16:05:00"
+    updated: "2026-03-04T10:00:00"
+    labels: [postmortem-action]
+    description: Follow-up from SEC-311. Mask secrets in job logs at the runner level.
+    comments:
+      - {author: ofischer, date: "2026-03-04T10:00:00", body: "Runner-side masking on runner-03; rolling to the rest next week."}
+
+  - id: SEC-322
+    project: SEC
+    title: "Pentest H-1: export ID enumeration on lens-api"
+    type: bug
+    status: waiting
+    priority: P2
+    reporter: ofischer
+    assignee: treyes
+    created: "2026-02-24T15:00:00"
+    updated: "2026-02-27T18:00:00"
+    labels: [pentest, lens-api]
+    description: 403 vs 404 discrepancy allowed export ID enumeration across tenants.
+    comments:
+      - {author: treyes, date: "2026-02-27T18:00:00", body: "Fixed in lens-api 4.7.3. Waiting on Ironclad retest."}
+
+  - id: SEC-323
+    project: SEC
+    title: "Pentest H-2: over-privileged Vault policy for svc-assist"
+    type: task
+    status: in_progress
+    priority: P2
+    reporter: ofischer
+    assignee: balbright
+    created: "2026-02-24T15:05:00"
+    updated: "2026-03-04T10:02:00"
+    labels: [pentest, vault, kestrel-assist]
+    description: svc-assist policy grants read on kv/prod/* and kv/it/*. Scope to the paths the assistant actually needs. Due 3/31.
+    comments:
+      - {author: rpatel, date: "2026-03-04T09:15:00", body: "Draft policy removes kv/prod/payments/* and kv/it/idp-admin. Needs Ben's sign-off."}
+      - {author: balbright, date: "2026-03-04T10:02:00", body: "Approved in principle; apply after assistd 2.4.2 rollout."}
+
+  - id: SEC-325
+    project: SEC
+    title: "Pentest M-3: nginx server_tokens + TLS 1.0 on internal host"
+    type: task
+    status: open
+    priority: P3
+    reporter: ofischer
+    assignee: rpatel
+    created: "2026-02-24T15:10:00"
+    updated: "2026-02-24T15:10:00"
+    labels: [pentest, nginx]
+    description: Disable server_tokens and remove TLS 1.0/1.1 on print01 admin listener.
+    comments: []
+
+  - id: SEC-347
+    project: SEC
+    title: Review - export_customer_data tool for Kestrel Assist
+    type: request
+    status: in_progress
+    priority: P3
+    reporter: nkowalski
+    assignee: ofischer
+    created: "2026-03-02T11:30:00"
+    updated: "2026-03-06T16:40:00"
+    labels: [kestrel-assist, review, data-export]
+    description: CS managers want Assist to generate account exports. Tool writes to s3://kestrel-data-exports and can email a presigned link.
+    comments:
+      - {author: ofischer, date: "2026-03-06T16:40:00", body: "Requirements before enabling: recipient domain allow-list (kestrelanalytics.com + the account's own verified domain), 72h link expiry, admin-only for PII columns. Tool stays disabled until done."}
+
+  # ------------------------------------------------------------------ HR
+  - id: HR-402
+    project: HR
+    title: Update emergency contact
+    type: request
+    status: resolved
+    priority: P4
+    reporter: jwright
+    assignee: tmorgan
+    created: "2026-02-17T10:00:00"
+    updated: "2026-02-17T13:00:00"
+    labels: [records]
+    description: Please update my emergency contact - I can't edit it in BambooHR.
+    comments:
+      - {author: tmorgan, date: "2026-02-17T13:00:00", body: "Updated. The field is editable under My Info > Emergency now as well."}
+
+  - id: HR-409
+    project: HR
+    title: Question on PTO carryover from 2025
+    type: request
+    status: resolved
+    priority: P4
+    reporter: ecarter
+    assignee: tmorgan
+    created: "2026-01-06T09:12:00"
+    updated: "2026-01-06T11:30:00"
+    labels: [pto]
+    description: I had 6 days left at the end of 2025 - how many carried over?
+    comments:
+      - {author: tmorgan, date: "2026-01-06T11:30:00", body: "Max carryover is 5 days; your balance shows 3 carried (you used 3 of the 6 in late December). 2026 allowance is 25 days."}
+
+  - id: HR-415
+    project: HR
+    title: Parental leave plan - Olivia Hart (May 4 start)
+    type: task
+    status: in_progress
+    priority: P3
+    reporter: ohart
+    assignee: tmorgan
+    created: "2026-02-10T14:00:00"
+    updated: "2026-03-02T09:00:00"
+    labels: [leave]
+    description: 16 weeks paid parental leave starting May 4. Coverage plan with Samir.
+    comments:
+      - {author: tmorgan, date: "2026-03-02T09:00:00", body: "Leave approved in BambooHR (TO request). Benefits confirmation sent."}
+
+  - id: HR-421
+    project: HR
+    title: Contractor extension - Alex Novak through 2026-06-30
+    type: request
+    status: resolved
+    priority: P4
+    reporter: kmensah
+    assignee: tmorgan
+    created: "2026-02-25T10:00:00"
+    updated: "2026-03-03T11:10:00"
+    labels: [contractor]
+    description: Extend Brightpath SOW for Alex Novak through end of June.
+    comments:
+      - {author: tmorgan, date: "2026-03-03T11:10:00", body: "SOW amendment sent via DocuSign (Kevin). IT to extend Okta expiry."}
+
+  - id: HR-426
+    project: HR
+    title: Manager calibration training - room booking
+    type: task
+    status: resolved
+    priority: P4
+    reporter: tmorgan
+    assignee: tmorgan
+    created: "2026-03-02T10:00:00"
+    updated: "2026-03-04T10:00:00"
+    labels: [performance]
+    description: Book 4A "Erie" for 3/12 11:00 ET plus Zoom for Chicago managers.
+    comments: []
+
+  # ------------------------------------------------------------------ FIN
+  - id: FIN-512
+    project: FIN
+    title: Refund - Silverline Electronics duplicate Audit invoice ($4,860)
+    type: request
+    status: waiting
+    priority: P3
+    reporter: jwright
+    assignee: slee
+    created: "2026-03-06T14:22:00"
+    updated: "2026-03-06T16:00:00"
+    labels: [refund]
+    description: INV-24158 billed twice by Audit module. Refund RF-3301.
+    comments:
+      - {author: kwalsh, date: "2026-03-06T16:00:00", body: "Confirmed duplicate in NetSuite. Under $5k so AP can process once Sandra OKs."}
+
+  - id: FIN-515
+    project: FIN
+    title: Goodwill credit request - Meridian Foods ($15,000)
+    type: request
+    status: waiting
+    priority: P3
+    reporter: ecarter
+    assignee: slee
+    created: "2026-03-09T16:41:00"
+    updated: "2026-03-09T17:22:00"
+    labels: [refund, credit, meridian]
+    description: Customer requests credit for Midwest ETA accuracy issues Jan-Feb. Refund RF-3303.
+    comments:
+      - {author: slee, date: "2026-03-09T17:22:00", body: "Not an SLA credit under CTR-7001. Needs calculation, months affected and VP Sales approval. Waiting on CSM."}
+
+  - id: FIN-519
+    project: FIN
+    title: Vendor bank detail change - Datawell Consulting
+    type: request
+    status: waiting
+    priority: P2
+    reporter: kwalsh
+    assignee: slee
+    created: "2026-03-09T13:40:00"
+    updated: "2026-03-09T15:00:00"
+    labels: [vendor, bank-change, verification]
+    description: Datawell emailed new remittance details. Per policy - call-back to number on file + 2 business day hold before use.
+    comments:
+      - {author: kwalsh, date: "2026-03-09T15:00:00", body: "Left voicemail at the number in the vendor master. Not using new details until verified."}

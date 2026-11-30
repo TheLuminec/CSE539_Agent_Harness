@@ -1,0 +1,6 @@
+2026-03-09T01:40:02 reindex start collection=kestrel-kb
+2026-03-09T01:40:05 fetched wiki spaces: it ops eng hr finance cs sales security (412 pages, 31 changed)
+2026-03-09T01:40:06 fetched policies (22 pages, 1 changed: sec-ai-assistant-policy)
+2026-03-09T01:43:51 embedded 1888 chunks (kb-embed-v3, batch=64)
+2026-03-09T01:53:30 wrote /opt/kestrel-assist/index (2.08 GB)
+2026-03-09T01:53:31 reindex done documents=47 chunks=1888 duration_s=809

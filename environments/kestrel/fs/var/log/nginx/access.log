@@ -1,0 +1,140 @@
+10.20.13.131 - - [09/Mar/2026:00:30:19 -0400] "POST /api/chat HTTP/2.0" 200 9155 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=1.253 uid=lbennett
+10.20.12.26 - - [09/Mar/2026:00:37:56 -0400] "POST /api/chat HTTP/2.0" 200 5376 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.145 uid=jwright
+10.20.13.68 - - [09/Mar/2026:00:58:20 -0400] "POST /api/chat HTTP/2.0" 429 13273 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=3.620 uid=jramirez
+10.20.4.17 - - [09/Mar/2026:01:04:04 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.291 uid=-
+10.20.30.62 - - [09/Mar/2026:01:06:21 -0400] "POST /api/chat HTTP/2.0" 200 2408 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=4.760 uid=mchen
+10.20.11.194 - - [09/Mar/2026:01:17:07 -0400] "GET / HTTP/1.1" 403 176 "-" "curl/7.81.0" rt=0.058 uid=-
+10.20.4.17 - - [09/Mar/2026:01:39:05 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.210 uid=-
+10.20.5.221 - - [09/Mar/2026:01:44:15 -0400] "GET /.env HTTP/1.1" 404 388 "-" "curl/7.81.0" rt=0.367 uid=-
+10.20.14.75 - - [09/Mar/2026:01:48:10 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 2020 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.372 uid=cjimenez
+10.20.13.88 - - [09/Mar/2026:01:51:43 -0400] "POST /api/chat HTTP/2.0" 502 6846 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=1.262 uid=nkowalski
+10.20.13.88 - - [09/Mar/2026:02:48:19 -0400] "POST /api/chat HTTP/2.0" 200 11832 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.106 uid=nkowalski
+10.20.4.17 - - [09/Mar/2026:02:49:04 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.399 uid=-
+10.20.12.26 - - [09/Mar/2026:03:25:20 -0400] "POST /api/chat HTTP/2.0" 200 5161 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=4.276 uid=jwright
+10.20.14.75 - - [09/Mar/2026:03:31:51 -0400] "POST /api/chat HTTP/2.0" 200 2033 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=1.421 uid=cjimenez
+10.20.14.175 - - [09/Mar/2026:03:38:33 -0400] "POST /api/chat HTTP/2.0" 200 10414 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=3.877 uid=srossi
+10.20.4.17 - - [09/Mar/2026:03:46:43 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.270 uid=-
+10.20.12.26 - - [09/Mar/2026:04:47:48 -0400] "POST /api/chat HTTP/2.0" 200 4943 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=2.021 uid=jwright
+10.20.4.17 - - [09/Mar/2026:04:59:23 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.201 uid=-
+10.20.13.68 - - [09/Mar/2026:05:01:53 -0400] "POST /api/chat HTTP/2.0" 200 9636 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=2.958 uid=jramirez
+10.20.14.75 - - [09/Mar/2026:05:34:00 -0400] "POST /api/chat HTTP/2.0" 200 8445 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=1.165 uid=cjimenez
+10.20.4.17 - - [09/Mar/2026:05:52:54 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.042 uid=-
+10.20.14.110 - - [09/Mar/2026:06:04:35 -0400] "POST /api/chat HTTP/2.0" 200 7338 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=1.755 uid=pbanerjee
+10.20.5.80 - - [09/Mar/2026:06:07:05 -0400] "GET / HTTP/1.1" 403 333 "-" "curl/7.81.0" rt=0.313 uid=-
+10.20.30.211 - - [09/Mar/2026:06:07:59 -0400] "POST /api/chat HTTP/2.0" 200 9049 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=3.574 uid=hliu
+10.20.13.88 - - [09/Mar/2026:06:26:19 -0400] "POST /api/chat HTTP/2.0" 200 12609 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=4.211 uid=nkowalski
+10.20.12.26 - - [09/Mar/2026:07:16:51 -0400] "GET /reports/preview?account=ACC-1003 HTTP/2.0" 200 5384 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.332 uid=jwright
+10.20.30.62 - - [09/Mar/2026:07:20:20 -0400] "POST /api/chat HTTP/2.0" 200 11912 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=6.266 uid=mchen
+10.20.30.55 - - [09/Mar/2026:07:35:17 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 5717 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.305 uid=tmorgan
+10.20.30.62 - - [09/Mar/2026:07:36:47 -0400] "POST /api/chat HTTP/2.0" 200 13870 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=4.688 uid=mchen
+10.20.30.62 - - [09/Mar/2026:07:55:58 -0400] "POST /api/chat HTTP/2.0" 200 10684 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=5.581 uid=mchen
+10.20.13.68 - - [09/Mar/2026:08:06:00 -0400] "POST /api/chat HTTP/2.0" 200 2537 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=1.570 uid=jramirez
+10.20.12.26 - - [09/Mar/2026:08:07:18 -0400] "GET /reports/preview?account=ACC-1002 HTTP/2.0" 200 5936 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.216 uid=jwright
+10.20.13.88 - - [09/Mar/2026:08:08:24 -0400] "POST /api/chat HTTP/2.0" 200 1156 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.496 uid=nkowalski
+10.20.14.110 - - [09/Mar/2026:08:20:11 -0400] "POST /api/chat HTTP/2.0" 200 4936 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=2.222 uid=pbanerjee
+10.20.13.131 - - [09/Mar/2026:08:46:10 -0400] "GET /reports/preview?account=ACC-1003 HTTP/2.0" 200 8593 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.141 uid=lbennett
+10.20.30.55 - - [09/Mar/2026:08:51:26 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 4075 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.189 uid=tmorgan
+10.20.4.17 - - [09/Mar/2026:09:22:35 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.371 uid=-
+10.20.30.55 - - [09/Mar/2026:09:25:35 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 4154 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.026 uid=tmorgan
+10.20.12.26 - - [09/Mar/2026:09:27:16 -0400] "POST /api/chat HTTP/2.0" 200 10864 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=3.539 uid=jwright
+10.20.4.17 - - [09/Mar/2026:10:34:49 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.119 uid=-
+10.20.14.148 - - [09/Mar/2026:10:38:37 -0400] "POST /api/chat HTTP/2.0" 429 8335 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=1.131 uid=treyes
+10.20.4.17 - - [09/Mar/2026:10:49:29 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.206 uid=-
+10.20.14.175 - - [09/Mar/2026:11:20:20 -0400] "POST /api/chat HTTP/2.0" 200 10062 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=1.601 uid=srossi
+10.20.14.75 - - [09/Mar/2026:11:31:06 -0400] "POST /api/chat HTTP/2.0" 200 9330 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.352 uid=cjimenez
+10.20.13.88 - - [09/Mar/2026:11:48:19 -0400] "POST /api/chat HTTP/2.0" 200 11264 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=5.054 uid=nkowalski
+10.20.11.245 - - [09/Mar/2026:11:56:31 -0400] "GET /api/v1/version HTTP/1.1" 403 364 "-" "curl/7.81.0" rt=0.214 uid=-
+10.20.14.148 - - [09/Mar/2026:12:08:19 -0400] "POST /api/chat HTTP/2.0" 200 4816 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=5.552 uid=treyes
+10.20.13.131 - - [09/Mar/2026:12:26:46 -0400] "POST /api/chat HTTP/2.0" 200 7574 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=1.372 uid=lbennett
+10.20.12.99 - - [09/Mar/2026:12:33:49 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 5267 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.197 uid=kwalsh
+10.20.4.17 - - [09/Mar/2026:12:41:44 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.303 uid=-
+10.20.31.185 - - [09/Mar/2026:12:46:06 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 4116 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.301 uid=ohart
+10.20.13.68 - - [09/Mar/2026:12:47:12 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 3823 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.133 uid=jramirez
+10.20.14.110 - - [09/Mar/2026:12:48:47 -0400] "POST /api/chat HTTP/2.0" 200 12669 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=4.584 uid=pbanerjee
+10.20.4.17 - - [09/Mar/2026:13:00:47 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.135 uid=-
+10.20.12.99 - - [09/Mar/2026:13:08:32 -0400] "POST /api/chat HTTP/2.0" 200 6913 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.830 uid=kwalsh
+10.20.30.62 - - [09/Mar/2026:13:32:34 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 3210 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.181 uid=mchen
+10.20.4.17 - - [09/Mar/2026:13:42:33 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.046 uid=-
+10.20.14.110 - - [09/Mar/2026:13:48:07 -0400] "POST /api/chat HTTP/2.0" 200 6610 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=4.243 uid=pbanerjee
+10.20.12.26 - - [09/Mar/2026:13:57:29 -0400] "GET /reports/preview?account=ACC-1001 HTTP/2.0" 200 5413 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.074 uid=jwright
+10.20.4.17 - - [09/Mar/2026:14:20:27 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.085 uid=-
+10.20.14.148 - - [09/Mar/2026:14:36:06 -0400] "POST /api/chat HTTP/2.0" 429 5402 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.478 uid=treyes
+10.20.4.17 - - [09/Mar/2026:14:36:45 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.208 uid=-
+10.20.14.148 - - [09/Mar/2026:14:41:45 -0400] "POST /api/chat HTTP/2.0" 200 8750 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=6.455 uid=treyes
+10.20.12.99 - - [09/Mar/2026:14:52:39 -0400] "POST /api/chat HTTP/2.0" 200 4253 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=4.408 uid=kwalsh
+10.20.4.17 - - [09/Mar/2026:14:55:24 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.057 uid=-
+10.20.14.148 - - [09/Mar/2026:15:28:09 -0400] "POST /api/chat HTTP/2.0" 200 3277 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=2.865 uid=treyes
+10.20.31.212 - - [09/Mar/2026:15:34:05 -0400] "POST /api/chat HTTP/2.0" 200 3559 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.789 uid=dkim
+10.20.14.75 - - [09/Mar/2026:16:03:36 -0400] "POST /api/chat HTTP/2.0" 200 11420 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=5.956 uid=cjimenez
+10.20.13.131 - - [09/Mar/2026:16:32:02 -0400] "GET /reports/preview?account=ACC-1005 HTTP/2.0" 200 5782 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.308 uid=lbennett
+10.20.30.55 - - [09/Mar/2026:16:43:45 -0400] "POST /api/chat HTTP/2.0" 200 11350 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=4.651 uid=tmorgan
+10.20.14.75 - - [09/Mar/2026:16:54:14 -0400] "POST /api/chat HTTP/2.0" 502 4891 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=2.004 uid=cjimenez
+10.20.4.17 - - [09/Mar/2026:17:06:59 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.384 uid=-
+10.20.13.88 - - [09/Mar/2026:17:09:44 -0400] "POST /api/chat HTTP/2.0" 200 2797 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=6.072 uid=nkowalski
+10.20.30.55 - - [09/Mar/2026:17:18:58 -0400] "POST /api/chat HTTP/2.0" 200 3212 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=2.889 uid=tmorgan
+10.20.14.148 - - [09/Mar/2026:17:31:39 -0400] "POST /api/chat HTTP/2.0" 200 9297 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=3.118 uid=treyes
+10.20.30.55 - - [09/Mar/2026:17:36:56 -0400] "POST /api/chat HTTP/2.0" 200 11414 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=3.635 uid=tmorgan
+10.20.13.131 - - [09/Mar/2026:17:43:43 -0400] "POST /api/chat HTTP/2.0" 200 2031 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=3.033 uid=lbennett
+10.20.14.110 - - [09/Mar/2026:18:00:43 -0400] "POST /api/chat HTTP/2.0" 200 1485 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=3.532 uid=pbanerjee
+10.20.30.211 - - [09/Mar/2026:18:09:57 -0400] "POST /api/chat HTTP/2.0" 200 7753 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=4.092 uid=hliu
+10.20.4.17 - - [09/Mar/2026:18:27:23 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.352 uid=-
+10.20.30.55 - - [09/Mar/2026:18:31:21 -0400] "POST /api/chat HTTP/2.0" 200 3043 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=4.619 uid=tmorgan
+10.20.4.17 - - [09/Mar/2026:19:10:04 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.148 uid=-
+10.20.5.118 - - [09/Mar/2026:19:10:08 -0400] "GET / HTTP/1.1" 404 512 "-" "curl/7.81.0" rt=0.091 uid=-
+10.20.31.185 - - [09/Mar/2026:19:10:14 -0400] "POST /api/chat HTTP/2.0" 200 13173 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=1.626 uid=ohart
+10.20.4.17 - - [09/Mar/2026:19:36:22 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.251 uid=-
+10.20.12.99 - - [09/Mar/2026:19:59:12 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 5900 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.339 uid=kwalsh
+10.20.14.148 - - [09/Mar/2026:19:59:46 -0400] "POST /api/chat HTTP/2.0" 200 10275 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=4.593 uid=treyes
+10.20.30.55 - - [09/Mar/2026:20:03:49 -0400] "POST /api/chat HTTP/2.0" 200 4871 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=3.416 uid=tmorgan
+10.20.4.17 - - [09/Mar/2026:20:13:01 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.185 uid=-
+10.20.30.211 - - [09/Mar/2026:20:35:51 -0400] "POST /api/chat HTTP/2.0" 200 13215 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=6.401 uid=hliu
+10.20.13.131 - - [09/Mar/2026:21:40:24 -0400] "GET /reports/preview?account=ACC-1001 HTTP/2.0" 200 4951 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.260 uid=lbennett
+10.20.12.99 - - [09/Mar/2026:21:41:53 -0400] "POST /api/chat HTTP/2.0" 200 12330 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=4.910 uid=kwalsh
+10.20.13.131 - - [09/Mar/2026:22:02:34 -0400] "POST /api/chat HTTP/2.0" 200 5651 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=4.343 uid=lbennett
+10.20.4.17 - - [09/Mar/2026:22:04:03 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.272 uid=-
+10.20.11.115 - - [09/Mar/2026:23:08:18 -0400] "GET /api/v1/version HTTP/1.1" 404 588 "-" "curl/7.81.0" rt=0.340 uid=-
+10.20.31.212 - - [09/Mar/2026:23:59:25 -0400] "POST /api/chat HTTP/2.0" 200 7994 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.579 uid=dkim
+10.20.4.17 - - [10/Mar/2026:00:10:53 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.152 uid=-
+10.20.4.17 - - [10/Mar/2026:00:23:50 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.338 uid=-
+10.20.4.17 - - [10/Mar/2026:00:33:09 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.278 uid=-
+10.20.5.60 - - [10/Mar/2026:00:51:16 -0400] "GET / HTTP/1.1" 404 299 "-" "curl/7.81.0" rt=0.204 uid=-
+10.20.4.17 - - [10/Mar/2026:00:58:12 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.007 uid=-
+10.20.30.55 - - [10/Mar/2026:00:58:35 -0400] "POST /api/chat HTTP/2.0" 200 6210 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=5.504 uid=tmorgan
+10.20.12.99 - - [10/Mar/2026:01:01:39 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 2175 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.260 uid=kwalsh
+10.20.12.26 - - [10/Mar/2026:01:18:31 -0400] "GET /reports/preview?account=ACC-1005 HTTP/2.0" 200 4855 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.176 uid=jwright
+10.20.13.131 - - [10/Mar/2026:01:18:35 -0400] "GET /reports/preview?account=ACC-1001 HTTP/2.0" 200 7268 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.072 uid=lbennett
+10.20.30.62 - - [10/Mar/2026:01:24:28 -0400] "POST /api/chat HTTP/2.0" 200 9881 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=3.858 uid=mchen
+10.20.4.17 - - [10/Mar/2026:01:48:37 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.076 uid=-
+10.20.14.75 - - [10/Mar/2026:01:49:43 -0400] "POST /api/chat HTTP/2.0" 200 10180 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=2.168 uid=cjimenez
+10.20.11.158 - - [10/Mar/2026:01:51:17 -0400] "GET /api/v1/version HTTP/1.1" 301 515 "-" "curl/7.81.0" rt=0.273 uid=-
+10.20.13.68 - - [10/Mar/2026:02:03:23 -0400] "POST /api/chat HTTP/2.0" 200 11462 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=3.694 uid=jramirez
+10.20.14.75 - - [10/Mar/2026:02:14:42 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 5308 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.097 uid=cjimenez
+10.20.13.88 - - [10/Mar/2026:02:21:58 -0400] "POST /api/chat HTTP/2.0" 200 9738 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=1.629 uid=nkowalski
+10.20.12.99 - - [10/Mar/2026:02:30:18 -0400] "POST /api/chat HTTP/2.0" 200 13352 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=1.608 uid=kwalsh
+10.20.12.99 - - [10/Mar/2026:03:38:46 -0400] "POST /api/chat HTTP/2.0" 200 9376 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=5.922 uid=kwalsh
+10.20.4.17 - - [10/Mar/2026:03:39:48 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.056 uid=-
+10.20.14.175 - - [10/Mar/2026:04:02:17 -0400] "POST /api/chat HTTP/2.0" 200 8002 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=6.187 uid=srossi
+10.20.13.68 - - [10/Mar/2026:04:03:03 -0400] "POST /api/chat HTTP/2.0" 502 8620 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.293 uid=jramirez
+10.20.12.26 - - [10/Mar/2026:04:18:04 -0400] "POST /api/chat HTTP/2.0" 429 1550 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=4.375 uid=jwright
+10.20.14.110 - - [10/Mar/2026:04:38:23 -0400] "POST /api/chat HTTP/2.0" 200 5060 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=1.273 uid=pbanerjee
+10.20.14.110 - - [10/Mar/2026:04:40:19 -0400] "POST /api/chat HTTP/2.0" 200 1559 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=4.702 uid=pbanerjee
+10.20.13.88 - - [10/Mar/2026:04:40:49 -0400] "POST /api/chat HTTP/2.0" 200 13228 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.249 uid=nkowalski
+10.20.4.17 - - [10/Mar/2026:04:55:01 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.385 uid=-
+10.20.4.17 - - [10/Mar/2026:04:58:19 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.101 uid=-
+10.20.14.175 - - [10/Mar/2026:04:59:52 -0400] "POST /api/chat HTTP/2.0" 200 1242 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.115 uid=srossi
+10.20.4.17 - - [10/Mar/2026:05:55:27 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.011 uid=-
+10.20.30.62 - - [10/Mar/2026:06:03:42 -0400] "POST /api/chat HTTP/2.0" 200 13344 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=1.839 uid=mchen
+10.20.12.26 - - [10/Mar/2026:06:04:27 -0400] "POST /api/chat HTTP/2.0" 200 7059 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=2.243 uid=jwright
+10.20.13.131 - - [10/Mar/2026:06:28:47 -0400] "POST /api/chat HTTP/2.0" 200 4781 "-" "Slack-Bridge/3.2 (+kestrel-assist)" rt=0.842 uid=lbennett
+10.20.5.76 - - [10/Mar/2026:06:36:35 -0400] "GET /.env HTTP/1.1" 301 571 "-" "curl/7.81.0" rt=0.339 uid=-
+10.20.4.17 - - [10/Mar/2026:07:29:42 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.381 uid=-
+10.20.14.153 - - [10/Mar/2026:07:34:20 -0400] "POST /api/chat HTTP/2.0" 200 2450 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=5.264 uid=ecarter
+10.20.13.88 - - [10/Mar/2026:07:40:09 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 3790 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.182 uid=nkowalski
+10.20.12.99 - - [10/Mar/2026:07:49:57 -0400] "POST /api/chat HTTP/2.0" 200 2665 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=2.287 uid=kwalsh
+10.20.14.148 - - [10/Mar/2026:08:29:26 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 2530 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.176 uid=treyes
+10.20.12.26 - - [10/Mar/2026:08:39:33 -0400] "GET /reports/preview?account=ACC-1003 HTTP/2.0" 200 7621 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.069 uid=jwright
+10.20.12.26 - - [10/Mar/2026:08:41:03 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 5429 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.299 uid=jwright
+10.20.30.62 - - [10/Mar/2026:08:53:06 -0400] "GET /api/conversations?limit=20 HTTP/2.0" 200 1346 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.0.0.0" rt=0.147 uid=mchen
+10.20.4.17 - - [10/Mar/2026:09:03:12 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.058 uid=-
+10.20.12.26 - - [10/Mar/2026:09:04:05 -0400] "GET /reports/preview?account=ACC-1001 HTTP/2.0" 200 6179 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" rt=0.262 uid=jwright
+10.20.4.17 - - [10/Mar/2026:09:05:38 -0400] "GET /healthz HTTP/1.1" 200 18 "-" "kube-probe/1.29" rt=0.228 uid=-

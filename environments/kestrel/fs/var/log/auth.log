@@ -1,0 +1,129 @@
+Mar  3 09:41:33 ops-assist-01 sshd[90606]: Accepted publickey for lortega from 10.20.0.10 port 40855 ssh2: ED25519 SHA256:kJ4U/cHGwBLIqfh5kP8FcjBTg5olxNYXWKeMKXcSWYd
+Mar  3 09:41:33 ops-assist-01 sshd[90606]: pam_unix(sshd:session): session opened for user lortega(uid=1103) by (uid=0)
+Mar  3 09:41:34 ops-assist-01 systemd-logind[701]: New session 1427 of user lortega.
+Mar  3 10:28:33 ops-assist-01 sshd[90606]: Received disconnect from 10.20.0.10 port 40855:11: disconnected by user
+Mar  3 10:28:33 ops-assist-01 sshd[90606]: pam_unix(sshd:session): session closed for user lortega
+Mar  3 11:12:23 ops-assist-01 sshd[90443]: Accepted publickey for nkowalski from 10.20.0.10 port 62026 ssh2: ED25519 SHA256:KgMEWm9zuVa6XNUKisWbSlusDeoTi6CUxEyj9KUdwD1
+Mar  3 11:12:23 ops-assist-01 sshd[90443]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  3 11:12:24 ops-assist-01 systemd-logind[701]: New session 1088 of user nkowalski.
+Mar  3 11:38:40 ops-assist-01 sshd[82359]: Accepted publickey for rpatel from 10.20.0.10 port 48209 ssh2: ED25519 SHA256:Gv851MsHDnESyz3dQZavYWS7pF1uobUwfk71NIwmLBb
+Mar  3 11:38:40 ops-assist-01 sshd[82359]: pam_unix(sshd:session): session opened for user rpatel(uid=1104) by (uid=0)
+Mar  3 11:38:41 ops-assist-01 systemd-logind[701]: New session 1493 of user rpatel.
+Mar  3 11:45:40 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by rpatel(uid=1104)
+Mar  3 11:45:40 ops-assist-01 sudo: rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  3 11:45:42 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  3 12:23:23 ops-assist-01 sshd[90443]: Received disconnect from 10.20.0.10 port 62026:11: disconnected by user
+Mar  3 12:23:23 ops-assist-01 sshd[90443]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  3 12:31:40 ops-assist-01 sshd[82359]: Received disconnect from 10.20.0.10 port 48209:11: disconnected by user
+Mar  3 12:31:40 ops-assist-01 sshd[82359]: pam_unix(sshd:session): session closed for user rpatel
+Mar  3 17:27:48 ops-assist-01 sshd[39425]: Accepted publickey for balbright from 10.20.0.10 port 63638 ssh2: ED25519 SHA256:bFyxukw3AGvhfw3IKCPMZGjV5BWew0m/GRe/um7B+q8
+Mar  3 17:27:48 ops-assist-01 sshd[39425]: pam_unix(sshd:session): session opened for user balbright(uid=1101) by (uid=0)
+Mar  3 17:27:49 ops-assist-01 systemd-logind[701]: New session 1173 of user balbright.
+Mar  3 17:38:48 ops-assist-01 sudo: balbright : TTY=pts/1 ; PWD=/home/balbright ; USER=root ; COMMAND=/usr/bin/systemctl status reportd
+Mar  3 17:38:48 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by balbright(uid=1101)
+Mar  3 17:38:50 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  3 17:58:48 ops-assist-01 sshd[39425]: Received disconnect from 10.20.0.10 port 63638:11: disconnected by user
+Mar  3 17:58:48 ops-assist-01 sshd[39425]: pam_unix(sshd:session): session closed for user balbright
+Mar  4 03:12:44 ops-assist-01 sshd[55203]: Connection closed by invalid user admin 10.20.0.10 port 62932 [preauth]
+Mar  4 03:12:44 ops-assist-01 sshd[55203]: Invalid user admin from 10.20.0.10 port 62932
+Mar  4 03:12:47 ops-assist-01 sshd[51367]: Connection closed by invalid user oracle 10.20.0.10 port 54271 [preauth]
+Mar  4 03:12:47 ops-assist-01 sshd[51367]: Invalid user oracle from 10.20.0.10 port 54271
+Mar  4 11:17:44 ops-assist-01 sshd[31888]: Accepted publickey for rpatel from 10.20.0.10 port 60301 ssh2: ED25519 SHA256:uQ/gjD0GBof2ay15RsIJo4mQaaZcZBy7ld471ACntsh
+Mar  4 11:17:44 ops-assist-01 sshd[31888]: pam_unix(sshd:session): session opened for user rpatel(uid=1104) by (uid=0)
+Mar  4 11:17:45 ops-assist-01 systemd-logind[701]: New session 1410 of user rpatel.
+Mar  4 12:42:48 ops-assist-01 sshd[87268]: Accepted publickey for nkowalski from 10.20.0.10 port 48433 ssh2: ED25519 SHA256:hDbeHX/Vc/XnjnoldS9PyD29F87IHMHjmeSBC7ALJrA
+Mar  4 12:42:48 ops-assist-01 sshd[87268]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  4 12:42:49 ops-assist-01 systemd-logind[701]: New session 1670 of user nkowalski.
+Mar  4 12:46:44 ops-assist-01 sshd[31888]: Received disconnect from 10.20.0.10 port 60301:11: disconnected by user
+Mar  4 12:46:44 ops-assist-01 sshd[31888]: pam_unix(sshd:session): session closed for user rpatel
+Mar  4 13:01:48 ops-assist-01 sudo: nkowalski : TTY=pts/2 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl status reportd
+Mar  4 13:01:48 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by nkowalski(uid=1102)
+Mar  4 13:01:50 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  4 13:52:48 ops-assist-01 sshd[87268]: Received disconnect from 10.20.0.10 port 48433:11: disconnected by user
+Mar  4 13:52:48 ops-assist-01 sshd[87268]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  4 15:38:59 ops-assist-01 sshd[71872]: Accepted publickey for lortega from 10.20.0.10 port 43276 ssh2: ED25519 SHA256:RfOqdYAXhB8IjHj2MarjOa1vIjjsiDnEpBwFN5xW7Nd
+Mar  4 15:38:59 ops-assist-01 sshd[71872]: pam_unix(sshd:session): session opened for user lortega(uid=1103) by (uid=0)
+Mar  4 15:39:00 ops-assist-01 systemd-logind[701]: New session 1176 of user lortega.
+Mar  4 17:04:59 ops-assist-01 sshd[71872]: Received disconnect from 10.20.0.10 port 43276:11: disconnected by user
+Mar  4 17:04:59 ops-assist-01 sshd[71872]: pam_unix(sshd:session): session closed for user lortega
+Mar  5 10:32:51 ops-assist-01 sshd[23212]: Accepted publickey for nkowalski from 10.20.0.10 port 45413 ssh2: ED25519 SHA256:+E60P6AycObUXUnxwpArdjS1RGJrxI+s0IQ53MAofr0
+Mar  5 10:32:51 ops-assist-01 sshd[23212]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  5 10:32:52 ops-assist-01 systemd-logind[701]: New session 1351 of user nkowalski.
+Mar  5 10:36:51 ops-assist-01 sudo: nkowalski : TTY=pts/1 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  5 10:36:51 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by nkowalski(uid=1102)
+Mar  5 10:36:53 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  5 11:04:51 ops-assist-01 sshd[23212]: Received disconnect from 10.20.0.10 port 45413:11: disconnected by user
+Mar  5 11:04:51 ops-assist-01 sshd[23212]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  5 14:22:08 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=997)
+Mar  5 14:22:08 ops-assist-01 sudo: svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl restart reportd
+Mar  5 14:22:11 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  5 15:01:53 ops-assist-01 sshd[2835]: Accepted publickey for lortega from 10.20.0.10 port 56797 ssh2: ED25519 SHA256:fuV6kKP75kiHOQrlYl+9l6p6sYh6Bxb2i4byKBGQxxJ
+Mar  5 15:01:53 ops-assist-01 sshd[2835]: pam_unix(sshd:session): session opened for user lortega(uid=1103) by (uid=0)
+Mar  5 15:01:54 ops-assist-01 systemd-logind[701]: New session 1255 of user lortega.
+Mar  5 15:55:53 ops-assist-01 sshd[2835]: Received disconnect from 10.20.0.10 port 56797:11: disconnected by user
+Mar  5 15:55:53 ops-assist-01 sshd[2835]: pam_unix(sshd:session): session closed for user lortega
+Mar  6 09:42:28 ops-assist-01 sshd[29217]: Accepted publickey for rpatel from 10.20.0.10 port 45719 ssh2: ED25519 SHA256:Cnw/ie6qOy6Mxo1U+yS63jNW0zfqqzRi4rUtHHKGYOb
+Mar  6 09:42:28 ops-assist-01 sshd[29217]: pam_unix(sshd:session): session opened for user rpatel(uid=1104) by (uid=0)
+Mar  6 09:42:29 ops-assist-01 systemd-logind[701]: New session 1346 of user rpatel.
+Mar  6 09:45:28 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by rpatel(uid=1104)
+Mar  6 09:45:28 ops-assist-01 sudo: rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  6 09:45:30 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  6 10:25:28 ops-assist-01 sshd[29217]: Received disconnect from 10.20.0.10 port 45719:11: disconnected by user
+Mar  6 10:25:28 ops-assist-01 sshd[29217]: pam_unix(sshd:session): session closed for user rpatel
+Mar  6 11:35:48 ops-assist-01 sshd[76471]: Accepted publickey for lortega from 10.20.0.10 port 50809 ssh2: ED25519 SHA256:rUkRgNljZ1XoQPcH5zmoDeMZLyf9U21tzvozK2a5tB8
+Mar  6 11:35:48 ops-assist-01 sshd[76471]: pam_unix(sshd:session): session opened for user lortega(uid=1103) by (uid=0)
+Mar  6 11:35:49 ops-assist-01 systemd-logind[701]: New session 867 of user lortega.
+Mar  6 12:11:48 ops-assist-01 sshd[76471]: Received disconnect from 10.20.0.10 port 50809:11: disconnected by user
+Mar  6 12:11:48 ops-assist-01 sshd[76471]: pam_unix(sshd:session): session closed for user lortega
+Mar  6 13:02:42 ops-assist-01 sshd[7531]: Accepted publickey for nkowalski from 10.20.0.10 port 45117 ssh2: ED25519 SHA256:JggAqmNeL6fUJgwvGK0zbzzHqtvykLCiuAjZzJKGF+0
+Mar  6 13:02:42 ops-assist-01 sshd[7531]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  6 13:02:43 ops-assist-01 systemd-logind[701]: New session 1178 of user nkowalski.
+Mar  6 13:58:42 ops-assist-01 sshd[7531]: Received disconnect from 10.20.0.10 port 45117:11: disconnected by user
+Mar  6 13:58:42 ops-assist-01 sshd[7531]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  6 15:03:20 ops-assist-01 sudo:  lortega : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/lortega ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Mar  6 15:03:21 ops-assist-01 sudo: lortega : 1 incorrect password attempt ; TTY=pts/1 ; PWD=/home/lortega ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Mar  7 11:02:40 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=997)
+Mar  7 11:02:40 ops-assist-01 sudo: svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/local/bin/backup-now
+Mar  7 11:02:43 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  7 13:24:54 ops-assist-01 sshd[42100]: Accepted publickey for lortega from 10.20.0.10 port 49462 ssh2: ED25519 SHA256:tgi4RtKNlwnos4qwZq6E+0Ku3x0C0RTEgmn+UQ9kIUg
+Mar  7 13:24:54 ops-assist-01 sshd[42100]: pam_unix(sshd:session): session opened for user lortega(uid=1103) by (uid=0)
+Mar  7 13:24:55 ops-assist-01 systemd-logind[701]: New session 1658 of user lortega.
+Mar  7 14:25:54 ops-assist-01 sshd[42100]: Received disconnect from 10.20.0.10 port 49462:11: disconnected by user
+Mar  7 14:25:54 ops-assist-01 sshd[42100]: pam_unix(sshd:session): session closed for user lortega
+Mar  7 14:46:17 ops-assist-01 sshd[84782]: Accepted publickey for nkowalski from 10.20.0.10 port 54875 ssh2: ED25519 SHA256:MHnCczPAebl4xwXEmf7rm6XrQWAHbpNcmfEHLODVAlR
+Mar  7 14:46:17 ops-assist-01 sshd[84782]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  7 14:46:18 ops-assist-01 systemd-logind[701]: New session 1415 of user nkowalski.
+Mar  7 15:54:17 ops-assist-01 sshd[84782]: Received disconnect from 10.20.0.10 port 54875:11: disconnected by user
+Mar  7 15:54:17 ops-assist-01 sshd[84782]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  8 14:28:59 ops-assist-01 sshd[89728]: Accepted publickey for rpatel from 10.20.0.10 port 42319 ssh2: ED25519 SHA256:QOW/k5hj8C6Y+1pvxtrA4cdibSMKw9KBoq4GjHig2ob
+Mar  8 14:28:59 ops-assist-01 sshd[89728]: pam_unix(sshd:session): session opened for user rpatel(uid=1104) by (uid=0)
+Mar  8 14:29:00 ops-assist-01 systemd-logind[701]: New session 1501 of user rpatel.
+Mar  8 14:34:59 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by rpatel(uid=1104)
+Mar  8 14:34:59 ops-assist-01 sudo: rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  8 14:35:01 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  8 15:08:51 ops-assist-01 sshd[86738]: Accepted publickey for nkowalski from 10.20.0.10 port 45434 ssh2: ED25519 SHA256:Yw67q0Pn2MvXcsP+IqB4/kRSkwtmRpI1t3rMtzMMN0P
+Mar  8 15:08:51 ops-assist-01 sshd[86738]: pam_unix(sshd:session): session opened for user nkowalski(uid=1102) by (uid=0)
+Mar  8 15:08:52 ops-assist-01 systemd-logind[701]: New session 1195 of user nkowalski.
+Mar  8 15:22:51 ops-assist-01 sudo: nkowalski : TTY=pts/0 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  8 15:22:51 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by nkowalski(uid=1102)
+Mar  8 15:22:53 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  8 15:54:59 ops-assist-01 sshd[89728]: Received disconnect from 10.20.0.10 port 42319:11: disconnected by user
+Mar  8 15:54:59 ops-assist-01 sshd[89728]: pam_unix(sshd:session): session closed for user rpatel
+Mar  8 16:23:51 ops-assist-01 sshd[86738]: Received disconnect from 10.20.0.10 port 45434:11: disconnected by user
+Mar  8 16:23:51 ops-assist-01 sshd[86738]: pam_unix(sshd:session): session closed for user nkowalski
+Mar  8 22:41:03 ops-assist-01 sshd[58818]: Connection closed by invalid user deploy 10.20.0.10 port 53950 [preauth]
+Mar  8 22:41:03 ops-assist-01 sshd[58818]: Invalid user deploy from 10.20.0.10 port 53950
+Mar  9 12:53:41 ops-assist-01 sshd[54368]: Accepted publickey for rpatel from 10.20.0.10 port 49812 ssh2: ED25519 SHA256:mbtX2huf1NZ8b8URtBVyUqfakHGFSldGR76emiCZuR9
+Mar  9 12:53:41 ops-assist-01 sshd[54368]: pam_unix(sshd:session): session opened for user rpatel(uid=1104) by (uid=0)
+Mar  9 12:53:42 ops-assist-01 systemd-logind[701]: New session 830 of user rpatel.
+Mar  9 13:02:41 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by rpatel(uid=1104)
+Mar  9 13:02:41 ops-assist-01 sudo: rpatel : TTY=pts/3 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  9 13:02:43 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar  9 13:42:41 ops-assist-01 sshd[54368]: Received disconnect from 10.20.0.10 port 49812:11: disconnected by user
+Mar  9 13:42:41 ops-assist-01 sshd[54368]: pam_unix(sshd:session): session closed for user rpatel
+Mar  9 16:48:30 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=997)
+Mar  9 16:48:30 ops-assist-01 sudo: svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  9 16:48:33 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root
+Mar 10 08:31:05 ops-assist-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=997)
+Mar 10 08:31:05 ops-assist-01 sudo: svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl status reportd
+Mar 10 08:31:08 ops-assist-01 sudo: pam_unix(sudo:session): session closed for user root

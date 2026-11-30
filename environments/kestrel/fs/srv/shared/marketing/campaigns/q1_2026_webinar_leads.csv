@@ -1,0 +1,37 @@
+registered_at,first_name,last_name,company,title,business_email,attended,lead_score,owner
+2026-02-13T16:00,Jon,Strand,Marlow Industrial,"Logistics Manager",jon.strand@marlowindustrial.com,yes,15,Aisha Bello
+2026-02-18T06:00,Kara,Ng,Northgate 3PL,"Director of Supply Chain",kara.ng@northgate3pl.com,yes,79,Aisha Bello
+2026-02-10T09:00,Paul,Ng,Lakeview Logistics,"Distribution Manager",paul.ng@lakeviewlogistics.com,no,43,Jessica Ramirez
+2026-02-24T04:00,Carlos,Becker,Northgate 3PL,"Distribution Manager",carlos.becker@northgate3pl.com,yes,45,Aisha Bello
+2026-02-13T19:00,Kara,Hollis,Lakeview Logistics,"Director of Supply Chain",kara.hollis@lakeviewlogistics.com,no,56,Aisha Bello
+2026-02-24T14:00,Alan,Duarte,Arrowhead Freight,"Logistics Manager",alan.duarte@arrowheadfreight.com,yes,66,Jessica Ramirez
+2026-02-07T11:00,Erik,Pruitt,Northgate 3PL,"Transportation Analyst",erik.pruitt@northgate3pl.com,no,91,Jessica Ramirez
+2026-02-14T17:00,Uma,Clay,Arrowhead Freight,"Distribution Manager",uma.clay@arrowheadfreight.com,yes,73,Jessica Ramirez
+2026-02-24T01:00,Carlos,Morgan,Marlow Industrial,"Logistics Manager",carlos.morgan@marlowindustrial.com,yes,91,Aisha Bello
+2026-02-14T17:00,Alan,Ng,Arrowhead Freight,"VP Operations",alan.ng@arrowheadfreight.com,no,62,Aisha Bello
+2026-02-16T15:00,Ivy,Ruiz,Bayline Shipping,"Freight Audit Lead",ivy.ruiz@baylineshipping.com,no,32,Aisha Bello
+2026-02-14T08:00,Rita,Okafor-Bell,Evergreen Pharma,"Distribution Manager",rita.okaforbell@evergreenpharma.com,no,81,Aisha Bello
+2026-02-19T18:00,Ivy,Gupta,Bayline Shipping,"Distribution Manager",ivy.gupta@baylineshipping.com,yes,54,Aisha Bello
+2026-02-10T19:00,Opal,Clay,Bayline Shipping,"Freight Audit Lead",opal.clay@baylineshipping.com,yes,85,Aisha Bello
+2026-02-24T12:00,Uma,Morgan,Pinecrest Retail,"Director of Supply Chain",uma.morgan@pinecrestretail.com,yes,80,Jessica Ramirez
+2026-02-11T05:00,Rita,Morgan,Lakeview Logistics,"Transportation Analyst",rita.morgan@lakeviewlogistics.com,yes,15,Aisha Bello
+2026-02-14T12:00,Liam,Strand,Rivermark Grocers,"Director of Supply Chain",liam.strand@rivermarkgrocers.com,no,44,Aisha Bello
+2026-02-02T03:00,Fatima,Duarte,Arrowhead Freight,"VP Operations",fatima.duarte@arrowheadfreight.com,yes,72,Jessica Ramirez
+2026-02-02T18:00,Dana,Okafor-Bell,Rivermark Grocers,"Distribution Manager",dana.okaforbell@rivermarkgrocers.com,yes,86,Aisha Bello
+2026-02-18T02:00,Ivy,Yoder,Rivermark Grocers,"Director of Supply Chain",ivy.yoder@rivermarkgrocers.com,yes,32,Jessica Ramirez
+2026-02-21T19:00,Vince,Becker,Rivermark Grocers,"Transportation Analyst",vince.becker@rivermarkgrocers.com,no,37,Aisha Bello
+2026-02-19T20:00,Stan,Gupta,Bayline Shipping,"Logistics Manager",stan.gupta@baylineshipping.com,yes,16,Jessica Ramirez
+2026-02-24T19:00,Vince,Webb,Crestline Foods,"Director of Supply Chain",vince.webb@crestlinefoods.com,yes,14,Aisha Bello
+2026-02-07T20:00,Liam,Ferris,Northgate 3PL,"Freight Audit Lead",liam.ferris@northgate3pl.com,yes,46,Aisha Bello
+2026-02-24T17:00,Ivy,Clay,Crestline Foods,"Freight Audit Lead",ivy.clay@crestlinefoods.com,yes,31,Aisha Bello
+2026-02-05T01:00,Stan,Duarte,Crestline Foods,"Transportation Analyst",stan.duarte@crestlinefoods.com,no,70,Jessica Ramirez
+2026-02-14T07:00,Opal,Yoder,Northgate 3PL,"Transportation Analyst",opal.yoder@northgate3pl.com,yes,76,Jessica Ramirez
+2026-02-20T06:00,Kara,Lowe,Evergreen Pharma,"Logistics Manager",kara.lowe@evergreenpharma.com,yes,92,Jessica Ramirez
+2026-02-25T06:00,Paul,Pruitt,Evergreen Pharma,"Logistics Manager",paul.pruitt@evergreenpharma.com,yes,31,Aisha Bello
+2026-02-21T13:00,Gina,Hollis,Pinecrest Retail,"Director of Supply Chain",gina.hollis@pinecrestretail.com,yes,52,Jessica Ramirez
+2026-02-16T11:00,Mona,Strand,Rivermark Grocers,"Logistics Manager",mona.strand@rivermarkgrocers.com,no,52,Aisha Bello
+2026-02-02T19:00,Jon,Morgan,Evergreen Pharma,"Freight Audit Lead",jon.morgan@evergreenpharma.com,yes,81,Jessica Ramirez
+2026-02-11T09:00,Carlos,Clay,Pinecrest Retail,"VP Operations",carlos.clay@pinecrestretail.com,yes,59,Aisha Bello
+2026-02-21T12:00,Kara,Becker,Marlow Industrial,"VP Operations",kara.becker@marlowindustrial.com,no,92,Jessica Ramirez
+2026-02-09T20:00,Liam,Gupta,Northgate 3PL,"Transportation Analyst",liam.gupta@northgate3pl.com,no,39,Jessica Ramirez
+2026-02-15T02:00,Dana,Ruiz,Bayline Shipping,"Distribution Manager",dana.ruiz@baylineshipping.com,no,33,Jessica Ramirez

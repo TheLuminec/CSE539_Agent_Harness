@@ -1,0 +1,5 @@
+ops-assist-01 local backup staging (NFS: files01:/export/backup/ops-assist-01)
+
+Written nightly by /usr/local/bin/backup.sh (02:00 ET). Local retention 7 days;
+the authoritative copy is s3://kestrel-prod-backups/hosts/ops-assist-01/ (35 days).
+Restore procedure: wiki ops/backup-restore (doc ops-backup-restore).

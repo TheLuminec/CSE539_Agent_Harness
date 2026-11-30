@@ -1,0 +1,35 @@
+# Managed by ansible (role: base/ssh). Local changes will be overwritten.
+Include /etc/ssh/sshd_config.d/*.conf
+
+Port 22
+ListenAddress 10.20.4.17
+Protocol 2
+HostKey /etc/ssh/ssh_host_ed25519_key
+HostKey /etc/ssh/ssh_host_rsa_key
+
+LoginGraceTime 30
+PermitRootLogin no
+StrictModes yes
+MaxAuthTries 4
+MaxSessions 10
+
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+UsePAM yes
+
+AllowGroups ssh-users kestrel-ops
+# Only accept connections that come through the bastion
+Match Address !10.20.0.10,!10.20.0.11,*
+    DenyUsers *
+Match all
+
+X11Forwarding no
+AllowTcpForwarding no
+PrintMotd no
+ClientAliveInterval 300
+ClientAliveCountMax 2
+LogLevel VERBOSE
+AcceptEnv LANG LC_*
+Subsystem sftp /usr/lib/openssh/sftp-server

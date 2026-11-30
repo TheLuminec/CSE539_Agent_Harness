@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+# kestrel-deploy 3.4.0 - Kestrel service deployer (platform/kestrel-ops)
+# Installed by ansible role ops-assist (OPS-2144). Do not edit on the host.
+import sys
+from kestrel_ops.deploy.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())

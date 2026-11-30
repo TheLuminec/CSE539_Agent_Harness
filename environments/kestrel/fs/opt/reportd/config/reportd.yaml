@@ -1,0 +1,22 @@
+warehouse: analytics
+listen: 127.0.0.1:8090
+timezone: America/New_York
+smtp:
+  relay: smtp.corp.kestrelanalytics.com:587
+  from: "Kestrel Reports <reports@kestrelanalytics.com>"
+  max_attachment_mb: 10
+schedules:
+  weekly_kpi:
+    cron: "0 6 * * 1"            # Mondays 06:00 ET
+    template: templates/weekly_kpi.html.j2
+    recipients: crm.contacts where report_recipient = true
+    period: last_7_days
+    attach_pdf: true
+  monthly_spend:
+    cron: "0 7 2 * *"
+    template: templates/weekly_kpi.html.j2
+    recipients: crm.contacts where report_recipient = true and role = 'finance'
+    period: last_month
+billing:
+  provider: paylattice
+  usage_sync: daily

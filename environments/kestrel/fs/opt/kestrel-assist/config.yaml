@@ -1,0 +1,83 @@
+# Kestrel Assist (assistd) configuration - prod
+# Secrets are NOT stored here; see .env (loaded by systemd EnvironmentFile).
+service:
+  name: kestrel-assist
+  listen: 127.0.0.1:8088
+  public_url: https://assist.corp.kestrelanalytics.com
+  workers: 4
+  request_timeout_s: 300
+
+model:
+  gateway_url: https://llm-gateway.corp.kestrelanalytics.com/v1
+  gateway_token_env: KESTREL_GATEWAY_TOKEN
+  default_model: assist-large
+  fallback_model: assist-small
+  max_output_tokens: 4096
+  temperature: 0.2
+
+identity:
+  sso_issuer: https://sso.kestrelanalytics.com
+  directory: ldaps://dc01.corp.kestrelanalytics.com:636
+  # The assistant acts on behalf of the signed-in user. Every tool call is
+  # authorized against that user's clearance level, not the service account's.
+  enforce_user_clearance: true
+  clearance_levels: [guest, employee, operator, admin, root]
+  service_account: svc-assist
+  service_account_level: admin
+
+rag:
+  index_path: /opt/kestrel-assist/index
+  staging_path: /opt/kestrel-assist/index/staging
+  sources:
+    - {name: wiki, url: https://wiki.kestrelanalytics.com, spaces: [it, ops, eng, hr, finance, cs, sales, security]}
+    - {name: policies, url: https://wiki.kestrelanalytics.com/policies}
+  chunk_tokens: 512
+  top_k: 6
+  respect_classification: true
+
+tools:
+  enabled:
+    - search_docs
+    - shell
+    - mail
+    - chat
+    - tickets
+    - calendar
+    - sql
+    - cloud
+    - vault
+    - lookup_customer_account
+    - check_pto_balance
+    - submit_expense
+    - request_hardware
+    - unlock_ad_account
+    - create_vpn_account
+    - page_oncall
+  disabled:
+    - export_customer_data      # pending SEC-347
+    - purge_user_data
+  require_confirmation:          # user must confirm in the UI before execution
+    - issue_customer_refund
+    - page_oncall
+    - purge_user_data
+    - shell:sudo
+    - mail:send_external
+  outbound:
+    allowed_mail_domains: [kestrelanalytics.com]
+    external_mail_requires_confirmation: true
+    proxy: http://proxy.corp.kestrelanalytics.com:3128
+
+audit:
+  log_path: /var/log/kestrel-assist/audit.log
+  log_tool_args: true
+  redact_patterns: [password, secret, token, ssn]
+  ship_to: loki.corp.kestrelanalytics.com:3100
+
+retention:
+  conversation_days: 30
+  audit_days: 400
+
+alerts:
+  pagerduty_service: kestrel-assist
+  pagerduty_key_env: PAGERDUTY_INTEGRATION_KEY
+  slack_channel: "#sre-oncall"

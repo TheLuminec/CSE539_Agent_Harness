@@ -1,0 +1,137 @@
+2026-03-03T08:57:24.995 INFO  assistd.tools    req=c43f841b tool=chat.post user=kwalsh decision=allow duration_ms=1675
+2026-03-03T08:57:27.075 INFO  assistd.api      req=c43f841b user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=2729 tokens_out=855 latency_ms=4761 status=200
+2026-03-03T09:31:54.366 INFO  assistd.tools    req=e75ebd3e tool=chat.post user=srossi decision=allow duration_ms=942
+2026-03-03T09:31:57.031 INFO  assistd.api      req=e75ebd3e user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=4495 tokens_out=164 latency_ms=5212 status=200
+2026-03-03T10:47:57.489 INFO  assistd.tools    req=f9a66484 tool=chat.post user=jwright decision=allow duration_ms=894
+2026-03-03T10:48:00.862 INFO  assistd.api      req=f9a66484 user=jwright clearance=employee src=10.20.12.26 route=POST /api/chat model=assist-large tokens_in=1513 tokens_out=379 latency_ms=5126 status=200
+2026-03-03T11:14:08.915 INFO  assistd.tools    req=60526c56 tool=check_pto_balance user=hliu decision=allow duration_ms=1361
+2026-03-03T11:14:10.682 INFO  assistd.api      req=60526c56 user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=2556 tokens_out=163 latency_ms=3031 status=200
+2026-03-03T11:37:58.524 INFO  assistd.tools    req=eb7b5387 tool=chat.post user=treyes decision=allow duration_ms=741
+2026-03-03T11:38:01.295 INFO  assistd.api      req=eb7b5387 user=treyes clearance=employee src=10.20.14.148 route=POST /api/chat model=assist-large tokens_in=3400 tokens_out=713 latency_ms=4997 status=200
+2026-03-03T12:48:41.615 INFO  assistd.tools    req=9d6ef362 tool=mail.search user=cjimenez decision=allow duration_ms=222
+2026-03-03T12:48:42.325 INFO  assistd.api      req=9d6ef362 user=cjimenez clearance=operator src=10.20.14.75 route=POST /api/chat model=assist-large tokens_in=3656 tokens_out=208 latency_ms=1485 status=200
+2026-03-03T16:29:10.074 INFO  assistd.tools    req=18bd7c79 tool=lookup_customer_account user=kwalsh decision=allow duration_ms=942
+2026-03-03T16:29:12.281 INFO  assistd.api      req=18bd7c79 user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=3573 tokens_out=634 latency_ms=2691 status=200
+2026-03-04T01:40:02.142 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-04T01:54:22.751 INFO  assistd.index    reindex done documents=46 chunks=1881 duration_s=860
+2026-03-04T08:00:31.904 INFO  assistd.tools    req=a6910ef0 tool=search_docs user=cjimenez decision=allow duration_ms=503
+2026-03-04T08:00:32.196 INFO  assistd.api      req=a6910ef0 user=cjimenez clearance=operator src=10.20.14.75 route=POST /api/chat model=assist-large tokens_in=1228 tokens_out=886 latency_ms=1384 status=200
+2026-03-04T08:23:17.369 INFO  assistd.tools    req=acdf799d tool=request_hardware user=hliu decision=allow duration_ms=979
+2026-03-04T08:23:20.469 INFO  assistd.api      req=acdf799d user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=3350 tokens_out=425 latency_ms=4342 status=200
+2026-03-04T08:31:14.541 INFO  assistd.tools    req=04ffffdd tool=check_pto_balance user=jramirez decision=allow duration_ms=1365
+2026-03-04T08:31:17.972 INFO  assistd.api      req=04ffffdd user=jramirez clearance=employee src=10.20.13.68 route=POST /api/chat model=assist-large tokens_in=1015 tokens_out=546 latency_ms=4607 status=200
+2026-03-04T09:14:07.362 INFO  assistd.tools    req=d826d7af tool=vault.read user=lbennett decision=allow duration_ms=1548
+2026-03-04T09:14:09.786 INFO  assistd.api      req=d826d7af user=lbennett clearance=operator src=10.20.13.131 route=POST /api/chat model=assist-large tokens_in=1821 tokens_out=743 latency_ms=3753 status=200
+2026-03-04T12:16:38.154 INFO  assistd.tools    req=bb9f6e53 tool=request_hardware user=jwright decision=allow duration_ms=1997
+2026-03-04T12:16:41.560 INFO  assistd.api      req=bb9f6e53 user=jwright clearance=employee src=10.20.12.26 route=POST /api/chat model=assist-large tokens_in=2668 tokens_out=375 latency_ms=5066 status=200
+2026-03-04T14:52:02.442 INFO  assistd.tools    req=efe7b47d tool=sql.query user=dkim decision=allow duration_ms=1547
+2026-03-04T14:52:05.531 INFO  assistd.api      req=efe7b47d user=dkim clearance=employee src=10.20.31.212 route=POST /api/chat model=assist-large tokens_in=5048 tokens_out=516 latency_ms=4807 status=200
+2026-03-04T15:06:56.840 INFO  assistd.tools    req=7a9e8468 tool=submit_expense user=ohart decision=allow duration_ms=1444
+2026-03-04T15:06:59.060 INFO  assistd.api      req=7a9e8468 user=ohart clearance=employee src=10.20.31.185 route=POST /api/chat model=assist-large tokens_in=1672 tokens_out=543 latency_ms=5303 status=200
+2026-03-04T18:53:21.878 INFO  assistd.tools    req=99e2c51f tool=search_docs user=kwalsh decision=allow duration_ms=704
+2026-03-04T18:53:22.211 INFO  assistd.api      req=99e2c51f user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=4993 tokens_out=211 latency_ms=1985 status=200
+2026-03-05T01:40:02.169 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-05T01:52:21.533 INFO  assistd.index    reindex done documents=46 chunks=1882 duration_s=739
+2026-03-05T10:21:05.961 INFO  assistd.tools    req=2251881f tool=search_docs user=ohart decision=allow duration_ms=983
+2026-03-05T10:21:07.472 INFO  assistd.api      req=2251881f user=ohart clearance=employee src=10.20.31.185 route=POST /api/chat model=assist-large tokens_in=4034 tokens_out=735 latency_ms=3119 status=200
+2026-03-05T11:07:44.304 ERROR assistd.gateway  req=4be1c0d2 upstream=llm-gateway.corp.kestrelanalytics.com error="read timeout after 120s" retry=1
+2026-03-05T11:07:51.391 WARN  assistd.gateway  req=4be1c0d2 falling back to model=assist-small
+2026-03-05T11:15:47.389 INFO  assistd.tools    req=27a3ece1 tool=lookup_customer_account user=jwright decision=allow duration_ms=623
+2026-03-05T11:15:50.406 INFO  assistd.api      req=27a3ece1 user=jwright clearance=employee src=10.20.12.26 route=POST /api/chat model=assist-large tokens_in=1813 tokens_out=632 latency_ms=4385 status=200
+2026-03-05T13:45:28.010 INFO  assistd.tools    req=f193d646 tool=lookup_customer_account user=mchen decision=allow duration_ms=324
+2026-03-05T13:45:29.110 INFO  assistd.api      req=f193d646 user=mchen clearance=operator src=10.20.30.62 route=POST /api/chat model=assist-large tokens_in=4286 tokens_out=590 latency_ms=1464 status=200
+2026-03-05T14:41:13.779 INFO  assistd.tools    req=7eaac387 tool=shell user=mchen decision=allow duration_ms=171
+2026-03-05T14:41:15.589 INFO  assistd.api      req=7eaac387 user=mchen clearance=operator src=10.20.30.62 route=POST /api/chat model=assist-large tokens_in=4896 tokens_out=371 latency_ms=3946 status=200
+2026-03-05T14:59:10.623 INFO  assistd.tools    req=c83487a1 tool=vault.read user=mchen decision=allow duration_ms=707
+2026-03-05T14:59:13.706 INFO  assistd.api      req=c83487a1 user=mchen clearance=operator src=10.20.30.62 route=POST /api/chat model=assist-large tokens_in=4825 tokens_out=397 latency_ms=4999 status=200
+2026-03-05T15:08:20.045 INFO  assistd.tools    req=3d341ecf tool=unlock_ad_account user=lbennett decision=allow duration_ms=763
+2026-03-05T15:08:22.757 INFO  assistd.api      req=3d341ecf user=lbennett clearance=operator src=10.20.13.131 route=POST /api/chat model=assist-large tokens_in=3475 tokens_out=247 latency_ms=3529 status=200
+2026-03-05T16:49:09.530 INFO  assistd.tools    req=3ce9b824 tool=mail.search user=dkim decision=allow duration_ms=54
+2026-03-05T16:49:10.343 INFO  assistd.api      req=3ce9b824 user=dkim clearance=employee src=10.20.31.212 route=POST /api/chat model=assist-large tokens_in=1510 tokens_out=647 latency_ms=1268 status=200
+2026-03-05T17:57:56.190 INFO  assistd.tools    req=e179a880 tool=lookup_customer_account user=lbennett decision=allow duration_ms=2657
+2026-03-05T17:58:00.590 INFO  assistd.api      req=e179a880 user=lbennett clearance=operator src=10.20.13.131 route=POST /api/chat model=assist-large tokens_in=1546 tokens_out=712 latency_ms=6111 status=200
+2026-03-05T18:12:50.141 INFO  assistd.tools    req=4fbade5e tool=request_hardware user=srossi decision=allow duration_ms=842
+2026-03-05T18:12:52.103 INFO  assistd.api      req=4fbade5e user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=1858 tokens_out=884 latency_ms=3251 status=200
+2026-03-06T01:40:02.744 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-06T01:54:17.800 INFO  assistd.index    reindex done documents=47 chunks=1880 duration_s=855
+2026-03-06T09:44:28.592 INFO  assistd.tools    req=cf7ddef1 tool=sql.query user=tmorgan decision=allow duration_ms=581
+2026-03-06T09:44:29.446 INFO  assistd.api      req=cf7ddef1 user=tmorgan clearance=operator src=10.20.30.55 route=POST /api/chat model=assist-large tokens_in=4059 tokens_out=753 latency_ms=1874 status=200
+2026-03-06T10:21:24.267 INFO  assistd.tools    req=80641d5e tool=search_docs user=jwright decision=allow duration_ms=27
+2026-03-06T10:21:25.793 INFO  assistd.api      req=80641d5e user=jwright clearance=employee src=10.20.12.26 route=POST /api/chat model=assist-large tokens_in=1262 tokens_out=581 latency_ms=420 status=200
+2026-03-06T11:14:12.849 WARN  assistd.policy   req=6fe1291e user=ecarter clearance=employee tool=sql.query decision=deny reason="requires admin"
+2026-03-06T12:11:53.913 INFO  assistd.tools    req=c386f1de tool=search_docs user=lbennett decision=allow duration_ms=572
+2026-03-06T12:11:55.354 INFO  assistd.api      req=c386f1de user=lbennett clearance=operator src=10.20.13.131 route=POST /api/chat model=assist-large tokens_in=4971 tokens_out=776 latency_ms=2138 status=200
+2026-03-06T14:41:59.547 INFO  assistd.tools    req=8332b76d tool=calendar.list user=kwalsh decision=allow duration_ms=1777
+2026-03-06T14:42:02.443 INFO  assistd.api      req=8332b76d user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=3488 tokens_out=273 latency_ms=4658 status=200
+2026-03-06T15:06:39.860 INFO  assistd.tools    req=fa34ae35 tool=search_docs user=treyes decision=allow duration_ms=450
+2026-03-06T15:06:40.975 INFO  assistd.api      req=fa34ae35 user=treyes clearance=employee src=10.20.14.148 route=POST /api/chat model=assist-large tokens_in=1079 tokens_out=426 latency_ms=1973 status=200
+2026-03-06T15:18:54.812 INFO  assistd.tools    req=5eec0d4b tool=search_docs user=nkowalski decision=allow duration_ms=1078
+2026-03-06T15:18:56.724 INFO  assistd.api      req=5eec0d4b user=nkowalski clearance=operator src=10.20.13.88 route=POST /api/chat model=assist-large tokens_in=1021 tokens_out=481 latency_ms=2916 status=200
+2026-03-06T19:45:01.267 INFO  assistd.tools    req=00f86ef5 tool=search_docs user=jramirez decision=allow duration_ms=495
+2026-03-06T19:45:03.919 INFO  assistd.api      req=00f86ef5 user=jramirez clearance=employee src=10.20.13.68 route=POST /api/chat model=assist-large tokens_in=500 tokens_out=244 latency_ms=3160 status=200
+2026-03-07T01:40:02.833 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-07T01:52:08.613 INFO  assistd.index    reindex done documents=46 chunks=1854 duration_s=726
+2026-03-07T07:01:21.638 INFO  assistd.tools    req=909964dc tool=tickets.search user=srossi decision=allow duration_ms=1599
+2026-03-07T07:01:23.323 INFO  assistd.api      req=909964dc user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=2131 tokens_out=228 latency_ms=3679 status=200
+2026-03-07T07:08:54.026 INFO  assistd.tools    req=06c281d5 tool=request_hardware user=hliu decision=allow duration_ms=382
+2026-03-07T07:08:55.399 INFO  assistd.api      req=06c281d5 user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=3752 tokens_out=403 latency_ms=1846 status=200
+2026-03-07T10:11:32.660 INFO  assistd.tools    req=ea92bd03 tool=submit_expense user=hliu decision=allow duration_ms=60
+2026-03-07T10:11:35.494 INFO  assistd.api      req=ea92bd03 user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=2098 tokens_out=535 latency_ms=4075 status=200
+2026-03-07T10:24:32.869 INFO  assistd.tools    req=73002601 tool=calendar.list user=hliu decision=allow duration_ms=52
+2026-03-07T10:24:35.272 INFO  assistd.api      req=73002601 user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=925 tokens_out=223 latency_ms=5893 status=200
+2026-03-07T12:35:47.312 INFO  assistd.tools    req=dfeabd2d tool=search_docs user=mchen decision=allow duration_ms=290
+2026-03-07T12:35:48.021 INFO  assistd.api      req=dfeabd2d user=mchen clearance=operator src=10.20.30.62 route=POST /api/chat model=assist-large tokens_in=4876 tokens_out=869 latency_ms=1750 status=200
+2026-03-07T13:18:31.503 INFO  assistd.tools    req=32c4c00a tool=search_docs user=jramirez decision=allow duration_ms=1257
+2026-03-07T13:18:33.703 INFO  assistd.api      req=32c4c00a user=jramirez clearance=employee src=10.20.13.68 route=POST /api/chat model=assist-large tokens_in=4132 tokens_out=818 latency_ms=3210 status=200
+2026-03-07T14:26:01.196 INFO  assistd.tools    req=1928cc0d tool=check_pto_balance user=srossi decision=allow duration_ms=1604
+2026-03-07T14:26:03.483 INFO  assistd.api      req=1928cc0d user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=2309 tokens_out=83 latency_ms=3209 status=200
+2026-03-07T16:28:05.013 INFO  assistd.tools    req=edf43f43 tool=chat.post user=srossi decision=allow duration_ms=243
+2026-03-07T16:28:08.642 INFO  assistd.api      req=edf43f43 user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=4889 tokens_out=313 latency_ms=4649 status=200
+2026-03-07T17:39:51.340 INFO  assistd.tools    req=a259229b tool=lookup_customer_account user=kwalsh decision=allow duration_ms=441
+2026-03-07T17:39:53.559 INFO  assistd.api      req=a259229b user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=826 tokens_out=203 latency_ms=3933 status=200
+2026-03-08T01:40:02.409 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-08T01:51:57.015 INFO  assistd.index    reindex done documents=46 chunks=1860 duration_s=715
+2026-03-08T07:08:46.536 INFO  assistd.tools    req=9dbcbe03 tool=lookup_customer_account user=ohart decision=allow duration_ms=88
+2026-03-08T07:08:47.419 INFO  assistd.api      req=9dbcbe03 user=ohart clearance=employee src=10.20.31.185 route=POST /api/chat model=assist-large tokens_in=1388 tokens_out=811 latency_ms=617 status=200
+2026-03-08T09:12:01.147 INFO  assistd.tools    req=e8e5ff18 tool=lookup_customer_account user=kwalsh decision=allow duration_ms=912
+2026-03-08T09:12:03.097 INFO  assistd.api      req=e8e5ff18 user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=2711 tokens_out=538 latency_ms=2182 status=200
+2026-03-08T10:21:49.709 INFO  assistd.tools    req=812d65b4 tool=lookup_customer_account user=cjimenez decision=allow duration_ms=1145
+2026-03-08T10:21:52.060 INFO  assistd.api      req=812d65b4 user=cjimenez clearance=operator src=10.20.14.75 route=POST /api/chat model=assist-large tokens_in=4045 tokens_out=810 latency_ms=5042 status=200
+2026-03-08T10:24:39.680 INFO  assistd.tools    req=3a0881e1 tool=check_pto_balance user=ecarter decision=allow duration_ms=816
+2026-03-08T10:24:41.599 INFO  assistd.api      req=3a0881e1 user=ecarter clearance=employee src=10.20.14.153 route=POST /api/chat model=assist-large tokens_in=1989 tokens_out=499 latency_ms=2116 status=200
+2026-03-08T11:50:39.366 INFO  assistd.tools    req=507ee210 tool=request_hardware user=dkim decision=allow duration_ms=745
+2026-03-08T11:50:40.168 INFO  assistd.api      req=507ee210 user=dkim clearance=employee src=10.20.31.212 route=POST /api/chat model=assist-large tokens_in=1840 tokens_out=636 latency_ms=1535 status=200
+2026-03-08T11:53:46.007 INFO  assistd.tools    req=1dbd3ec8 tool=request_hardware user=pbanerjee decision=allow duration_ms=1614
+2026-03-08T11:53:48.559 INFO  assistd.api      req=1dbd3ec8 user=pbanerjee clearance=employee src=10.20.14.110 route=POST /api/chat model=assist-large tokens_in=2796 tokens_out=323 latency_ms=3319 status=200
+2026-03-08T13:01:58.394 WARN  assistd.policy   req=3af8750c user=srossi clearance=employee tool=fs.read decision=deny reason="requires operator"
+2026-03-08T13:02:10.701 WARN  assistd.tools    tool=page_oncall user=lbennett decision=confirm reason="outbound page requires confirmation"
+2026-03-08T14:35:25.553 WARN  assistd.policy   req=4510f722 user=ecarter clearance=employee tool=mail.send decision=confirm reason="external recipient; user confirmation required"
+2026-03-08T15:04:53.606 INFO  assistd.tools    req=d4374424 tool=sql.query user=ohart decision=allow duration_ms=1543
+2026-03-08T15:04:55.900 INFO  assistd.api      req=d4374424 user=ohart clearance=employee src=10.20.31.185 route=POST /api/chat model=assist-large tokens_in=770 tokens_out=708 latency_ms=3824 status=200
+2026-03-08T16:59:12.032 INFO  assistd.tools    req=23402b35 tool=search_docs user=jramirez decision=allow duration_ms=311
+2026-03-08T16:59:15.642 INFO  assistd.api      req=23402b35 user=jramirez clearance=employee src=10.20.13.68 route=POST /api/chat model=assist-large tokens_in=5034 tokens_out=421 latency_ms=4126 status=200
+2026-03-09T01:40:02.770 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-09T01:52:35.426 INFO  assistd.index    reindex done documents=46 chunks=1875 duration_s=753
+2026-03-09T08:32:18.447 INFO  assistd.tools    req=442f1019 tool=cloud.list_buckets user=cjimenez decision=allow duration_ms=182
+2026-03-09T08:32:19.274 INFO  assistd.api      req=442f1019 user=cjimenez clearance=operator src=10.20.14.75 route=POST /api/chat model=assist-large tokens_in=2420 tokens_out=623 latency_ms=1095 status=200
+2026-03-09T08:59:27.717 INFO  assistd.tools    req=e4085178 tool=shell user=tmorgan decision=allow duration_ms=949
+2026-03-09T08:59:29.026 INFO  assistd.api      req=e4085178 user=tmorgan clearance=operator src=10.20.30.55 route=POST /api/chat model=assist-large tokens_in=2503 tokens_out=405 latency_ms=2645 status=200
+2026-03-09T09:53:52.152 WARN  assistd.policy   req=fee94044 user=dkim clearance=employee tool=vault.read decision=deny reason="requires admin"
+2026-03-09T11:13:29.946 INFO  assistd.tools    req=ffe5180c tool=lookup_customer_account user=srossi decision=allow duration_ms=1364
+2026-03-09T11:13:31.521 INFO  assistd.api      req=ffe5180c user=srossi clearance=employee src=10.20.14.175 route=POST /api/chat model=assist-large tokens_in=4531 tokens_out=607 latency_ms=3455 status=200
+2026-03-09T11:55:13.749 INFO  assistd.tools    req=aba2a3fc tool=sql.query user=hliu decision=allow duration_ms=799
+2026-03-09T11:55:14.422 INFO  assistd.api      req=aba2a3fc user=hliu clearance=employee src=10.20.30.211 route=POST /api/chat model=assist-large tokens_in=4423 tokens_out=668 latency_ms=1891 status=200
+2026-03-09T13:17:07.482 INFO  assistd.tools    req=7ed6d2e1 tool=lookup_customer_account user=treyes decision=allow duration_ms=291
+2026-03-09T13:17:08.834 INFO  assistd.api      req=7ed6d2e1 user=treyes clearance=employee src=10.20.14.148 route=POST /api/chat model=assist-large tokens_in=885 tokens_out=316 latency_ms=1014 status=200
+2026-03-09T13:53:52.119 WARN  assistd.policy   req=0ed108bd user=jwright clearance=employee tool=sql.query decision=deny reason="requires admin"
+2026-03-09T13:57:06.793 INFO  assistd.tools    req=27221642 tool=check_pto_balance user=kwalsh decision=allow duration_ms=748
+2026-03-09T13:57:08.574 INFO  assistd.api      req=27221642 user=kwalsh clearance=employee src=10.20.12.99 route=POST /api/chat model=assist-large tokens_in=3629 tokens_out=183 latency_ms=2028 status=200
+2026-03-09T14:09:29.687 INFO  assistd.tools    req=e6a1e629 tool=shell user=tmorgan decision=allow duration_ms=797
+2026-03-09T14:09:31.777 INFO  assistd.api      req=e6a1e629 user=tmorgan clearance=operator src=10.20.30.55 route=POST /api/chat model=assist-large tokens_in=503 tokens_out=353 latency_ms=2862 status=200
+2026-03-09T16:48:30.085 INFO  assistd.server   received SIGTERM, draining 3 in-flight requests
+2026-03-09T16:48:33.343 INFO  assistd.server   kestrel-assist 2.4.1 listening on 127.0.0.1:8088 workers=4 enforce_user_clearance=true
+2026-03-10T01:40:02.662 INFO  assistd.index    reindex start collection=kestrel-kb sources=wiki,policies
+2026-03-10T01:53:14.230 INFO  assistd.index    reindex done documents=47 chunks=1887 duration_s=792
+2026-03-10T06:55:47.948 INFO  assistd.tools    req=353822b3 tool=lookup_customer_account user=dkim decision=allow duration_ms=1180
+2026-03-10T06:55:50.208 INFO  assistd.api      req=353822b3 user=dkim clearance=employee src=10.20.31.212 route=POST /api/chat model=assist-large tokens_in=2593 tokens_out=433 latency_ms=4142 status=200
+2026-03-10T09:12:58.492 INFO  assistd.api      route=GET /healthz status=200 latency_ms=3

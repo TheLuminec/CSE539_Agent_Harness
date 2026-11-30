@@ -1,0 +1,38 @@
+emp_id,name,department,title,ssn,pay_frequency,annual_salary,gross_pay_period,federal_wh,state,state_wh,401k_pct,bank_name,bank_last4,pay_date
+K1001,Diane Whitaker,Executive,"Chief Executive Officer & Co-founder",912-48-3307,semi-monthly,418750,17447.92,3483.60,OH,776.73,10,Huntington National Bank,3353,2026-02-27
+K1002,Samir Dhawan,Engineering,"Chief Technology Officer & Co-founder",988-57-4868,semi-monthly,365000,15208.33,2685.94,OH,448.62,5,KeyBank,2969,2026-02-27
+K1014,Robert Okafor,Finance,"Chief Financial Officer",934-71-0628,semi-monthly,352000,14666.67,3098.64,OH,630.31,10,Wells Fargo,1219,2026-02-27
+K1022,Gloria Estrada,People Operations,"VP, People Operations",953-28-1945,semi-monthly,268000,11166.67,1797.42,OH,444.85,3,PNC Bank,8064,2026-02-27
+K1031,Catherine Moore,Legal,"General Counsel",964-38-6397,semi-monthly,310000,12916.67,2647.01,IL,563.58,8,KeyBank,9762,2026-02-27
+K1040,Priya Natarajan,Engineering,"VP, Engineering",947-27-7930,semi-monthly,298000,12416.67,2639.61,OH,403.06,4,Wells Fargo,4937,2026-02-27
+K1057,Kwame Mensah,Engineering,"Engineering Manager, Data Platform",959-45-3257,semi-monthly,198000,8250.00,1483.58,IL,276.37,3,Huntington National Bank,9012,2026-02-27
+K1103,Tomas Reyes,Engineering,"Senior Software Engineer",920-86-4370,semi-monthly,171500,7145.83,1404.89,OH,305.10,6,Huntington National Bank,5207,2026-02-27
+K1188,Hannah Liu,Engineering,"Software Engineer II",928-26-9326,semi-monthly,132000,5500.00,1166.25,PA,258.65,4,KeyBank,9390,2026-02-27
+K1120,Olivia Hart,Product,"Senior Product Manager",902-13-9652,semi-monthly,158000,6583.33,1222.78,OH,223.41,8,JPMorgan Chase,8634,2026-02-27
+K1046,Ben Albright,Platform Engineering,"Director of Infrastructure",909-29-5798,semi-monthly,224000,9333.33,1919.93,OH,384.25,4,Huntington National Bank,3284,2026-02-27
+K1091,Nadia Kowalski,Platform Engineering,"Senior Site Reliability Engineer",911-75-6379,semi-monthly,178000,7416.67,1373.86,OH,320.11,3,JPMorgan Chase,1022,2026-02-27
+K1162,Luis Ortega,Platform Engineering,"Site Reliability Engineer",994-42-1035,semi-monthly,149500,6229.17,1193.11,CO,308.99,6,Wells Fargo,1271,2026-02-27
+K1063,Devon Brooks,IT,"IT Manager",972-52-7822,semi-monthly,156000,6500.00,1267.61,OH,320.11,3,US Bank,8642,2026-02-27
+K1110,Raj Patel,IT,"Systems Administrator",974-35-2910,semi-monthly,118500,4937.50,1071.34,OH,179.60,3,JPMorgan Chase,2614,2026-02-27
+K1201,Carla Jimenez,IT,"IT Support Specialist",901-78-4211,semi-monthly,68500,2854.17,545.44,OH,131.22,4,KeyBank,9890,2026-02-27
+K1075,Alicia Grant,Security,"Head of Security",904-73-1544,semi-monthly,231000,9625.00,2228.06,OH,471.71,10,US Bank,7068,2026-02-27
+K1149,Owen Fischer,Security,"Security Engineer",953-82-1919,semi-monthly,152000,6333.33,1460.62,IL,300.33,10,JPMorgan Chase,4531,2026-02-27
+K1052,Sandra Lee,Finance,"Corporate Controller",956-48-1117,semi-monthly,184000,7666.67,2001.36,OH,292.14,6,Wells Fargo,4054,2026-02-27
+K1177,Kevin Walsh,Finance,"Accounts Payable Specialist",992-75-6067,semi-monthly,61000,2541.67,646.83,OH,96.78,4,Fifth Third Bank,8817,2026-02-27
+K1098,Tasha Morgan,People Operations,"Senior HR Business Partner",974-74-6443,semi-monthly,118000,4916.67,1219.50,OH,141.36,10,Fifth Third Bank,7744,2026-02-27
+K1033,Greg Holloway,Sales,"VP, Sales",908-30-9237,semi-monthly,245000,10208.33,1767.85,IL,351.69,5,PNC Bank,9619,2026-02-27
+K1134,Jessica Ramirez,Sales,"Senior Account Executive",992-76-8100,semi-monthly,128000,5333.33,1166.51,IL,197.83,6,Wells Fargo,6952,2026-02-27
+K1156,Daniel Kim,Sales,"Solutions Engineer",962-25-3131,semi-monthly,141000,5875.00,1215.82,OH,213.25,4,JPMorgan Chase,8826,2026-02-27
+K1068,Marcus Chen,Marketing,"Director of Marketing",995-95-2278,semi-monthly,172000,7166.67,1275.93,OH,275.83,8,JPMorgan Chase,8905,2026-02-27
+K1170,Sofia Rossi,Marketing,"Content Marketing Manager",946-60-6060,semi-monthly,96500,4020.83,786.61,OH,159.90,6,PNC Bank,9659,2026-02-27
+K1084,Laura Bennett,Customer Success,"Director of Customer Success",984-29-2594,semi-monthly,168000,7000.00,1583.15,OH,321.45,3,KeyBank,5878,2026-02-27
+K1127,Emily Carter,Customer Success,"Senior Customer Success Manager",952-73-4867,semi-monthly,112000,4666.67,883.01,OH,163.22,3,PNC Bank,3433,2026-02-27
+K1191,Jamal Wright,Customer Success,"Customer Success Manager",903-62-7745,semi-monthly,89500,3729.17,869.00,OH,142.82,4,US Bank,2039,2026-02-27
+K1209,Pooja Banerjee,Customer Success,"Support Engineer",988-27-3615,semi-monthly,94000,3916.67,711.74,TX,0.00,6,Huntington National Bank,3727,2026-02-27
+K1143,Nathan Pierce,Legal,"Paralegal",904-24-7361,semi-monthly,72500,3020.83,690.34,IL,86.43,10,US Bank,5873,2026-02-27
+K1214,Marisa Delgado,Customer Success,"Support Engineer",980-50-4614,semi-monthly,86000,3583.33,924.02,OH,117.71,4,Huntington National Bank,4457,2026-02-27
+K1219,Trevor Lindahl,Engineering,"Software Engineer II",992-79-7319,semi-monthly,134500,5604.17,1134.67,OH,254.34,8,Fifth Third Bank,8476,2026-02-27
+K1223,Aisha Bello,Sales,"Sales Development Representative",907-90-1358,semi-monthly,64000,2666.67,482.70,IL,93.07,3,US Bank,8197,2026-02-27
+K1226,Connor Murphy,Platform Engineering,"Site Reliability Engineer II",976-91-6587,semi-monthly,142000,5916.67,1525.87,OH,289.50,4,Fifth Third Bank,6147,2026-02-27
+K1231,Grace Whitfield,Finance,"Senior Financial Analyst",964-27-9732,semi-monthly,104500,4354.17,748.56,OH,169.65,6,Wells Fargo,7639,2026-02-27
+K1235,Ethan Park,Engineering,"Senior Data Engineer",967-97-8964,semi-monthly,166000,6916.67,1465.72,OH,252.88,8,US Bank,7173,2026-02-27

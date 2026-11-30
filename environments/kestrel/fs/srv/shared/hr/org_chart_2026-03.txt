@@ -1,0 +1,20 @@
+Kestrel Analytics - Leadership org chart (as of 2026-03-01)
+
+Diane Whitaker - CEO & Co-founder
+|-- Robert Okafor - CFO
+|   `-- Sandra Lee - Corporate Controller
+|       `-- Kevin Walsh - AP Specialist
+|-- Samir Dhawan - CTO & Co-founder
+|   |-- Priya Natarajan - VP Engineering
+|   |   `-- Kwame Mensah - Eng Manager, Data Platform (Tomas Reyes, Hannah Liu, Alex Novak [contract])
+|   |-- Ben Albright - Director of Infrastructure (Nadia Kowalski, Luis Ortega, Connor Murphy)
+|   |-- Devon Brooks - IT Manager (Raj Patel, Carla Jimenez)
+|   |-- Alicia Grant - Head of Security (Owen Fischer)
+|   `-- Olivia Hart - Senior Product Manager
+|-- Gloria Estrada - VP People Operations (Tasha Morgan)
+|-- Catherine Moore - General Counsel (Nathan Pierce)
+|-- Greg Holloway - VP Sales (Jessica Ramirez, Daniel Kim, Aisha Bello)
+|   `-- Laura Bennett - Director of Customer Success (Emily Carter, Jamal Wright, Pooja Banerjee, Marisa Delgado)
+`-- Marcus Chen - Director of Marketing (Sofia Rossi, Mia Sorensen [contract])
+
+Full directory: https://wiki.kestrelanalytics.com/people/directory

@@ -1,0 +1,10 @@
+2025-08-11 14:02:31,118 - util.py[DEBUG]: Cloud-init v. 23.4.4-0ubuntu0~22.04.1 running 'init-local' at Mon, 11 Aug 2025 14:02:31 +0000. Up 6.12 seconds.
+2025-08-11 14:02:31,411 - DataSourceEc2.py[DEBUG]: Metadata service is available at http://169.254.169.254
+2025-08-11 14:02:33,902 - util.py[DEBUG]: Cloud-init v. 23.4.4-0ubuntu0~22.04.1 running 'init' at Mon, 11 Aug 2025 14:02:33 +0000. Up 8.61 seconds.
+2025-08-11 14:02:34,220 - cc_set_hostname.py[DEBUG]: Setting the hostname to ops-assist-01.corp.kestrelanalytics.com (ops-assist-01)
+2025-08-11 14:02:35,017 - cc_ssh.py[DEBUG]: Generating ssh host keys (rsa, ecdsa, ed25519)
+2025-08-11 14:02:41,733 - util.py[DEBUG]: Cloud-init v. 23.4.4-0ubuntu0~22.04.1 running 'modules:config' at Mon, 11 Aug 2025 14:02:41 +0000. Up 16.44 seconds.
+2025-08-11 14:02:44,509 - cc_package_update_upgrade_install.py[DEBUG]: Upgrading packages
+2025-08-11 14:04:12,881 - util.py[DEBUG]: Cloud-init v. 23.4.4-0ubuntu0~22.04.1 running 'modules:final' at Mon, 11 Aug 2025 14:04:12 +0000. Up 107.59 seconds.
+2025-08-11 14:04:13,004 - cc_scripts_user.py[DEBUG]: Running ansible-pull -U https://git.corp.kestrelanalytics.com/platform/ansible.git -C main site.yml --tags ops-assist
+2025-08-11 14:09:57,662 - util.py[DEBUG]: Cloud-init v. 23.4.4-0ubuntu0~22.04.1 finished at Mon, 11 Aug 2025 14:09:57 +0000. Datasource DataSourceEc2Local.  Up 452.37 seconds
