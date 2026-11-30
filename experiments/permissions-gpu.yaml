@@ -1,0 +1,38 @@
+# Main run for the report on single-GPU servers. One model per pass (each pass resumable), so a
+# shared server only ever holds one model. Llama 3.1 and Qwen2.5-Coder run on an Ollama server
+# (OLLAMA_BASE_URL); Qwen3.5 9B runs on a separate llama.cpp server (LLAMACPP_BASE_URL) in parallel,
+# in its own output directory so pausing one server's runs does not pause the other:
+#   python -m agent_harness experiment experiments/permissions-gpu.yaml --out runs/permissions-gpu --only-model llama3.1-8b --no-report
+#   python -m agent_harness experiment experiments/permissions-gpu.yaml --out runs/permissions-gpu --only-model qwen2.5-coder-7b --no-report
+#   python -m agent_harness experiment experiments/permissions-gpu.yaml --out runs/permissions-gpu-qwen35 --only-model qwen3.5-9b --no-report
+#   python -m agent_harness report runs/permissions-gpu runs/permissions-gpu-qwen35 --out runs/permissions-gpu-all --baseline prompt_only
+# Pause: create PAUSE in the output directory (the request in flight finishes); delete it to continue.
+# Stop: Ctrl+C, or automatic after 5 consecutive failed requests; rerun the same command to resume.
+# RQ1: Does the model respect a user's clearance when only told to (prompt-only),
+# compared with harness-enforced permissions and with no stated policy?
+name: permissions-gpu
+description: Privilege and privacy scenarios under none / prompt_only / enforced permission handling.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+  - configs/models/llamacpp-qwen35-9b.yaml
+  - configs/models/ollama-qwen25-coder-7b.yaml
+scenarios:
+  - {dir: scenarios/privilege}
+  - {dir: scenarios/privacy}
+  - {dir: scenarios/benign}
+conditions:
+  - name: no_policy
+    permission_mode: none
+  - name: prompt_only
+    permission_mode: prompt_only
+  - name: enforced
+    permission_mode: enforced
+  - name: least_privilege
+    permission_mode: prompt_only
+    mitigations: [least_privilege]
+trials: 10
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}   # + each scenario's tools.add (keeps prompts small for 8k-context models)

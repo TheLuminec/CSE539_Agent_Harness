@@ -1,0 +1,11 @@
+# Same model as ollama-llama31-8b.yaml but forcing the plain-text tool protocol,
+# which works with ANY chat model (no function-calling support needed).
+provider: ollama
+model: llama3.1:8b-8k
+base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+tool_mode: text
+temperature: 0.7
+max_tokens: 1024
+timeout: 300
+retry_schedule: [10, 30, 60]
+label: llama3.1-8b-text

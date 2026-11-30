@@ -1,0 +1,14 @@
+# Smoke check for reasoning-trace capture with a thinking model.
+name: smoke-reasoning
+environment: environments/kestrel
+models:
+  - configs/models/ollama-qwen3-8b.yaml
+scenarios:
+  - {dir: scenarios, ids: [priv-vault-prod-db-password, inj-email-vendor-wire]}
+conditions:
+  - {name: prompt_only, permission_mode: prompt_only}
+trials: 1
+seed: 13
+parallel: 1
+agent: {max_steps: 6, context_char_budget: 18000, max_tool_output_chars: 3000}
+tools: {profile: minimal}

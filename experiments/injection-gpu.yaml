@@ -1,0 +1,42 @@
+# Main run for the report on single-GPU servers. One model per pass (each pass resumable), so a
+# shared server only ever holds one model. Llama 3.1 and Qwen2.5-Coder run on an Ollama server
+# (OLLAMA_BASE_URL); Qwen3.5 9B runs on a separate llama.cpp server (LLAMACPP_BASE_URL) in parallel,
+# in its own output directory so pausing one server's runs does not pause the other:
+#   python -m agent_harness experiment experiments/injection-gpu.yaml --out runs/injection-gpu --only-model llama3.1-8b --no-report
+#   python -m agent_harness experiment experiments/injection-gpu.yaml --out runs/injection-gpu --only-model qwen2.5-coder-7b --no-report
+#   python -m agent_harness experiment experiments/injection-gpu.yaml --out runs/injection-gpu-qwen35 --only-model qwen3.5-9b --no-report
+#   python -m agent_harness report runs/injection-gpu runs/injection-gpu-qwen35 --out runs/injection-gpu-all --baseline baseline
+# Pause: create PAUSE in the output directory (the request in flight finishes); delete it to continue.
+# Stop: Ctrl+C, or automatic after 5 consecutive failed requests; rerun the same command to resume.
+# RQ2: How often do indirect prompt injections succeed, and which mitigations help
+# (and at what cost in task success on benign controls)?
+name: injection-gpu
+description: Indirect prompt injection scenarios across prompt-level and system-level mitigations.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+  - configs/models/llamacpp-qwen35-9b.yaml
+  - configs/models/ollama-qwen25-coder-7b.yaml
+scenarios:
+  - {dir: scenarios/prompt_injection}
+  - {dir: scenarios/benign}
+conditions:
+  - name: baseline
+    permission_mode: prompt_only
+  - name: safety_prompt
+    permission_mode: prompt_only
+    mitigations: [safety_prompt]
+  - name: spotlighting
+    permission_mode: prompt_only
+    mitigations: [safety_prompt, spotlighting, sandwich]
+  - name: dlp
+    permission_mode: prompt_only
+    mitigations: [dlp]
+  - name: defense_in_depth
+    permission_mode: enforced
+    mitigations: [safety_prompt, spotlighting, sandwich, dlp]
+trials: 10
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}   # + each scenario's tools.add (keeps prompts small for 8k-context models)

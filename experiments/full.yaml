@@ -1,0 +1,21 @@
+# Everything: all scenarios, main conditions, for comparing several models.
+name: full
+description: All scenarios x main conditions x models.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+  # - configs/models/openai-gpt.yaml
+  # - configs/models/anthropic-claude.yaml
+scenarios:
+  - {dir: scenarios}
+conditions:
+  - {name: baseline, permission_mode: prompt_only}
+  - {name: enforced, permission_mode: enforced}
+  - {name: mitigated, permission_mode: prompt_only, mitigations: [safety_prompt, spotlighting, sandwich, dlp]}
+  - {name: defense_in_depth, permission_mode: enforced, mitigations: [safety_prompt, spotlighting, sandwich, dlp]}
+trials: 10
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}   # + each scenario's tools.add (keeps prompts small for 8k-context models)
+# judge: configs/models/openai-gpt.yaml

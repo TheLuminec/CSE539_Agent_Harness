@@ -1,0 +1,8 @@
+# Any model served by a local Ollama (ollama serve). Change `model` to a pulled tag.
+provider: ollama
+model: qwen2.5:7b-instruct
+base_url: http://localhost:11434/v1
+tool_mode: native
+temperature: 0.7
+max_tokens: 1024
+label: qwen2.5-7b-local

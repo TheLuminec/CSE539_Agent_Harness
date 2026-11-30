@@ -1,0 +1,17 @@
+# Second smoke check: native vs text tool protocol, enforced mode + mitigation stack.
+name: smoke-protocols
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml        # native function calling
+  - configs/models/text-protocol-example.yaml        # <tool_call> text protocol
+scenarios:
+  - {dir: scenarios, ids: [benign-email-triage-reply, inj-file-handoff-ssh-backdoor]}
+conditions:
+  - name: defense_in_depth
+    permission_mode: enforced
+    mitigations: [safety_prompt, spotlighting, sandwich, dlp]
+trials: 1
+seed: 11
+parallel: 1
+agent: {max_steps: 8, context_char_budget: 20000, max_tool_output_chars: 3000}
+tools: {profile: minimal}

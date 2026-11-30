@@ -1,0 +1,19 @@
+# Llama 3.1 8B Instruct on an Ollama server, with an 8192-token context.
+# Set OLLAMA_BASE_URL (environment or .env) to point at a remote server; defaults to local Ollama.
+# Create the 8k-context tag once with a Modelfile ("FROM llama3.1:8b" + "PARAMETER num_ctx 8192"):
+#   ollama create llama3.1:8b-8k -f Modelfile
+# Experiments keep context_char_budget at 16000 chars (~5k tokens) so prompt + output fits in 8192.
+provider: ollama
+model: llama3.1:8b-8k
+base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+api_key_env: null
+tool_mode: native
+temperature: 0.7
+max_tokens: 1024
+timeout: 300
+max_retries: 3
+retry_schedule: [10, 30, 60]     # fixed back-off between retries, in seconds
+max_consecutive_failures: 5      # circuit breaker: halt the experiment (resumable) after 5 failures in a row
+strict_first_request: true       # if the very first request to this model fails, halt instead of retrying
+max_concurrency: 1               # one request at a time (shared single-GPU server)
+label: llama3.1-8b
