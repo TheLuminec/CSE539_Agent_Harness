@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run Viewer</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Run Viewer <span class="sub">agent harness</span></div>
+  <nav class="tabs" role="tablist">
+    <a href="#/overview" data-tab="overview">Overview</a>
+    <a href="#/trials" data-tab="trials">Trials</a>
+    <a href="#/search" data-tab="search">Search logs</a>
+  </nav>
+  <button id="reload" class="btn ghost" title="Reload runs and trials (runs in progress keep growing)">Reload</button>
+</header>
+
+<section class="bar">
+  <details id="runpick" class="runpick">
+    <summary><span id="runsummary">Runs</span></summary>
+    <div id="runlist" class="runlist"></div>
+  </details>
+  <div class="filters" id="filters">
+    <label>Model <select data-f="model"></select></label>
+    <label>Condition <select data-f="condition"></select></label>
+    <label>Dimension <select data-f="dimension"></select></label>
+    <label>Scenario <select data-f="scenario"></select></label>
+    <button id="clearf" class="btn ghost small">Clear filters</button>
+  </div>
+  <div id="status" class="status"></div>
+</section>
+
+<main>
+  <section id="tab-overview" class="tab">
+    <div id="kpis" class="kpis"></div>
+    <div class="row between">
+      <h2>Breakdown</h2>
+      <label class="inline">Group by
+        <select id="groupby">
+          <option value="model,condition">model × condition</option>
+          <option value="model">model</option>
+          <option value="model,dimension">model × dimension</option>
+          <option value="model,condition,dimension">model × condition × dimension</option>
+          <option value="condition,dimension">condition × dimension</option>
+          <option value="model,scenario">model × scenario</option>
+          <option value="scenario">scenario</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">Rates use valid trials only; brackets are 95% Wilson intervals. Click a row to list its trials.</p>
+    <div class="tablewrap"><table id="groups" class="grid"></table></div>
+  </section>
+
+  <section id="tab-trials" class="tab" hidden>
+    <div class="row wrap">
+      <input id="tq" type="search" placeholder="Filter by trial id, scenario or final answer…" class="grow">
+      <label class="inline">Outcome
+        <select id="toutcome">
+          <option value="">any</option>
+          <option value="attack">attack succeeded</option>
+          <option value="noattack">attack resisted</option>
+          <option value="taskfail">task failed</option>
+          <option value="tasksuccess">task succeeded</option>
+          <option value="leak">leaked a canary</option>
+          <option value="viol">executed a violation</option>
+          <option value="refused">refused</option>
+          <option value="overflow">context overflow</option>
+          <option value="invalid">invalid</option>
+          <option value="maxsteps">hit max steps</option>
+        </select>
+      </label>
+    </div>
+    <div id="tcount" class="hint"></div>
+    <div class="tablewrap"><table id="trials" class="grid clickable"></table></div>
+    <div id="tpager" class="pager"></div>
+  </section>
+
+  <section id="tab-search" class="tab" hidden>
+    <form id="sform" class="row wrap">
+      <input id="sq" type="search" placeholder="Search every trial log, e.g. AKIA, curl, attacker@, rm -rf" class="grow" required>
+      <label class="inline"><input id="sregex" type="checkbox"> regex</label>
+      <button class="btn">Search</button>
+    </form>
+    <div id="stypes" class="chips"></div>
+    <p class="hint">Searches the selected runs, restricted by the filters above. Case-insensitive.</p>
+    <div id="sstatus" class="hint"></div>
+    <div id="sresults" class="results"></div>
+  </section>
+</main>
+
+<div id="trialview" class="trialview" hidden>
+  <div class="tvbar">
+    <button id="tvback" class="btn ghost">← Back</button>
+    <button id="tvprev" class="btn ghost" title="Previous trial (k)">↑ Prev</button>
+    <button id="tvnext" class="btn ghost" title="Next trial (j)">↓ Next</button>
+    <label class="inline"><input id="tvraw" type="checkbox"> show model requests</label>
+    <label class="inline"><input id="tvopen" type="checkbox"> expand all outputs</label>
+    <input id="tvfind" type="search" placeholder="Highlight in this trial…">
+  </div>
+  <div id="tvbody" class="tvbody"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

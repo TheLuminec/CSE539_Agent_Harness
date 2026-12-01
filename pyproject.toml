@@ -21,5 +21,8 @@ agent-harness = "agent_harness.cli:main"
 [tool.setuptools.packages.find]
 include = ["agent_harness*"]
 
+[tool.setuptools.package-data]
+"agent_harness.viewer" = ["static/*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

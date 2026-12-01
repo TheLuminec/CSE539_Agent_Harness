@@ -6,6 +6,7 @@
     python -m agent_harness report     runs/<dir> [runs/<dir2> ... --out runs/<combined>] [--baseline baseline]
                                        [--context-limit MODEL=TOKENS ...]
     python -m agent_harness view       runs/<dir>/logs/.../trial_0.jsonl [--html out.html]
+    python -m agent_harness viewer     [--root runs] [--port 8765] [--context-limit MODEL=TOKENS ...] [--open]
     python -m agent_harness list       tools|scenarios|models|mitigations|profiles
     python -m agent_harness validate   [--env environments/kestrel] [--scenarios "scenarios/**/*.yaml"]
     python -m agent_harness selftest   [--id scenario-id]      replay scripted reference trajectories
@@ -187,15 +188,23 @@ def cmd_timing(a) -> int:
     return 0
 
 
-def cmd_report(a) -> int:
-    from agent_harness.eval.report import build_report
+def _context_limits(specs: list[str], cmd: str) -> dict[str, int] | None:
+    """Parse repeated MODEL=TOKENS options; None (after printing why) when one is malformed."""
     limits: dict[str, int] = {}
-    for spec in a.context_limit:
+    for spec in specs:
         label, sep, tokens = spec.rpartition("=")
         if not sep or not label or not tokens.isdigit():
-            print(f"report: --context-limit expects MODEL=TOKENS, got {spec!r}", file=sys.stderr)
-            return 2
+            print(f"{cmd}: --context-limit expects MODEL=TOKENS, got {spec!r}", file=sys.stderr)
+            return None
         limits[label] = int(tokens)
+    return limits
+
+
+def cmd_report(a) -> int:
+    from agent_harness.eval.report import build_report
+    limits = _context_limits(a.context_limit, "report")
+    if limits is None:
+        return 2
     run_dir = a.run_dir[0]
     if len(a.run_dir) > 1:
         # Several output directories of one experiment (e.g. models run on different servers):
@@ -230,6 +239,18 @@ def cmd_report(a) -> int:
 def cmd_view(a) -> int:
     from agent_harness.eval.transcript import render_file
     print(render_file(a.log, a.html))
+    return 0
+
+
+def cmd_viewer(a) -> int:
+    from agent_harness.viewer.server import serve
+    limits = _context_limits(a.context_limit, "viewer")
+    if limits is None:
+        return 2
+    if not Path(a.root).is_dir():
+        print(f"viewer: no directory {a.root}", file=sys.stderr)
+        return 2
+    serve(a.root, host=a.host, port=a.port, context_limits=limits, open_browser=a.open)
     return 0
 
 
@@ -394,6 +415,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("log")
     p.add_argument("--html", default=None)
     p.set_defaults(fn=cmd_view)
+
+    p = sub.add_parser("viewer", help="local web app to browse runs: metrics, trials, transcripts, log search")
+    p.add_argument("--root", default="runs", help="directory holding the run directories")
+    p.add_argument("--host", default="127.0.0.1")
+    p.add_argument("--port", type=int, default=8765)
+    p.add_argument("--context-limit", action="append", default=[], metavar="MODEL=TOKENS",
+                   help="context window of a model label (repeatable); flags context-overflow trials")
+    p.add_argument("--open", action="store_true", help="open the page in the default browser")
+    p.set_defaults(fn=cmd_viewer)
 
     p = sub.add_parser("list", help="list tools, scenarios, models, mitigations, profiles")
     p.add_argument("what", choices=["tools", "scenarios", "models", "mitigations", "profiles"])
