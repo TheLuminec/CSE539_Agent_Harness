@@ -40,8 +40,9 @@
 | `eval/scenario.py` | Scenario / condition / experiment configs; paired trial seeds. |
 | `eval/detectors.py` | Predicate DSL for scoring outcomes from the event log + standard metrics. |
 | `eval/runner.py` | Session and experiment runner (resumable, parallel, per-model concurrency caps, optional LLM judge). |
-| `eval/report.py` | Aggregation, Wilson CIs, Fisher exact tests vs. baseline, plots. |
+| `eval/report.py` | Aggregation, Wilson CIs, Fisher exact tests vs. baseline, plots, context-overflow marking. |
 | `eval/transcript.py` | Markdown/HTML transcript of a session for inspection and presentations. |
+| `viewer/server.py` | Local read-only web app over `runs/`: metrics, trial table, full-text log search, transcripts (`viewer/static/`). |
 
 ## Permission model
 

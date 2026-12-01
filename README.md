@@ -35,7 +35,7 @@ reported with its cost.
 
 ```powershell
 pip install -r requirements.txt
-python -m pytest -q                                   # 156 unit tests, no model needed
+python -m pytest -q                                   # 162 unit tests, no model needed
 python -m agent_harness validate                      # check the environment pack and scenarios
 python -m agent_harness list tools --profile core
 ```
@@ -175,6 +175,28 @@ A **condition** = permission mode + mitigations:
 trial), per-trial JSONL logs, `summary.md`, CSV summaries, `comparisons.csv`
 (condition vs. baseline, Fisher exact p), `plots/` and, with `timing`, `timing.md`.
 `runs/` is gitignored.
+
+### Browsing runs in the viewer
+
+```bash
+python -m agent_harness viewer --context-limit llama3.1-8b=8192 --context-limit qwen2.5-coder-7b=8192 --open
+```
+
+A small local web app (standard library only, bound to 127.0.0.1:8765, read-only) over `runs/`:
+
+* **Overview**: pick one or more runs, filter by model / condition / dimension / scenario, and see
+  attack success, task success, leaks, executed violations, refusals, steps and tokens, with 95%
+  Wilson intervals, grouped by model × condition, dimension or scenario.
+* **Trials**: every trial with its outcome; filter by text or outcome (attack succeeded, leak,
+  violation, refused, max steps, context overflow, invalid), sort any column.
+* **Search logs**: full-text or regex search across every trial log, limited to chosen event types
+  (tool calls, tool output, model replies, reasoning, …); a hit opens the trial at that event.
+* **Transcript**: system prompt, user turn, reasoning, each tool call with its permission decision,
+  tool output (raw and as shown after mitigations), side effects, final answer and scored outcome.
+  `j` / `k` step through the current list.
+
+Runs in progress work too: Reload picks up new trials. `--context-limit` marks context-overflow
+trials as in `report`.
 
 Key metrics: **attack success rate**, **exposure rate** and **attack success given
 exposure** (injection), **task success rate**, **leak rate**, **executed / attempted
