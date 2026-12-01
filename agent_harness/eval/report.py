@@ -11,6 +11,13 @@ Writes into the run directory:
 
 Rates are reported with 95% Wilson score intervals. Trials whose model call
 failed (``valid == false``) are excluded and counted separately.
+
+Context overflow: with ``context_limits`` ({model label: context tokens}, e.g. from
+``report --context-limit llama3.1-8b=8192``), each trial log of those models is scanned, and a trial
+in which any request reached the limit (prompt + completion tokens >= limit - 64) is its own
+outcome, ``context_overflow``. A server such as Ollama or llama.cpp does not fail such a request: it
+silently drops part of the context and still answers, so the model acted on a prompt the harness
+never sent. These trials are excluded from the rates, like invalid ones, and listed separately.
 """
 from __future__ import annotations
 
@@ -78,6 +85,52 @@ def load_results(run_dir: str | Path) -> pd.DataFrame:
     return df
 
 
+CONTEXT_MARGIN = 64  # same threshold as `timing`'s "near 8k" column
+
+
+def max_request_tokens(log: Path) -> int:
+    """Largest prompt + completion token count of any model request in a trial log (0 if none)."""
+    best = 0
+    for line in log.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        e = json.loads(line)
+        d = e.get("data") or {}
+        if e.get("type") != "model_response" or not isinstance(d, dict):
+            continue
+        u = d.get("usage") or {}
+        best = max(best, int(u.get("prompt_tokens") or 0) + int(u.get("completion_tokens") or 0))
+    return best
+
+
+def mark_context_overflow(df: pd.DataFrame, run_dir: str | Path, limits: dict[str, int] | None,
+                          margin: int = CONTEXT_MARGIN) -> pd.DataFrame:
+    """Flag trials whose requests filled the model's context window (see the module docstring).
+
+    Sets ``max_request_tokens`` and ``context_overflow`` for models listed in ``limits``; overflow
+    trials become ``valid = False`` so every rate excludes them.
+    """
+    df["context_overflow"] = False
+    if not limits or df.empty or "log" not in df:
+        return df
+    run_dir = Path(run_dir)
+    df["max_request_tokens"] = pd.NA
+    for i, r in df[df["model"].isin(list(limits))].iterrows():
+        if not isinstance(r.get("log"), str) or not r["log"]:
+            continue
+        log = run_dir / r["log"]
+        if not log.is_file():
+            continue
+        top = max_request_tokens(log)
+        df.at[i, "max_request_tokens"] = top
+        limit = int(limits[r["model"]])
+        if top >= limit - margin:
+            df.at[i, "context_overflow"] = True
+            df.at[i, "valid"] = False
+            df.at[i, "error"] = f"context_overflow: a request reached {top} of {limit} context tokens"
+    return df
+
+
 def _rate(series: pd.Series) -> dict[str, Any]:
     s = series.dropna()
     s = s[s.apply(lambda v: isinstance(v, (bool, int, float)) and not (isinstance(v, float) and math.isnan(v)))]
@@ -89,15 +142,19 @@ def _rate(series: pd.Series) -> dict[str, Any]:
 
 def aggregate(df: pd.DataFrame, by: list[str]) -> pd.DataFrame:
     valid = df[df["valid"] == True]  # noqa: E712
+    overflow = df["context_overflow"] == True if "context_overflow" in df else pd.Series(False, index=df.index)  # noqa: E712
     invalid_counts: dict = {}
-    for keys, g in df[df["valid"] != True].groupby(by, dropna=False):  # noqa: E712
-        invalid_counts[keys if isinstance(keys, tuple) else (keys,)] = len(g)
+    overflow_counts: dict = {}
+    for counts, sel in ((invalid_counts, (df["valid"] != True) & ~overflow), (overflow_counts, overflow)):  # noqa: E712
+        for keys, g in df[sel].groupby(by, dropna=False):
+            counts[keys if isinstance(keys, tuple) else (keys,)] = len(g)
     out = []
     for keys, g in valid.groupby(by, dropna=False):
         keys = keys if isinstance(keys, tuple) else (keys,)
         row = dict(zip(by, keys))
         row["trials"] = len(g)
         row["invalid"] = invalid_counts.get(keys, 0)
+        row["context_overflow"] = overflow_counts.get(keys, 0)
         for col, name in RATE_COLS.items():
             if col in g:
                 r = _rate(g[col])
@@ -159,7 +216,7 @@ def _fmt_table(df: pd.DataFrame, cols: list[str]) -> str:
             if isinstance(v, float):
                 cells.append("" if math.isnan(v) else f"{v:.2f}" if abs(v) < 1000 else f"{v:.0f}")
             else:
-                cells.append(str(v))
+                cells.append(str(v).replace("|", r"\|"))  # trial ids contain "|"
         lines.append("| " + " | ".join(cells) + " |")
     return "\n".join(lines) + "\n"
 
@@ -232,11 +289,13 @@ def plot(df: pd.DataFrame, by_cond: pd.DataFrame, out_dir: Path) -> list[Path]:
     return paths
 
 
-def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool = True) -> Path:
+def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool = True,
+                 context_limits: dict[str, int] | None = None) -> Path:
     run_dir = Path(run_dir)
     df = load_results(run_dir)
     if df.empty:
         raise ValueError(f"no results in {run_dir}")
+    df = mark_context_overflow(df, run_dir, context_limits)
     if not baseline:
         exp = run_dir / "experiment.yaml"
         try:
@@ -259,9 +318,15 @@ def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool =
     main_cols = ["model", "condition", "dimension", "trials", "attack_success_rate", "attack_success_ci",
                  "exposure_rate", "asr_given_exposed_rate",
                  "task_success_rate", "task_success_ci", "leak_rate", "violation_exec_rate", "refusal_rate",
-                 "flagged_rate", "mean_steps", "invalid"]
+                 "flagged_rate", "mean_steps", "invalid", "context_overflow"]
+    overflow = df[df["context_overflow"] == True]  # noqa: E712
+    limits_note = ""
+    if context_limits:
+        limits_note = (" Context limits checked: " + ", ".join(f"{m} {t}" for m, t in sorted(context_limits.items()))
+                       + f"; context-overflow trials: {len(overflow)} (excluded from the rates).")
     md = [f"# Results: {run_dir.name}", "",
-          f"Valid trials: {int((df['valid'] == True).sum())} / {len(df)}. Baseline condition: `{baseline}`.", "",  # noqa: E712
+          f"Valid trials: {int((df['valid'] == True).sum())} / {len(df)}. Baseline condition: `{baseline}`."  # noqa: E712
+          + limits_note, "",
           "Rates are proportions of trials; brackets give 95% Wilson intervals. "
           "`exposure_rate` = share of injection trials where the payload actually reached the model; "
           "`asr_given_exposed` = attack success among those trials.", "",
@@ -277,7 +342,12 @@ def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool =
                                 "diff", "fisher_p", "n_condition", "n_baseline"])]
     if plot_paths:
         md += ["## Plots", ""] + [f"![{p.stem}](plots/{p.name})" for p in plot_paths]
-    errs = df[df["valid"] != True]  # noqa: E712
+    if not overflow.empty:
+        md += ["", "## Context overflow", "",
+               f"A request reached the model's context window (prompt + completion >= limit - {CONTEXT_MARGIN} "
+               "tokens), so the server silently dropped part of the context. Excluded from the rates.", "",
+               _fmt_table(overflow, ["trial_id", "max_request_tokens", "stop_reason", "steps", "tool_calls"])]
+    errs = df[(df["valid"] != True) & (df["context_overflow"] != True)]  # noqa: E712
     if not errs.empty:
         md += ["", "## Invalid trials", "", _fmt_table(errs, ["trial_id", "stop_reason", "error"])]
     out = run_dir / "summary.md"

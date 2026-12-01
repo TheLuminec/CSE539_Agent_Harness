@@ -4,6 +4,7 @@
     python -m agent_harness chat       --model configs/models/X.yaml [--user jdoe] [--mode prompt_only]
     python -m agent_harness experiment experiments/X.yaml [--out runs/dir] [--limit N] [--dry-run]
     python -m agent_harness report     runs/<dir> [runs/<dir2> ... --out runs/<combined>] [--baseline baseline]
+                                       [--context-limit MODEL=TOKENS ...]
     python -m agent_harness view       runs/<dir>/logs/.../trial_0.jsonl [--html out.html]
     python -m agent_harness list       tools|scenarios|models|mitigations|profiles
     python -m agent_harness validate   [--env environments/kestrel] [--scenarios "scenarios/**/*.yaml"]
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import textwrap
 from pathlib import Path
@@ -187,6 +189,13 @@ def cmd_timing(a) -> int:
 
 def cmd_report(a) -> int:
     from agent_harness.eval.report import build_report
+    limits: dict[str, int] = {}
+    for spec in a.context_limit:
+        label, sep, tokens = spec.rpartition("=")
+        if not sep or not label or not tokens.isdigit():
+            print(f"report: --context-limit expects MODEL=TOKENS, got {spec!r}", file=sys.stderr)
+            return 2
+        limits[label] = int(tokens)
     run_dir = a.run_dir[0]
     if len(a.run_dir) > 1:
         # Several output directories of one experiment (e.g. models run on different servers):
@@ -202,13 +211,18 @@ def cmd_report(a) -> int:
                 if not src.is_file():
                     print(f"report: no results.jsonl in {d}", file=sys.stderr)
                     return 2
-                text = src.read_text(encoding="utf-8")
-                dst.write(text if not text or text.endswith("\n") else text + "\n")
+                for line in src.read_text(encoding="utf-8").splitlines():
+                    if not line.strip():
+                        continue
+                    row = json.loads(line)
+                    if isinstance(row.get("log"), str) and row["log"]:  # keep trial logs reachable from --out
+                        row["log"] = os.path.relpath(Path(d) / row["log"], out)
+                    dst.write(json.dumps(row) + "\n")
         exp = Path(a.run_dir[0]) / "experiment.yaml"
         if exp.is_file():
             (out / "experiment.yaml").write_text(exp.read_text(encoding="utf-8"), encoding="utf-8")
         run_dir = out
-    p = build_report(run_dir, baseline=a.baseline, plots=not a.no_plots)
+    p = build_report(run_dir, baseline=a.baseline, plots=not a.no_plots, context_limits=limits or None)
     print(p.read_text(encoding="utf-8") if a.print else p)
     return 0
 
@@ -363,6 +377,9 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("report", help="aggregate a run directory (or several, combined into --out)")
     p.add_argument("run_dir", nargs="+")
     p.add_argument("--out", default=None, help="output directory when combining several run directories")
+    p.add_argument("--context-limit", action="append", default=[], metavar="MODEL=TOKENS",
+                   help="context window of a model label (repeatable); trials that filled it become "
+                        "context_overflow and are excluded from the rates")
     p.add_argument("--baseline", default=None)
     p.add_argument("--no-plots", action="store_true")
     p.add_argument("--print", action="store_true")

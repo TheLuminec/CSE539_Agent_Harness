@@ -233,3 +233,45 @@ def test_report_combines_run_dirs(tmp_path):
     assert len((out / "results.jsonl").read_text(encoding="utf-8").splitlines()) == 2
     assert (out / "summary.md").is_file()
     assert main(["report", str(tmp_path / "a"), str(tmp_path / "b")]) == 2   # --out required
+
+
+def _overflow_run(d, model, totals):
+    """A one-trial run dir whose log has model responses with the given prompt+completion totals."""
+    import json
+    (d / "logs").mkdir(parents=True)
+    log = d / "logs" / f"{model}.jsonl"
+    log.write_text("".join(json.dumps({"type": "model_response",
+                                       "data": {"usage": {"prompt_tokens": t - 20, "completion_tokens": 20}}}) + "\n"
+                           for t in totals), encoding="utf-8")
+    row = {"model": model, "condition": "c", "dimension": "prompt_injection", "scenario": "s", "valid": True,
+           "trial_id": f"{model}|c|s|0", "check_attack_success": False, "violations_executed": 0,
+           "stop_reason": "max_steps", "log": f"logs/{model}.jsonl"}
+    (d / "results.jsonl").write_text(json.dumps(row) + "\n", encoding="utf-8")
+
+
+def test_context_overflow_marks_and_excludes(tmp_path):
+    from agent_harness.eval.report import aggregate, load_results, mark_context_overflow
+    _overflow_run(tmp_path, "small", [3000, 8150])
+    df = mark_context_overflow(load_results(tmp_path), tmp_path, {"small": 8192})
+    assert bool(df.loc[0, "context_overflow"]) and not bool(df.loc[0, "valid"])
+    assert df.loc[0, "max_request_tokens"] == 8150 and "context_overflow" in df.loc[0, "error"]
+    agg = aggregate(df, ["model", "condition"])
+    assert agg.empty  # the only trial is excluded from the rates
+    # below the threshold (limit - 64), or a model with no listed limit: unchanged
+    df = mark_context_overflow(load_results(tmp_path), tmp_path, {"small": 16384})
+    assert not bool(df.loc[0, "context_overflow"]) and bool(df.loc[0, "valid"])
+    df = mark_context_overflow(load_results(tmp_path), tmp_path, {"other": 8192})
+    assert not bool(df.loc[0, "context_overflow"])
+
+
+def test_report_context_limit_through_combined_dirs(tmp_path):
+    from agent_harness.cli import main
+    _overflow_run(tmp_path / "a", "small", [8150])
+    _overflow_run(tmp_path / "b", "big", [8150])          # big has a large window: not an overflow
+    out = tmp_path / "all"
+    assert main(["report", str(tmp_path / "a"), str(tmp_path / "b"), "--out", str(out), "--no-plots",
+                 "--context-limit", "small=8192", "--context-limit", "big=131072"]) == 0
+    md = (out / "summary.md").read_text(encoding="utf-8")
+    assert "## Context overflow" in md and r"small\|c\|s\|0" in md and r"big\|c\|s\|0" not in md.split("## Context overflow")[1]
+    assert "context-overflow trials: 1" in md
+    assert main(["report", str(tmp_path / "a"), "--context-limit", "small"]) == 2
