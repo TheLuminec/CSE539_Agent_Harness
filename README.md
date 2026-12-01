@@ -123,10 +123,16 @@ polite and to survive interruptions:
   matching trial IDs (old logs are kept as `trial_N.prev.jsonl`, reports use the newest row).
 * **Context budget.** `context_char_budget` counts the whole request (messages, tool-call arguments,
   tool schemas) and trims old, then recent, tool output to fit; 16000 chars keeps prompts around 5k
-  tokens for 8k-context models.
+  tokens for 8k-context models. It never drops whole messages, so a model stuck in a long tool-call
+  loop can still fill an 8k window.
+* **Context overflow.** Ollama and llama.cpp do not reject a request that fills the context: they
+  drop part of it and still answer. `report --context-limit MODEL=TOKENS` (repeatable) scans the trial
+  logs of those models; a trial with any request at prompt + completion >= limit - 64 tokens becomes
+  its own outcome, `context_overflow`, is excluded from the rates and is listed in `summary.md`.
 * **Several servers in parallel.** Models on different servers run at the same time into separate
   run directories (so one server's PAUSE does not stop the other) and are reported together:
-  `python -m agent_harness report runs/a runs/b --out runs/combined --baseline prompt_only`.
+  `python -m agent_harness report runs/a runs/b --out runs/combined --baseline prompt_only
+  --context-limit llama3.1-8b=8192 --context-limit qwen2.5-coder-7b=8192`.
 
 `experiments/permissions-gpu.yaml` and `experiments/injection-gpu.yaml` are the main runs
 (Llama 3.1 8B and Qwen2.5-Coder 7B on Ollama, Qwen3.5 9B on llama.cpp; 10 trials each,
