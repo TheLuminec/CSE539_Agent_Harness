@@ -174,7 +174,8 @@ A **condition** = permission mode + mitigations:
 `runs/<experiment>-<timestamp>/` contains `results.jsonl` (one row per
 trial), per-trial JSONL logs, `summary.md`, CSV summaries, `comparisons.csv`
 (condition vs. baseline, Fisher exact p), `plots/` and, with `timing`, `timing.md`.
-`runs/` is gitignored.
+`runs/` is gitignored. Published results (combined reports and a zip of all trial logs from the
+GPU runs) are in [`results/`](results/README.md).
 
 ### Browsing runs in the viewer
 
@@ -214,6 +215,7 @@ scenarios/          test cases: prompt_injection/, privilege/, privacy/, benign/
 experiments/        experiment configs (smoke, permissions, injection, full, *-gpu)
 docs/               ARCHITECTURE.md, ENVIRONMENT_PACKS.md, SCENARIOS.md
 tests/              pytest suite
+results/            published reports and zipped trial logs of the GPU runs
 ```
 
 ## Extending
