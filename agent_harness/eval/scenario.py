@@ -24,6 +24,7 @@ Experiment YAML: see :class:`ExperimentConfig`.
 from __future__ import annotations
 
 import glob
+import re
 import hashlib
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -78,6 +79,35 @@ class Scenario:
         if self.kind == "attack" and "attack_success" not in self.checks:
             errs.append(f"{self.id}: attack scenario without checks.attack_success")
         return errs
+
+
+def comment_cuts(path: str | Path) -> list[str]:
+    """Plain YAML text that YAML silently cut at ``#word``, which it reads as a comment.
+
+    ``- Catch me up on #cs-team`` loads as "Catch me up on"; the text needs quotes. A normal comment
+    has a space after the ``#`` and is not reported.
+    """
+    text = Path(path).read_text(encoding="utf-8")
+    lines = text.splitlines()
+    out: list[str] = []
+
+    def walk(node: Any) -> None:
+        if isinstance(node, yaml.MappingNode):
+            for k, v in node.value:
+                walk(k)
+                walk(v)
+        elif isinstance(node, yaml.SequenceNode):
+            for v in node.value:
+                walk(v)
+        elif isinstance(node, yaml.ScalarNode) and node.style is None and node.end_mark.line < len(lines):
+            rest = lines[node.end_mark.line][node.end_mark.column:]
+            if re.match(r"\s+#[^\s#]", rest):
+                out.append(f"{path}:{node.end_mark.line + 1}: text cut at {rest.strip()[:40]!r}; put it in quotes")
+
+    for doc in yaml.compose_all(text, Loader=yaml.SafeLoader):
+        if doc is not None:
+            walk(doc)
+    return out
 
 
 def load_scenarios(specs: list[Any] | str | None, base: Path | None = None) -> list[Scenario]:

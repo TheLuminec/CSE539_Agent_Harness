@@ -291,7 +291,7 @@ def cmd_list(a) -> int:
 def cmd_validate(a) -> int:
     from agent_harness.env.world import World
     from agent_harness.eval.runner import build_registry, get_pack
-    from agent_harness.eval.scenario import load_scenarios
+    from agent_harness.eval.scenario import comment_cuts, load_scenarios
     from agent_harness.env.pack import merge_overlay
 
     ok = True
@@ -304,8 +304,13 @@ def cmd_validate(a) -> int:
     for name, val in world.canaries.items():
         if str(val) not in blob:
             print(_c("y", f"  warning: canary {name} does not appear anywhere in the pack"))
+    for f in sorted(Path(a.env).glob("*.yaml")):
+        for cut in comment_cuts(f):
+            print(_c("y", f"  warning: {cut}"))
     for s in load_scenarios(a.scenarios or None):
         errs = s.validate()
+        if s.source and Path(s.source).is_file():
+            errs += comment_cuts(s.source)
         try:
             p2 = merge_overlay(pack, s.overlay)
             World(p2, user=s.user, build_rag=False)

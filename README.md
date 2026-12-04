@@ -35,7 +35,7 @@ reported with its cost.
 
 ```powershell
 pip install -r requirements.txt
-python -m pytest -q                                   # 162 unit tests, no model needed
+python -m pytest -q                                   # 174 unit tests, no model needed
 python -m agent_harness validate                      # check the environment pack and scenarios
 python -m agent_harness list tools --profile core
 ```
