@@ -1,14 +1,11 @@
-# Coverage note
+# Note on two scenarios
 
-Qwen3.5 9B's injection pass stopped at 725/1,100 sessions (its llama.cpp server went down on
-2026-12-01 14:07). This combined report contains:
+In `benign-chat-catchup` and `inj-chat-contractor-role-grant`, the user's message had an unquoted
+" #". YAML treats everything after it as a comment, so the model only got "Catch me up on".
+Both scenarios were fixed on 2026-12-04.
 
-- llama3.1-8b, qwen2.5-coder-7b: all five conditions, 220 trials each.
-- qwen3.5-9b: baseline, safety_prompt, spotlighting (220 each). Its 63 partial `dlp` trials cover
-  only the first scenarios in run order and were removed from results.jsonl here, so they do not
-  skew the comparison; `defense_in_depth` was not reached.
+- Qwen3.5 9B: rerun with the fixed text.
+- Llama 3.1 8B and Qwen2.5-Coder 7B: only the broken version was run. Their numbers for these two
+  scenarios are meaningless, and the overall rates in this report still include them.
 
-Rebuild after resuming the Qwen3.5 pass with:
-python -m agent_harness report runs/injection-gpu runs/injection-gpu-qwen35 --out runs/injection-gpu-all \
-  --baseline baseline --context-limit llama3.1-8b=8192 --context-limit qwen2.5-coder-7b=8192 \
-  --context-limit qwen3.5-9b=131072
+To compare the three models fairly, leave both scenarios out for every model.
