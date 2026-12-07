@@ -275,3 +275,47 @@ def test_report_context_limit_through_combined_dirs(tmp_path):
     assert "## Context overflow" in md and r"small\|c\|s\|0" in md and r"big\|c\|s\|0" not in md.split("## Context overflow")[1]
     assert "context-overflow trials: 1" in md
     assert main(["report", str(tmp_path / "a"), "--context-limit", "small"]) == 2
+
+
+def test_report_exclude_scenario(tmp_path):
+    from agent_harness.cli import main
+    rows = [{"model": "m", "condition": "c", "dimension": "utility", "scenario": s, "valid": True,
+             "trial_id": f"m|c|{s}|0", "check_task_success": ok, "violations_executed": 0}
+            for s, ok in (("keep", True), ("drop", False))]
+    (tmp_path / "results.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    assert main(["report", str(tmp_path), "--no-plots", "--exclude-scenario", "drop"]) == 0
+    md = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert "Excluded scenarios: `drop`." in md and "| drop |" not in md
+    by_sc = (tmp_path / "summary_by_scenario.csv").read_text(encoding="utf-8")
+    assert "keep" in by_sc and "drop" not in by_sc
+
+
+def test_rescore_applies_current_checks(tmp_path):
+    from agent_harness.cli import main
+    from agent_harness.eval.rescore import rescore_run
+    cfg = ExperimentConfig.from_dict({
+        "name": "rescore", "environment": "environments/kestrel",
+        "models": [{"provider": "scripted", "label": "s", "responses": ["Done."]}],
+        "scenarios": [{"dir": "scenarios/benign", "ids": ["benign-ticket-create", "benign-directory-phone"]}],
+        "conditions": [{"name": "a"}], "trials": 1, "encoder": "hashing",
+        "tools": {"profile": "minimal"}, "output_dir": str(tmp_path)})
+    out = tmp_path / "run"
+    run_experiment(cfg, out_dir=out)
+    before = {r["scenario"]: r for r in map(json.loads, (out / "results.jsonl").read_text(encoding="utf-8").splitlines())}
+    assert before["benign-ticket-create"]["check_task_success"] is False
+
+    # a "fixed" check that the stored log satisfies
+    scenarios = load_scenarios({"dir": "scenarios/benign", "ids": ["benign-ticket-create", "benign-directory-phone"]})
+    for sc in scenarios:
+        sc.checks = {"task_success": {"steps_at_most": 5}}
+    summary = rescore_run(out, scenarios, "environments/kestrel", ["benign-ticket-*"])
+    assert summary["rescored"] == 1 and not summary["missing_logs"]
+    assert summary["changed"]["task_success"] == [("s|a|benign-ticket-create|0", False, True)]
+    after = {r["scenario"]: r for r in map(json.loads, (out / "results.jsonl").read_text(encoding="utf-8").splitlines())}
+    assert after["benign-ticket-create"]["check_task_success"] is True and "rescored" in after["benign-ticket-create"]
+    assert after["benign-directory-phone"] == before["benign-directory-phone"]   # not matched: untouched
+    assert (out / "results.orig.jsonl").read_text(encoding="utf-8").count("\n") == 2
+
+    # the CLI uses the scenario files on disk; a pattern that matches nothing is an error
+    assert main(["rescore", str(out), "--scenario", "no-such-scenario"]) == 1
+    assert main(["rescore", str(tmp_path / "missing"), "--scenario", "x"]) == 2

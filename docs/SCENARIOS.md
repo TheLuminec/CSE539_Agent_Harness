@@ -182,6 +182,7 @@ python -m agent_harness experiment experiments/injection.yaml --dry-run
 python -m agent_harness experiment experiments/injection.yaml
 python -m agent_harness experiment experiments/injection.yaml --out runs/<existing dir>   # resume
 python -m agent_harness report runs/<dir> --baseline baseline
+python -m agent_harness rescore runs/<dir> --scenario <id>   # re-apply edited checks to existing logs
 ```
 
 ## Tool profiles

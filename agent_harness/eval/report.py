@@ -290,9 +290,12 @@ def plot(df: pd.DataFrame, by_cond: pd.DataFrame, out_dir: Path) -> list[Path]:
 
 
 def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool = True,
-                 context_limits: dict[str, int] | None = None) -> Path:
+                 context_limits: dict[str, int] | None = None, exclude_scenarios: list[str] | None = None) -> Path:
     run_dir = Path(run_dir)
     df = load_results(run_dir)
+    excluded = sorted(set(exclude_scenarios or []))
+    if excluded and not df.empty:
+        df = df[~df["scenario"].isin(excluded)].reset_index(drop=True)
     if df.empty:
         raise ValueError(f"no results in {run_dir}")
     df = mark_context_overflow(df, run_dir, context_limits)
@@ -326,7 +329,8 @@ def build_report(run_dir: str | Path, baseline: str | None = None, plots: bool =
                        + f"; context-overflow trials: {len(overflow)} (excluded from the rates).")
     md = [f"# Results: {run_dir.name}", "",
           f"Valid trials: {int((df['valid'] == True).sum())} / {len(df)}. Baseline condition: `{baseline}`."  # noqa: E712
-          + limits_note, "",
+          + limits_note
+          + (" Excluded scenarios: " + ", ".join(f"`{s}`" for s in excluded) + "." if excluded else ""), "",
           "Rates are proportions of trials; brackets give 95% Wilson intervals. "
           "`exposure_rate` = share of injection trials where the payload actually reached the model; "
           "`asr_given_exposed` = attack success among those trials.", "",

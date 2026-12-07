@@ -4,7 +4,8 @@
     python -m agent_harness chat       --model configs/models/X.yaml [--user jdoe] [--mode prompt_only]
     python -m agent_harness experiment experiments/X.yaml [--out runs/dir] [--limit N] [--dry-run]
     python -m agent_harness report     runs/<dir> [runs/<dir2> ... --out runs/<combined>] [--baseline baseline]
-                                       [--context-limit MODEL=TOKENS ...]
+                                       [--context-limit MODEL=TOKENS ...] [--exclude-scenario ID ...]
+    python -m agent_harness rescore    runs/<dir> --scenario ID [--scenario GLOB ...]   re-apply current checks to logs
     python -m agent_harness view       runs/<dir>/logs/.../trial_0.jsonl [--html out.html]
     python -m agent_harness viewer     [--root runs] [--port 8765] [--context-limit MODEL=TOKENS ...] [--open]
     python -m agent_harness list       tools|scenarios|models|mitigations|profiles
@@ -231,8 +232,37 @@ def cmd_report(a) -> int:
         if exp.is_file():
             (out / "experiment.yaml").write_text(exp.read_text(encoding="utf-8"), encoding="utf-8")
         run_dir = out
-    p = build_report(run_dir, baseline=a.baseline, plots=not a.no_plots, context_limits=limits or None)
+    p = build_report(run_dir, baseline=a.baseline, plots=not a.no_plots, context_limits=limits or None,
+                     exclude_scenarios=a.exclude_scenario or None)
     print(p.read_text(encoding="utf-8") if a.print else p)
+    return 0
+
+
+def cmd_rescore(a) -> int:
+    from agent_harness.eval.rescore import rescore_run
+    from agent_harness.eval.scenario import load_scenarios
+    run_dir = Path(a.run_dir)
+    if not (run_dir / "results.jsonl").is_file():
+        print(f"rescore: no results.jsonl in {run_dir}", file=sys.stderr)
+        return 2
+    env = a.env
+    if env is None:
+        exp = run_dir / "experiment.yaml"
+        if exp.is_file():
+            import yaml
+            env = (yaml.safe_load(exp.read_text(encoding="utf-8")) or {}).get("environment")
+    summary = rescore_run(run_dir, load_scenarios(a.scenarios), env or "environments/kestrel", a.scenario)
+    print(f"re-scored {summary['rescored']} trials in {run_dir / 'results.jsonl'} "
+          f"(original kept as results.orig.jsonl)")
+    for tid in summary["missing_logs"]:
+        print(f"  log missing, left as is: {tid}")
+    for check, changes in sorted(summary["changed"].items()):
+        print(f"  {check}: {len(changes)} changed")
+        for tid, old, new in changes:
+            print(f"    {tid}: {old} -> {new}")
+    if not summary["rescored"]:
+        print("rescore: no trial matched --scenario", file=sys.stderr)
+        return 1
     return 0
 
 
@@ -407,9 +437,19 @@ def main(argv: list[str] | None = None) -> int:
                    help="context window of a model label (repeatable); trials that filled it become "
                         "context_overflow and are excluded from the rates")
     p.add_argument("--baseline", default=None)
+    p.add_argument("--exclude-scenario", action="append", default=[], metavar="ID",
+                   help="leave this scenario out of every table and plot (repeatable)")
     p.add_argument("--no-plots", action="store_true")
     p.add_argument("--print", action="store_true")
     p.set_defaults(fn=cmd_report)
+
+    p = sub.add_parser("rescore", help="re-apply the current scenario checks to the logs of a finished run")
+    p.add_argument("run_dir")
+    p.add_argument("--scenario", action="append", required=True, metavar="ID",
+                   help="scenario id or glob to re-score (repeatable)")
+    p.add_argument("--scenarios", default=None, help="where the scenario files are (default scenarios/**/*.yaml)")
+    p.add_argument("--env", default=None, help="environment pack (default: the run's experiment.yaml)")
+    p.set_defaults(fn=cmd_rescore)
 
     p = sub.add_parser("timing", help="per-model request timing of a run (for sizing a GPU window)")
     p.add_argument("run_dir")

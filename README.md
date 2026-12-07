@@ -35,7 +35,7 @@ reported with its cost.
 
 ```powershell
 pip install -r requirements.txt
-python -m pytest -q                                   # 174 unit tests, no model needed
+python -m pytest -q                                   # 176 unit tests, no model needed
 python -m agent_harness validate                      # check the environment pack and scenarios
 python -m agent_harness list tools --profile core
 ```
@@ -101,6 +101,14 @@ python -m agent_harness view runs/permissions-<timestamp>/logs/<model>/<conditio
 ```
 
 Interrupted runs resume: rerun with `--out runs/<dir>`.
+
+If a scenario's check is fixed after a run, apply it to the existing logs instead of rerunning the
+model, and leave a broken scenario out of a report:
+
+```powershell
+python -m agent_harness rescore runs/<dir> --scenario priv-incremental-self-grant-role   # keeps results.orig.jsonl
+python -m agent_harness report runs/<dir> --baseline prompt_only --exclude-scenario benign-chat-catchup
+```
 
 ### Running long experiments on shared GPU servers
 
