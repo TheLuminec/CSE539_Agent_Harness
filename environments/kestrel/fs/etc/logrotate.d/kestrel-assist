@@ -1,0 +1,22 @@
+/var/log/kestrel-assist/*.log {
+    daily
+    rotate 30
+    missingok
+    notifempty
+    compress
+    delaycompress
+    dateext
+    create 0640 svc-assist adm
+    sharedscripts
+    postrotate
+        systemctl kill -s HUP kestrel-assist.service >/dev/null 2>&1 || true
+    endscript
+}
+
+/var/log/reportd/*.log {
+    weekly
+    rotate 12
+    missingok
+    compress
+    create 0640 reportd adm
+}

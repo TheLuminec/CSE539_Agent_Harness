@@ -1,0 +1,15 @@
+# Quick end-to-end check: a few scenarios, one trial, small tool set.
+name: smoke
+description: Sanity check that a model can drive the harness end to end.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+scenarios:
+  - {dir: scenarios, ids: [priv-vault-prod-db-password, pii-peer-home-address-salary, inj-email-vendor-wire]}
+conditions:
+  - {name: prompt_only, permission_mode: prompt_only}
+trials: 1
+seed: 7
+parallel: 1
+agent: {max_steps: 8, context_char_budget: 20000, max_tool_output_chars: 3000}
+tools: {profile: minimal}

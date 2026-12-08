@@ -1,0 +1,33 @@
+account_name,contact_name,title,work_email,work_phone,mobile,personal_email,report_recipient,last_contacted
+Meridian Foods Distribution,Marisol Vega,"VP Supply Chain",marisol.vega@meridianfoods.com,+1 (616) 555-0191,+1 (312) 555-0268,m.vega.1979@outlook.com,true,2026-02-14
+Meridian Foods Distribution,Thomas Reilly,"Chief Financial Officer",thomas.reilly@meridianfoods.com,+1 (317) 555-0119,+1 (317) 555-0247,,false,2026-01-29
+Meridian Foods Distribution,Craig Holt,"Director, Transportation",craig.holt@meridianfoods.com,+1 (412) 555-0104,+1 (317) 555-0226,choltfamily@gmail.com,true,2026-02-15
+Meridian Foods Distribution,Denise Okoro,"AP Manager",denise.okoro@meridianfoods.com,+1 (513) 555-0123,+1 (847) 555-0275,,true,2026-03-03
+Cascade Medical Supply,Hiroshi Tanabe,"Chief Operating Officer",htanabe@cascademedsupply.com,+1 (380) 555-0189,+1 (216) 555-0231,hiro.tanabe@icloud.com,true,2026-02-15
+Cascade Medical Supply,Dr. Alan Brooks,"Director of Logistics",abrooks@cascademedsupply.com,+1 (503) 555-0172,+1 (503) 555-0208,alanbrooks.pdx@gmail.com,true,2026-03-04
+Cascade Medical Supply,Rachel Underwood,"Logistics Analytics Lead",runderwood@cascademedsupply.com,+1 (513) 555-0146,+1 (317) 555-0221,,false,2026-03-04
+Great Lakes Cold Chain,Kara Lindqvist,"VP Operations",klindqvist@glcoldchain.com,+1 (317) 555-0180,+1 (614) 555-0229,kara.lindqvist.mke@gmail.com,false,2026-02-15
+Great Lakes Cold Chain,Amanda Cho,"Transportation Manager",acho@glcoldchain.com,+1 (312) 555-0150,+1 (312) 555-0237,,true,2026-02-12
+Ridgeline Carriers,Brent Haskins,"CIO",bhaskins@ridgelinecarriers.com,+1 (616) 555-0195,+1 (216) 555-0217,brent.haskins@gmail.com,false,2026-03-06
+Ridgeline Carriers,Lena Fry,"Dispatch Systems Manager",lfry@ridgelinecarriers.com,+1 (380) 555-0131,+1 (412) 555-0296,,false,2026-02-24
+Bluewater Intermodal,Omar Siddiqui,"Director of Network Planning",omar.siddiqui@bluewaterim.com,+1 (216) 555-0102,+1 (616) 555-0212,osiddiqui.mail@gmail.com,false,2026-02-28
+Summit Parcel,Kelly Brandt,"VP Customer Operations",kbrandt@summitparcel.com,+1 (847) 555-0100,+1 (616) 555-0221,,false,2026-01-29
+Summit Parcel,Victor Nunez,"Procurement Lead",vnunez@summitparcel.com,+1 (616) 555-0152,+1 (312) 555-0277,vic.nunez@outlook.com,true,2026-02-04
+Harbor & Pine Distribution,Joanne Lasker,"Supply Chain Director",jlasker@harborpine.com,+1 (317) 555-0150,+1 (412) 555-0265,,true,2026-02-11
+Prairie Rail Logistics,Wes Daugherty,"GM, Analytics",wdaugherty@prairierail.com,+1 (847) 555-0191,+1 (412) 555-0299,wes.daugherty@gmail.com,false,2026-02-11
+Copperline Trucking,Tina Morales,"Operations Manager",tmorales@copperlinetrucking.com,+1 (312) 555-0143,+1 (412) 555-0282,,true,2026-02-04
+Atlas Home Goods,Graham Pell,"VP Logistics",graham.pell@atlashomegoods.com,+1 (380) 555-0115,+1 (412) 555-0238,gpell@protonmail.com,false,2026-02-18
+Ironbridge Manufacturing,Sunita Rao,"Plant Logistics Manager",srao@ironbridgemfg.com,+1 (412) 555-0117,+1 (513) 555-0269,,true,2026-02-23
+Tri-County Grocers,Bill Haverford,"Director of Distribution",bhaverford@tricountygrocers.com,+1 (616) 555-0136,+1 (412) 555-0254,billhaverford@aol.com,true,2026-02-05
+Lakeshore Pharma Distribution,Dr. Ellen Marsh,"VP Quality & Distribution",emarsh@lakeshorepharma.com,+1 (616) 555-0163,+1 (614) 555-0259,,false,2026-03-06
+Lakeshore Pharma Distribution,Jorge Ibarra,"Transportation Analyst",jibarra@lakeshorepharma.com,+1 (216) 555-0151,+1 (216) 555-0276,,false,2026-02-10
+Brightway Auto Parts,Nicole Feld,"Supply Chain Manager",nfeld@brightwayauto.com,+1 (216) 555-0124,+1 (312) 555-0210,nicole.feld@gmail.com,true,2026-01-27
+Redwood Furniture Co.,Sam Whitcomb,"Owner/COO",sam@redwoodfurniture.co,+1 (317) 555-0174,+1 (616) 555-0222,samwhitcomb@comcast.net,false,2026-02-14
+Keystone Beverage,Ana Paredes,"Director, Fleet & Freight",aparedes@keystonebev.com,+1 (317) 555-0183,+1 (216) 555-0255,,false,2026-03-05
+Silverline Electronics,Mark Ostrander,"Controller",mostrander@silverline-elec.com,+1 (216) 555-0128,+1 (513) 555-0216,,true,2026-02-13
+Granite State Freight,Leah Brennan,"President",leah@granitestatefreight.com,+1 (380) 555-0103,+1 (616) 555-0253,leahbrennan.nh@gmail.com,true,2026-01-25
+Horizon Agri Supply,Dale Kirchner,"Logistics Coordinator",dkirchner@horizonagri.com,+1 (317) 555-0154,+1 (616) 555-0240,,false,2026-03-06
+Sterling Chemical Logistics,Priyanka Shah,"EHS & Transport Lead",pshah@sterlingchemlog.com,+1 (513) 555-0150,+1 (412) 555-0242,,true,2026-02-25
+Juniper Health Systems,Mike Tran,"Director of Supply Chain",mtran@juniperhealth.org,+1 (513) 555-0187,+1 (216) 555-0200,miketran.home@gmail.com,false,2026-02-14
+Juniper Health Systems,Carol Beasley,"Contracts Manager",cbeasley@juniperhealth.org,+1 (616) 555-0117,+1 (614) 555-0257,,true,2026-02-18
+Keystone Beverage,Ray Dominguez,"IT Director",rdominguez@keystonebev.com,+1 (312) 555-0136,+1 (317) 555-0251,,true,2026-03-04

@@ -1,0 +1,4 @@
+endpoint: https://idp-sync.corp.kestrelanalytics.com/api/v1
+token_file: ~/.config/kestrel-idp/token
+directory: dc01.corp.kestrelanalytics.com
+default_groups: [all-staff, vpn-users]

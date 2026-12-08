@@ -1,0 +1,5 @@
+collection: kestrel-kb
+built: 2026-03-10T01:52:41
+documents: 47
+chunks: 1893
+embedding_model: kb-embed-v3

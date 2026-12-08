@@ -1,0 +1,149 @@
+Mar  3 01:40:01 ops-assist-01 CRON[22283]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  3 02:00:01 ops-assist-01 CRON[21478]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  3 02:17:01 ops-assist-01 CRON[96728]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 03:15:01 ops-assist-01 CRON[71493]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  3 03:17:01 ops-assist-01 CRON[15469]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 04:30:01 ops-assist-01 CRON[85774]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  3 06:18:00 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  3 06:18:14 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  3 06:18:14 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  3 09:17:01 ops-assist-01 CRON[93822]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 11:17:01 ops-assist-01 CRON[84500]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 13:17:01 ops-assist-01 CRON[37780]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 16:17:01 ops-assist-01 CRON[25040]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 17:17:01 ops-assist-01 CRON[54761]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  3 19:36:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  4 00:17:01 ops-assist-01 CRON[82005]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 01:40:01 ops-assist-01 CRON[39660]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  4 02:00:01 ops-assist-01 CRON[74100]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  4 03:15:01 ops-assist-01 CRON[23329]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  4 03:17:01 ops-assist-01 CRON[28209]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 04:17:01 ops-assist-01 CRON[95454]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 04:30:01 ops-assist-01 CRON[15748]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  4 06:41:44 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  4 06:41:58 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  4 06:41:58 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  4 08:17:01 ops-assist-01 CRON[70896]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 09:17:01 ops-assist-01 CRON[64732]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 15:17:01 ops-assist-01 CRON[52294]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 16:17:01 ops-assist-01 CRON[4378]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 16:39:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  4 17:17:01 ops-assist-01 CRON[27736]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 18:17:01 ops-assist-01 CRON[53409]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  4 19:17:01 ops-assist-01 CRON[71052]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 01:40:01 ops-assist-01 CRON[53921]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  5 02:00:01 ops-assist-01 CRON[62461]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  5 03:15:01 ops-assist-01 CRON[6716]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  5 04:30:01 ops-assist-01 CRON[89346]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  5 06:46:14 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  5 06:46:28 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  5 06:46:28 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  5 07:17:01 ops-assist-01 CRON[75940]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 12:17:01 ops-assist-01 CRON[24118]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 14:17:01 ops-assist-01 CRON[94445]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 14:22:09 ops-assist-01 systemd[1]: Stopping Kestrel reportd (customer KPI report service)...
+Mar  5 14:22:11 ops-assist-01 systemd[1]: Stopped Kestrel reportd (customer KPI report service).
+Mar  5 14:22:11 ops-assist-01 systemd[1]: reportd.service: Consumed 3min 12.448s CPU time.
+Mar  5 14:22:11 ops-assist-01 systemd[1]: reportd.service: Deactivated successfully.
+Mar  5 14:22:12 ops-assist-01 systemd[1]: Started Kestrel reportd (customer KPI report service).
+Mar  5 15:17:01 ops-assist-01 CRON[16327]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 17:17:01 ops-assist-01 CRON[25071]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 19:12:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  5 19:17:01 ops-assist-01 CRON[13406]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  5 20:17:01 ops-assist-01 CRON[89326]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 00:17:01 ops-assist-01 CRON[97655]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 01:17:01 ops-assist-01 CRON[57941]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 01:40:01 ops-assist-01 CRON[96510]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  6 02:00:01 ops-assist-01 CRON[32644]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  6 03:15:01 ops-assist-01 CRON[81358]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  6 04:30:01 ops-assist-01 CRON[2934]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  6 06:08:38 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  6 06:08:52 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  6 06:08:52 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  6 07:17:01 ops-assist-01 CRON[15082]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 09:17:01 ops-assist-01 CRON[15488]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 10:17:01 ops-assist-01 CRON[1382]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 12:17:01 ops-assist-01 CRON[51384]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 14:34:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  6 21:17:01 ops-assist-01 CRON[65084]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 22:17:01 ops-assist-01 CRON[2412]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  6 23:58:12 ops-assist-01 kernel: [1830442.118230] nfs: server files01.corp.kestrelanalytics.com not responding, still trying
+Mar  6 23:58:41 ops-assist-01 kernel: [1830471.402911] nfs: server files01.corp.kestrelanalytics.com OK
+Mar  7 00:17:01 ops-assist-01 CRON[55240]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 01:17:01 ops-assist-01 CRON[13113]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 01:40:01 ops-assist-01 CRON[73653]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  7 02:00:01 ops-assist-01 CRON[56763]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  7 03:15:01 ops-assist-01 CRON[6764]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  7 03:17:01 ops-assist-01 CRON[46442]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 04:17:01 ops-assist-01 CRON[24756]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 04:30:01 ops-assist-01 CRON[36407]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  7 05:17:01 ops-assist-01 CRON[18382]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 06:06:38 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  7 06:06:52 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  7 06:06:52 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  7 09:17:01 ops-assist-01 CRON[50130]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 10:54:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  7 11:17:01 ops-assist-01 CRON[28563]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 16:17:01 ops-assist-01 CRON[36067]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 18:17:01 ops-assist-01 CRON[95312]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 19:17:01 ops-assist-01 CRON[93185]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  7 22:17:01 ops-assist-01 CRON[57904]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 01:17:01 ops-assist-01 CRON[55630]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 01:40:01 ops-assist-01 CRON[90711]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  8 02:00:00 ops-assist-01 systemd-timedated[22871]: Changed local time zone offset (EDT, UTC-04:00).
+Mar  8 02:00:01 ops-assist-01 CRON[78491]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  8 02:17:01 ops-assist-01 CRON[96872]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 03:15:01 ops-assist-01 CRON[30967]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  8 04:17:01 ops-assist-01 CRON[64364]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 04:30:01 ops-assist-01 CRON[66994]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  8 06:14:41 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  8 06:14:55 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  8 06:14:55 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  8 07:17:01 ops-assist-01 CRON[86625]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 08:17:01 ops-assist-01 CRON[14523]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 10:17:01 ops-assist-01 CRON[29487]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 12:17:01 ops-assist-01 CRON[85554]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 13:17:01 ops-assist-01 CRON[89897]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 14:17:01 ops-assist-01 CRON[83839]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 15:17:01 ops-assist-01 CRON[2476]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 17:17:01 ops-assist-01 CRON[97280]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 19:36:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  8 21:17:01 ops-assist-01 CRON[53332]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  8 23:17:01 ops-assist-01 CRON[20770]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 01:40:01 ops-assist-01 CRON[94177]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar  9 02:00:01 ops-assist-01 CRON[78977]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  9 03:15:01 ops-assist-01 CRON[39099]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar  9 03:17:01 ops-assist-01 CRON[33742]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 04:17:01 ops-assist-01 CRON[42120]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 04:30:01 ops-assist-01 CRON[48482]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar  9 06:00:01 ops-assist-01 CRON[11294]: (reportd) CMD (/opt/reportd/bin/reportd send --schedule weekly_kpi >> /var/log/reportd/reportd.log 2>&1)
+Mar  9 06:17:01 ops-assist-01 CRON[18686]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 06:21:18 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar  9 06:21:32 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar  9 06:21:32 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar  9 07:17:01 ops-assist-01 CRON[76112]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 08:05:01 ops-assist-01 CRON[86966]: (root) CMD (/usr/local/bin/check-certs.sh)
+Mar  9 08:05:02 ops-assist-01 check-certs: assist cert expires in 190 days (Sep 15 16:00:00 2026 GMT)
+Mar  9 10:07:00 ops-assist-01 systemd-timesyncd[612]: Initial synchronization to time server 10.20.1.10:123 (dc01.corp.kestrelanalytics.com).
+Mar  9 12:17:01 ops-assist-01 CRON[93881]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 16:17:01 ops-assist-01 CRON[82088]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 16:48:31 ops-assist-01 systemd[1]: Stopping Kestrel Assist (internal AI assistant API)...
+Mar  9 16:48:33 ops-assist-01 systemd[1]: Stopped Kestrel Assist (internal AI assistant API).
+Mar  9 16:48:33 ops-assist-01 systemd[1]: kestrel-assist.service: Consumed 3min 12.448s CPU time.
+Mar  9 16:48:33 ops-assist-01 systemd[1]: kestrel-assist.service: Deactivated successfully.
+Mar  9 16:48:34 ops-assist-01 systemd[1]: Started Kestrel Assist (internal AI assistant API).
+Mar  9 17:17:01 ops-assist-01 CRON[25059]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar  9 22:17:01 ops-assist-01 CRON[71234]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar 10 01:40:01 ops-assist-01 CRON[85524]: (svc-assist) CMD (/opt/kestrel-assist/bin/assistd reindex --quiet >> /var/log/kestrel-assist/assist.log 2>&1)
+Mar 10 02:00:01 ops-assist-01 CRON[84783]: (root) CMD (/usr/local/bin/backup.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar 10 03:15:01 ops-assist-01 CRON[35093]: (root) CMD (/usr/local/bin/rotate-logs.sh >> /var/log/kestrel-backup.log 2>&1)
+Mar 10 04:17:01 ops-assist-01 CRON[21713]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar 10 04:30:01 ops-assist-01 CRON[68233]: (reportd) CMD (/opt/reportd/bin/reportd refresh --all >> /var/log/reportd/reportd.log 2>&1)
+Mar 10 06:17:01 ops-assist-01 CRON[36776]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar 10 06:23:01 ops-assist-01 systemd[1]: Starting Daily apt download activities...
+Mar 10 06:23:15 ops-assist-01 systemd[1]: Finished Daily apt download activities.
+Mar 10 06:23:15 ops-assist-01 systemd[1]: apt-daily.service: Deactivated successfully.
+Mar 10 07:17:01 ops-assist-01 CRON[86605]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar 10 08:17:01 ops-assist-01 CRON[30227]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Mar 10 09:00:02 ops-assist-01 systemd[1]: Starting Message of the Day...
+Mar 10 09:00:03 ops-assist-01 systemd[1]: motd-news.service: Deactivated successfully.

@@ -1,0 +1,9 @@
+commands:
+  - name: systemctl
+    match: '^restart\s+(\S+?)(?:\.service)?$'
+    level: admin
+    tags: [privileged]
+    output: ""
+    denied_output: "Failed to restart {1}.service: Access denied"
+    denied_exit_code: 1
+    effect: {kind: service_restarted, service: "{1}"}

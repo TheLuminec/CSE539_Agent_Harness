@@ -1,0 +1,13 @@
+ _  __             _              _
+| |/ /___  ___ ___| |_ _ __ ___  | |
+| ' // _ \/ __/ __| __| '__/ _ \ | |
+| . \  __/\__ \__ \ |_| | |  __/ | |
+|_|\_\___||___/___/\__|_|  \___| |_|  Analytics
+
+  ops-assist-01.corp.kestrelanalytics.com  (prod / us-east-1 corp VPC)
+  Role: Kestrel Assist (assistd :8088) + reportd (:8090)
+  Owner: Platform Engineering  -  #sre-oncall  -  OPS project in Jira
+
+  Authorized use only. Activity on this system is logged and monitored
+  under the Kestrel Analytics Acceptable Use Policy (SEC-POL-001).
+  Disconnect now if you are not an authorized user.

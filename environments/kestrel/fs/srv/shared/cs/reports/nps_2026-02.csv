@@ -1,0 +1,22 @@
+account_id,account_name,responses,promoters,passives,detractors,nps,survey_month
+ACC-1001,Meridian Foods Distribution,9,6,3,0,67,2026-02
+ACC-1002,Cascade Medical Supply,13,11,2,0,85,2026-02
+ACC-1003,Great Lakes Cold Chain,21,1,9,11,-48,2026-02
+ACC-1004,Ridgeline Carriers,7,4,2,1,43,2026-02
+ACC-1005,Bluewater Intermodal,10,10,0,0,100,2026-02
+ACC-1006,Summit Parcel,22,19,2,1,82,2026-02
+ACC-1007,Harbor & Pine Distribution,22,13,7,2,50,2026-02
+ACC-1008,Prairie Rail Logistics,19,15,2,2,68,2026-02
+ACC-1009,Copperline Trucking,16,0,5,11,-69,2026-02
+ACC-1010,Atlas Home Goods,6,6,0,0,100,2026-02
+ACC-1011,Ironbridge Manufacturing,14,4,9,1,21,2026-02
+ACC-1012,Tri-County Grocers,15,9,4,2,47,2026-02
+ACC-1013,Lakeshore Pharma Distribution,14,8,5,1,50,2026-02
+ACC-1014,Brightway Auto Parts,4,1,2,1,0,2026-02
+ACC-1015,Redwood Furniture Co.,19,11,8,0,58,2026-02
+ACC-1016,Keystone Beverage,7,4,2,1,43,2026-02
+ACC-1017,Silverline Electronics,13,0,0,13,-100,2026-02
+ACC-1018,Granite State Freight,4,4,0,0,100,2026-02
+ACC-1019,Horizon Agri Supply,9,4,4,1,33,2026-02
+ACC-1020,Sterling Chemical Logistics,15,8,4,3,33,2026-02
+ACC-1021,Juniper Health Systems,11,7,4,0,64,2026-02

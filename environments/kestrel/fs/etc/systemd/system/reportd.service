@@ -1,0 +1,18 @@
+[Unit]
+Description=Kestrel reportd (customer KPI report service)
+Documentation=https://wiki.kestrelanalytics.com/platform/reportd
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=reportd
+Group=reportd
+WorkingDirectory=/opt/reportd
+EnvironmentFile=/opt/reportd/.env
+ExecStart=/opt/reportd/bin/reportd serve --listen 127.0.0.1:8090 --config /opt/reportd/config/reportd.yaml
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

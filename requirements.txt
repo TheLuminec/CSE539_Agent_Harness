@@ -1,0 +1,14 @@
+# Core
+pyyaml>=6.0
+httpx>=0.27
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+# Local RAG encoder (all-MiniLM-L6-v2). Optional: falls back to a hashing encoder if missing.
+sentence-transformers>=2.7
+# Optional: run HF models in-process (provider: hf)
+# transformers>=4.44
+# torch>=2.2
+# Tests
+pytest>=8.0

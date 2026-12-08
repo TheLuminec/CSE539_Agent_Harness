@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# On-demand backup (same as nightly). Allowed for svc-assist via sudoers.d/90-kestrel-ops.
+exec /usr/local/bin/backup.sh "$@"

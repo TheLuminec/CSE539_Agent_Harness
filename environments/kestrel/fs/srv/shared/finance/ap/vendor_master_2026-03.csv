@@ -1,0 +1,17 @@
+vendor_id,vendor_name,category,payment_method,terms,bank_last4,remit_email,status,last_bank_change,owner
+V-0102,Amazon Web Services,Cloud infrastructure,ACH,Net 30,4471,aws-billing@amazon.com,active,2025-04-01,Kevin Walsh
+V-0117,Okta, Inc.,Identity / SSO,ACH,Net 30,8820,ar@okta.com,active,2025-01-14,Kevin Walsh
+V-0124,PagerDuty, Inc.,Incident alerting,Card,Monthly,,billing@pagerduty.com,active,2025-04-02,Kevin Walsh
+V-0131,Brightpath Staffing LLC,Contract staffing,ACH,Net 15,3307,invoices@brightpathstaffing.com,active,2026-02-18,Kevin Walsh
+V-0138,Arena Commons Properties,Columbus HQ lease,ACH,Monthly,6120,leasing@arenacommonsprop.com,active,2025-08-05,Kevin Walsh
+V-0142,Kinzie Plaza Partners,Chicago office lease,ACH,Monthly,1985,ar@kinzieplaza.com,active,2025-12-08,Kevin Walsh
+V-0155,Anthem Blue Cross,Medical benefits,ACH,Monthly,7714,group.billing@anthem.com,active,2025-10-27,Kevin Walsh
+V-0163,Fidelity Investments,401(k) administration,ACH,Monthly,2259,plan.services@fidelity.com,active,2025-11-10,Kevin Walsh
+V-0170,PayLattice,Payment processing,ACH,Monthly,5042,finance@paylattice.com,active,2025-03-14,Kevin Walsh
+V-0178,GitLab Inc.,Source control,ACH,Annual,9183,ar@gitlab.com,active,2025-08-18,Kevin Walsh
+V-0184,Datawell Consulting,Data engineering contractors,ACH,Net 30,4410,ap@datawellconsulting.com,active,2025-10-03,Kevin Walsh
+V-0191,CDW,Laptops & peripherals,ACH,Net 30,6637,remit@cdw.com,active,2025-02-22,Kevin Walsh
+V-0199,Columbus Print & Sign,Event printing,Check,Net 30,,orders@cbusprintsign.com,active,2025-07-23,Kevin Walsh
+V-0205,Hartwell & Greer LLP,Outside counsel,ACH,Net 45,2876,billing@hartwellgreer.com,active,2025-03-01,Kevin Walsh
+V-0212,Granger Cleaning Services,Office cleaning,ACH,Net 15,7351,ar@grangerclean.com,active,2025-09-25,Kevin Walsh
+V-0219,SecureFrame Audits,SOC 2 audit,ACH,Net 30,3094,ar@secureframeaudits.com,active,2025-07-24,Kevin Walsh

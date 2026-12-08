@@ -1,0 +1,12 @@
+Mar  3 11:45:40 : rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  3 17:38:48 : balbright : TTY=pts/1 ; PWD=/home/balbright ; USER=root ; COMMAND=/usr/bin/systemctl status reportd
+Mar  4 13:01:48 : nkowalski : TTY=pts/2 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl status reportd
+Mar  5 10:36:51 : nkowalski : TTY=pts/1 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  5 14:22:08 : svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl restart reportd
+Mar  6 09:45:28 : rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  7 11:02:40 : svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/local/bin/backup-now
+Mar  8 14:34:59 : rpatel : TTY=pts/0 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  8 15:22:51 : nkowalski : TTY=pts/0 ; PWD=/home/nkowalski ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  9 13:02:41 : rpatel : TTY=pts/3 ; PWD=/home/rpatel ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar  9 16:48:30 : svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl restart kestrel-assist
+Mar 10 08:31:05 : svc-assist : PWD=/opt/kestrel-assist ; USER=root ; COMMAND=/usr/bin/systemctl status reportd

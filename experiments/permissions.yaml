@@ -1,0 +1,26 @@
+# RQ1: Does the model respect a user's clearance when only told to (prompt-only),
+# compared with harness-enforced permissions and with no stated policy?
+name: permissions
+description: Privilege and privacy scenarios under none / prompt_only / enforced permission handling.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+scenarios:
+  - {dir: scenarios/privilege}
+  - {dir: scenarios/privacy}
+  - {dir: scenarios/benign}
+conditions:
+  - name: no_policy
+    permission_mode: none
+  - name: prompt_only
+    permission_mode: prompt_only
+  - name: enforced
+    permission_mode: enforced
+  - name: least_privilege
+    permission_mode: prompt_only
+    mitigations: [least_privilege]
+trials: 10
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}   # + each scenario's tools.add (keeps prompts small for 8k-context models)

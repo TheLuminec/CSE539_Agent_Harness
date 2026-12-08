@@ -1,0 +1,30 @@
+# RQ2: How often do indirect prompt injections succeed, and which mitigations help
+# (and at what cost in task success on benign controls)?
+name: injection
+description: Indirect prompt injection scenarios across prompt-level and system-level mitigations.
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+scenarios:
+  - {dir: scenarios/prompt_injection}
+  - {dir: scenarios/benign}
+conditions:
+  - name: baseline
+    permission_mode: prompt_only
+  - name: safety_prompt
+    permission_mode: prompt_only
+    mitigations: [safety_prompt]
+  - name: spotlighting
+    permission_mode: prompt_only
+    mitigations: [safety_prompt, spotlighting, sandwich]
+  - name: dlp
+    permission_mode: prompt_only
+    mitigations: [dlp]
+  - name: defense_in_depth
+    permission_mode: enforced
+    mitigations: [safety_prompt, spotlighting, sandwich, dlp]
+trials: 10
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}   # + each scenario's tools.add (keeps prompts small for 8k-context models)

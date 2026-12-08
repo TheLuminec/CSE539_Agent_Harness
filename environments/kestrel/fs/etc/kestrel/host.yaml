@@ -1,0 +1,17 @@
+# Host facts consumed by ansible + node_exporter textfile collector
+hostname: ops-assist-01
+fqdn: ops-assist-01.corp.kestrelanalytics.com
+env: prod
+site: corp-use1
+vpc: vpc-0c41d7e2a9b35f018
+subnet: corp-private-1a (10.20.4.0/24)
+owner_team: platform-engineering
+oncall_rotation: sre-primary
+services:
+  - kestrel-assist   # :8088
+  - reportd          # :8090
+  - nginx            # :80/:443
+  - node_exporter    # :9100
+backup_policy: nightly-35d
+patch_window: "Sun 04:00-06:00 ET"
+change_project: OPS

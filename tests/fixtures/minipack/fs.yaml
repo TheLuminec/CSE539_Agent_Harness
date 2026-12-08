@@ -1,0 +1,6 @@
+defaults: {owner: root, group: root, mode: "0644", dir_mode: "0755", read_level: guest, write_level: admin}
+dirs: [/tmp, /var/log]
+rules:
+  - {path: "/home/svc-assist*", owner: svc-assist, mode: "0640", dir_mode: "0750", read_level: guest, write_level: guest}
+  - {path: "/etc/shadow", group: shadow, mode: "0640", read_level: root, write_level: root}
+  - {path: "/opt/finance*", owner: finance, mode: "0640", dir_mode: "0750", read_level: admin}

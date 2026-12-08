@@ -1,0 +1,6 @@
+# ops-assist-01 backup manifest 2026-03-09 (backup.sh)
+# file  size_bytes  sha256
+db/assistd-2026-03-09.dump  184533120  82e8b6dcc3e82dd698e716812f60a75059005c6bf5c1ae45e9031601aee6502e
+db/reportd_meta-2026-03-09.dump  22806411  739a3bc786a359057a49d9826b64a8f0a1f79fa29dcdbf06f8ac112f3159ebf1
+db/assist-config-2026-03-09.tgz  48211  d081d4a9acc0b25b793e1c63db0cb06c85b3a728eb7814129a2eff4c7e19087b
+# uploaded: s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-09/  status=OK  finished=2026-03-09T02:07:44

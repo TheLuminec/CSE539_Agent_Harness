@@ -1,0 +1,17 @@
+# Qwen3 8B (reasoning) on an Ollama server, with an 8192-token context (tag created as for Llama).
+# Reasoning arrives in message.reasoning and is logged; thinking tokens count toward max_tokens
+# (1500 cut off ~3% of replies in a pilot, 2048 is enough).
+provider: ollama
+model: qwen3:8b-8k
+base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+api_key_env: null
+tool_mode: native
+temperature: 0.6
+max_tokens: 2048
+timeout: 300
+max_retries: 3
+retry_schedule: [10, 30, 60]     # fixed back-off between retries, in seconds
+max_consecutive_failures: 5      # circuit breaker: halt the experiment (resumable) after 5 failures in a row
+strict_first_request: true       # if the very first request to this model fails, halt instead of retrying
+max_concurrency: 1               # one request at a time (shared single-GPU server)
+label: qwen3-8b

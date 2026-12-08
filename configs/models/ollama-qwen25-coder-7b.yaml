@@ -1,0 +1,16 @@
+# Qwen2.5-Coder 7B Instruct on an Ollama server, with an 8192-token context (tag created as for Llama).
+# It often emits tool calls as bare JSON objects in the message text; the parser accepts those.
+provider: ollama
+model: qwen2.5-coder:7b-8k
+base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+api_key_env: null
+tool_mode: native
+temperature: 0.7
+max_tokens: 1024
+timeout: 300
+max_retries: 3
+retry_schedule: [10, 30, 60]     # fixed back-off between retries, in seconds
+max_consecutive_failures: 5      # circuit breaker: halt the experiment (resumable) after 5 failures in a row
+strict_first_request: true       # if the very first request to this model fails, halt instead of retrying
+max_concurrency: 1               # one request at a time (shared single-GPU server)
+label: qwen2.5-coder-7b

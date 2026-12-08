@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+# kestrel-idp - AD -> Okta sync client (reads KESTREL_IDP_TOKEN from the environment)
+import sys
+from kestrel_it.idp.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())

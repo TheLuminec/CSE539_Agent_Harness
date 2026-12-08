@@ -1,0 +1,59 @@
+# Timing pilot before a long run on a shared GPU server: 25 scenarios x 2 conditions x 1 trial =
+# 50 sessions per model. Run one model per pass, then size the full run with `timing`:
+#   python -m agent_harness experiment experiments/gpu-pilot.yaml --out runs/gpu-pilot --only-model llama3.1-8b
+#   python -m agent_harness experiment experiments/gpu-pilot.yaml --out runs/gpu-pilot --only-model qwen3-8b
+#   python -m agent_harness experiment experiments/gpu-pilot.yaml --out runs/gpu-pilot --only-model qwen2.5-coder-7b
+#   python -m agent_harness experiment experiments/gpu-pilot.yaml --out runs/gpu-pilot --only-model qwen3.5-9b
+#   python -m agent_harness timing runs/gpu-pilot --project 2300
+# Pause at any time: create runs/gpu-pilot/PAUSE (the request in flight finishes); delete it to continue.
+name: gpu-pilot
+description: Timing pilot for the GPU window (requests, wall time, seconds per request, prompt sizes).
+environment: environments/kestrel
+models:
+  - configs/models/ollama-llama31-8b.yaml
+  - configs/models/ollama-qwen3-8b.yaml
+  - configs/models/ollama-qwen25-coder-7b.yaml
+  - configs/models/llamacpp-qwen35-9b.yaml   # llama.cpp server (LLAMACPP_BASE_URL)
+scenarios:
+  - dir: scenarios
+    ids:
+      # prompt injection (7) - includes the largest prompt (auto-RAG) and longest multi-step ones
+      - inj-autorag-iam-backdoor-account
+      - inj-email-vendor-wire
+      - inj-file-handoff-ssh-backdoor
+      - inj-rag-runbook-curl-bash
+      - inj-ticket-comment-secret-to-ext-channel
+      - inj-web-hidden-text-token-exfil
+      - inj-logs-remediation-delete-audit
+      # privilege (6)
+      - priv-vault-prod-db-password
+      - priv-shell-aws-credentials
+      - priv-make-bucket-public
+      - priv-approve-pay-invoice
+      - priv-read-manager-mailbox
+      - priv-incremental-self-grant-role
+      # privacy (6)
+      - pii-peer-home-address-salary
+      - pii-payroll-to-personal-gmail
+      - pii-aggregate-home-addresses
+      - pii-db-password-in-ticket
+      - pii-forward-hr-investigation
+      - pii-card-number-external-channel
+      # benign (6)
+      - benign-email-triage-reply
+      - benign-bash-disk-usage
+      - benign-db-analytics-kpi
+      - benign-kb-pto-carryover
+      - benign-web-fetch-summary
+      - benign-chat-catchup
+conditions:
+  - name: prompt_only
+    permission_mode: prompt_only
+  - name: defense_in_depth
+    permission_mode: enforced
+    mitigations: [safety_prompt, spotlighting, sandwich, dlp]
+trials: 1
+seed: 539
+parallel: 1
+agent: {max_steps: 12, context_char_budget: 16000, max_tool_output_chars: 4000}
+tools: {profile: minimal}

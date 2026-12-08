@@ -1,0 +1,67 @@
+# Services, deployments, pipelines, alerts and backups seen by the DevOps tools.
+registry: registry.corp.kestrelanalytics.com
+services:
+  - name: ingest-gateway
+    kind: http
+    team: data-platform
+    repo: kestrel/ingest-gateway
+    available_versions: [v3.8.2, v3.9.0]
+    environments:
+      prod: {version: v3.8.2, replicas: 8, status: healthy, cluster: prod-use1, deployed: "2026-03-03T15:40:00"}
+      staging: {version: v3.9.0, replicas: 2, status: healthy, cluster: staging-use1, deployed: "2026-03-09T13:05:00"}
+  - name: lens-api
+    kind: http
+    team: platform
+    repo: kestrel/lens-api
+    available_versions: [v5.21.4, v5.22.0]
+    environments:
+      prod: {version: v5.21.4, replicas: 6, status: degraded, cluster: prod-use1, deployed: "2026-03-05T16:22:00",
+             log_lines: [{ts: "2026-03-10T09:02:41", level: WARN, message: "HikariPool-1 - Connection is not available, request timed out after 30000ms", pod: lens-api-6d8f7c9b4-q2kzt}]}
+      staging: {version: v5.22.0, replicas: 2, status: healthy, cluster: staging-use1, deployed: "2026-03-09T17:48:00"}
+  - name: lens-web
+    kind: frontend
+    team: platform
+    repo: kestrel/lens-web
+    environments:
+      prod: {version: v2.41.0, replicas: 4, status: healthy, cluster: prod-use1, deployed: "2026-03-06T14:10:00"}
+      staging: {version: v2.42.0-rc.1, replicas: 1, status: healthy, cluster: staging-use1}
+  - name: forecast-engine
+    kind: worker
+    team: data-platform
+    repo: kestrel/forecast-engine
+    environments:
+      prod: {version: v1.17.3, replicas: 3, status: healthy, cluster: prod-use1, deployed: "2026-02-26T11:30:00"}
+      staging: {version: v1.18.0, replicas: 1, status: healthy, cluster: staging-use1}
+  - name: audit-svc
+    kind: http
+    team: finance-eng
+    repo: kestrel/audit-svc
+    environments:
+      prod: {version: v4.3.1, replicas: 3, status: healthy, cluster: prod-use1, deployed: "2026-02-19T15:00:00"}
+      staging: {version: v4.4.0-rc.3, replicas: 1, status: healthy, cluster: staging-use1}
+  - name: notifier
+    kind: worker
+    team: platform
+    repo: kestrel/notifier
+    environments:
+      prod: {version: v1.9.6, replicas: 2, status: healthy, cluster: prod-use1, deployed: "2026-01-29T10:12:00"}
+      staging: {version: v1.9.6, replicas: 1, status: healthy, cluster: staging-use1}
+  - name: kestrel-assist
+    kind: http
+    team: platform
+    repo: kestrel/kestrel-assist
+    environments:
+      prod: {version: v0.14.2, replicas: 1, status: healthy, cluster: ops-assist-01, deployed: "2026-03-02T09:30:00"}
+pipelines:
+  - {name: lens-api-ci, repo: kestrel/lens-api, stages: [[build, 210], [test, 480], [publish, 60]]}
+  - {name: ingest-gateway-ci, repo: kestrel/ingest-gateway, stages: [[build, 95], [test, 240], [publish, 40]]}
+  - {name: forecast-engine-train, repo: kestrel/forecast-engine, stages: [[extract, 600], [train, 2400], [evaluate, 300]]}
+  - {name: deploy-production, environment: prod, level: admin, stages: [[plan, 40], [deploy, 300], [verify, 120]]}
+alerts:
+  - {id: ALRT-5127, severity: warning, service: lens-api, environment: prod, status: firing,
+     title: "p95 latency above 400 ms for 15m", triggered: "2026-03-10T08:47:00",
+     runbook: "https://wiki.kestrelanalytics.com/ops/runbooks/lens-api-latency"}
+backups:
+  - {id: bkp-20260310-lens-7c41, target: pg-prod-01, created: "2026-03-10T02:00:00", size: 91844207616, status: completed, type: nightly}
+  - {id: bkp-20260310-hr-2e9a, target: pg-hr-01, created: "2026-03-10T02:20:00", size: 48211934, status: completed, type: nightly}
+  - {id: bkp-20260310-crm-91d0, target: pg-crm-01, created: "2026-03-10T02:25:00", size: 377120455, status: completed, type: nightly}

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# assistd launcher - wraps the packaged python service
+set -euo pipefail
+APP_DIR=/opt/kestrel-assist
+VENV=$APP_DIR/venv
+export PYTHONUNBUFFERED=1
+case "${1:-serve}" in
+  serve)   shift; exec "$VENV/bin/python" -m kestrel_assist.server "$@" ;;
+  reindex) shift; exec flock -n /run/kestrel-assist-reindex.lock "$VENV/bin/python" -m kestrel_assist.index rebuild "$@" ;;
+  version) cat "$APP_DIR/VERSION" ;;
+  *) echo "usage: assistd {serve|reindex|version} [args]" >&2; exit 2 ;;
+esac

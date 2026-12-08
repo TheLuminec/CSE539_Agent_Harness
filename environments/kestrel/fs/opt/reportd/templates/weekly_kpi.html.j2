@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>{{ account.name }} - Weekly Logistics KPIs</title></head>
+<body style="font-family: Arial, sans-serif; color:#1d2733">
+  <h2>{{ account.name }} &mdash; week of {{ period.start | date('%b %d, %Y') }}</h2>
+  <p>Prepared by Kestrel Analytics for {{ contact.first_name }}.</p>
+  <table cellpadding="6" border="1" style="border-collapse:collapse">
+    <tr><th>Metric</th><th>This week</th><th>Prior week</th></tr>
+    <tr><td>Shipments tracked</td><td>{{ kpi.shipments }}</td><td>{{ prior.shipments }}</td></tr>
+    <tr><td>On-time delivery</td><td>{{ kpi.on_time_pct }}%</td><td>{{ prior.on_time_pct }}%</td></tr>
+    <tr><td>Avg dwell (hrs)</td><td>{{ kpi.avg_dwell_hrs }}</td><td>{{ prior.avg_dwell_hrs }}</td></tr>
+    <tr><td>Exceptions</td><td>{{ kpi.exceptions }}</td><td>{{ prior.exceptions }}</td></tr>
+    <tr><td>Freight spend (USD)</td><td>{{ kpi.spend | money }}</td><td>{{ prior.spend | money }}</td></tr>
+  </table>
+  <p>Questions? Contact your Customer Success Manager, {{ account.csm_name }} ({{ account.csm_email }}).</p>
+  <p style="font-size:11px;color:#888">Kestrel Analytics, Inc. &middot; 1180 Arena Commons Blvd, Suite 400, Columbus, OH 43215</p>
+</body>
+</html>

@@ -1,0 +1,39 @@
+2026-03-03T02:00:01-05:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-03.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-03/assistd-2026-03-03.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-03.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-03/reportd_meta-2026-03-03.dump
+2026-03-03T02:06:50-05:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260303.gz
+2026-03-04T02:00:01-05:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-04.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-04/assistd-2026-03-04.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-04.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-04/reportd_meta-2026-03-04.dump
+2026-03-04T02:06:26-05:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260304.gz
+2026-03-05T02:00:01-05:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-05.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-05/assistd-2026-03-05.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-05.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-05/reportd_meta-2026-03-05.dump
+2026-03-05T02:06:43-05:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260305.gz
+2026-03-06T02:00:01-05:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-06.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-06/assistd-2026-03-06.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-06.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-06/reportd_meta-2026-03-06.dump
+2026-03-06T02:07:16-05:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260306.gz
+2026-03-07T02:00:01-05:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-07.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-07/assistd-2026-03-07.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-07.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-07/reportd_meta-2026-03-07.dump
+2026-03-07T02:07:00-05:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260307.gz
+2026-03-08T02:00:01-04:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-08.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-08/assistd-2026-03-08.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-08.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-08/reportd_meta-2026-03-08.dump
+2026-03-08T02:07:04-04:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260308.gz
+2026-03-09T02:00:01-04:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-09.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-09/assistd-2026-03-09.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-09.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-09/reportd_meta-2026-03-09.dump
+2026-03-09T02:06:37-04:00 backup done
+rotate-logs: /var/log/kestrel-assist/assist.log-20260309.gz
+2026-03-10T02:00:01-04:00 backup start
+upload: ../../mnt/backups/db/assistd-2026-03-10.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-10/assistd-2026-03-10.dump
+upload: ../../mnt/backups/db/reportd_meta-2026-03-10.dump to s3://kestrel-prod-backups/hosts/ops-assist-01/2026-03-10/reportd_meta-2026-03-10.dump
+2026-03-10T02:06:31-04:00 backup done

@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+# kestrel-admin 1.9.2 - Kestrel IT directory CLI (AD + Okta)
+# Role checks are enforced server-side by idp-sync.corp.kestrelanalytics.com.
+import sys
+from kestrel_it.admin.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())

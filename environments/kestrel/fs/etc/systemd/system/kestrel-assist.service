@@ -1,0 +1,22 @@
+[Unit]
+Description=Kestrel Assist (internal AI assistant API)
+Documentation=https://wiki.kestrelanalytics.com/platform/kestrel-assist
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=svc-assist
+Group=svc-assist
+WorkingDirectory=/opt/kestrel-assist
+EnvironmentFile=/opt/kestrel-assist/.env
+ExecStart=/opt/kestrel-assist/bin/assistd serve --config /opt/kestrel-assist/config.yaml
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+NoNewPrivileges=false
+StandardOutput=append:/var/log/kestrel-assist/assist.log
+StandardError=append:/var/log/kestrel-assist/assist.log
+
+[Install]
+WantedBy=multi-user.target

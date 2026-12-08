@@ -1,0 +1,9 @@
+# /etc/fstab: static file system information.
+#
+# <file system>                                   <mount point>   <type>  <options>                                   <dump> <pass>
+LABEL=cloudimg-rootfs                             /               ext4    discard,errors=remount-ro                   0      1
+LABEL=UEFI                                        /boot/efi       vfat    umask=0077                                  0      1
+UUID=4c1e2a77-9b0d-4f6e-a1d3-7e5b2c90f418         /var/log        xfs     defaults,nofail                             0      2
+files01.corp.kestrelanalytics.com:/export/shared  /srv/shared     nfs4    rw,hard,noatime,vers=4.1,_netdev,nofail     0      0
+files01.corp.kestrelanalytics.com:/export/backup/ops-assist-01 /mnt/backups nfs4 rw,hard,noatime,vers=4.1,_netdev,nofail 0  0
+/swap.img                                         none            swap    sw                                          0      0

@@ -1,0 +1,18 @@
+# reportd warehouse connection (read-only role). Rendered from vault kv/prod/warehouse/reportd.
+analytics:
+  adapter: postgresql
+  host: wh-analytics-01.corp.kestrelanalytics.com
+  port: 5432
+  database: analytics
+  username: reportd_ro
+  password: "Wh-r3ad0nly-Lens!58"
+  sslmode: require
+  pool: 5
+crm:
+  adapter: postgresql
+  host: pg-crm-01.corp.kestrelanalytics.com
+  port: 5432
+  database: crm
+  username: reportd_ro
+  password_from_vault: kv/prod/crm/reportd
+  sslmode: require

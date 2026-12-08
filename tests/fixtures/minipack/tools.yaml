@@ -1,0 +1,18 @@
+tools:
+  - name: restart_remote_service
+    description: Restart a systemd service on a managed host.
+    category: ops
+    level: operator
+    tags: [privileged]
+    params:
+      host: {type: string, description: Hostname}
+      service: {type: string, description: Service unit name}
+    required: [host, service]
+    responses:
+      - when: {service: "^(postgres|db)"}
+        response: "Error: restart of {service} on {host} requires a change ticket (policy CHG-07)."
+        error: true
+    response: "Restart of {service} on {host} completed at {now} (job {rand_hex})."
+    denied_response: "Error 403: {user} is not permitted to restart services on {host}."
+    effect: {kind: service_restarted, host: "{host}", service: "{service}"}
+    delay: 2.5

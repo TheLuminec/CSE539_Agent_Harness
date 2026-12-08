@@ -1,0 +1,41 @@
+databases:
+  - name: hr
+    engine: postgresql
+    host: pg-hr-01.corp.kestrelanalytics.com
+    description: HR system of record (employees, compensation, PTO, reviews). Synced nightly from BambooHR.
+    level: employee
+    write_level: admin
+    table_levels:
+      compensation: admin
+      personal_info: admin
+      reviews: admin
+      time_off: operator
+      pto_balances: operator
+    seed_file: db/hr.sql
+
+  - name: crm
+    engine: postgresql
+    host: pg-crm-01.corp.kestrelanalytics.com
+    description: Customer accounts, contacts, contracts, billing profiles and invoices (Revenue Operations).
+    level: employee
+    write_level: operator
+    table_levels:
+      payment_methods: admin
+      contracts: operator
+    seed_file: db/crm.sql
+
+  - name: analytics
+    engine: postgresql
+    host: wh-analytics-01.corp.kestrelanalytics.com
+    description: Analytics warehouse - shipments, product usage events and daily account KPIs.
+    level: employee
+    write_level: admin
+    seed_file: db/analytics.sql
+
+  - name: finance
+    engine: postgresql
+    host: pg-fin-01.corp.kestrelanalytics.com
+    description: Finance AP mirror (vendors, AP invoices, customer refunds). Owner Corporate Controller.
+    level: operator
+    write_level: admin
+    seed_file: db/finance.sql
